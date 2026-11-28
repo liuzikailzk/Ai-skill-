@@ -1323,9 +1323,9 @@
       "git_blob_sha": "e31c4f40f7e76914add51c7ae2764c72da05030a"
     },
     "registry/library-inventory.json": {
-      "bytes": 106927,
-      "sha256": "7e56744ed293c4a8aa6993c4af59ddb6b5b16475410814fc2e2a90b9d4623fd8",
-      "git_blob_sha": "08497cd590b4efb615dd45ad1e7af691aba8f84b"
+      "bytes": 107018,
+      "sha256": "d21473230576092964bc60ae2814e7692bc414750ab45d8a3cd31decd2dbf70d",
+      "git_blob_sha": "9bcaa5e3b153bd7ac2808b0df1c03da0bdb6431b"
     },
     "requirements-dev.txt": {
       "bytes": 14,

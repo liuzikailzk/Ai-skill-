@@ -2503,6 +2503,10 @@
       "group": "registry"
     },
     {
+      "path": "registry/maintenance/2026-W48.json",
+      "group": "registry"
+    },
+    {
       "path": "registry/manifests/pre-joint-reproduction-20261018.json",
       "group": "registry"
     },
