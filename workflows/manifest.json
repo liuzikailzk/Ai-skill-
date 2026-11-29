@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "scope": "workflow-section-files-excluding-this-manifest",
-  "recorded_date": "2026-11-21",
+  "recorded_date": "2026-11-29",
   "files": {
     "workflows/adapters/dreama.md": {
       "bytes": 2598,
@@ -31,18 +31,6 @@
       "bytes": 15344,
       "sha256": "0401f5c028c60965b98d1372f3f8edc4ccf21d00ce0a3edc41fdebdbed964bb8"
     },
-    "workflows/methods/scene-continuity.md": {
-      "bytes": 5755,
-      "sha256": "3edf22a74098d0173117e249c46cfc7becc1f1aaeeef2ba7832726773476aaa3"
-    },
-    "workflows/README.md": {
-      "bytes": 9928,
-      "sha256": "9df3c80e28d2ec69b3ab081703ee573d80e39ad2fe40a0e41b8ebedcd9d86203"
-    },
-    "workflows/templates/scene-state.json": {
-      "bytes": 3656,
-      "sha256": "ace89464fd711b81b726ae295d53b4f6dba92ffc877ba525f4dd0f388dfe9b37"
-    },
     "workflows/cases/2026-11-21-bianguan4-casebook.md": {
       "bytes": 16723,
       "sha256": "f0874dc6f1d356091e47b00486665c2b02623c00bbf1addeeb6179f7d5487446"
@@ -55,13 +43,37 @@
       "bytes": 17180,
       "sha256": "0a911c0d3109e995f159d9d1d89459cc3eddea03f3995aa309f9f37a9d154f96"
     },
+    "workflows/cases/2026-11-24-baling-dahun-feedback.md": {
+      "bytes": 9820,
+      "sha256": "195bac5cd80b3860dd40bec0e9f73d98b42daae9618679b6e664abf4d34efa1c"
+    },
+    "workflows/cases/2026-11-29-yishen-evidence.json": {
+      "bytes": 6287,
+      "sha256": "5bcc123ba3bbf969889581f2946f5e1de04dd27ee3229e3709bcd0fd3e0519f8"
+    },
+    "workflows/cases/2026-11-29-yishen-production-casebook.md": {
+      "bytes": 14794,
+      "sha256": "ab954e048d4cdf7656fb3d2f08086d34cf5e6466461a376b3c6a10f4d005fb5e"
+    },
     "workflows/cases/project-index.md": {
-      "bytes": 5109,
-      "sha256": "c27c3eaaf6cad4084c54b74fca46a86ead6e42cd30a976d39e556aee24d3c91c"
+      "bytes": 6933,
+      "sha256": "0ee9c2fe201e00ebd1729b9dc7630328c727a53fc72885999fdb00205512c08c"
+    },
+    "workflows/methods/scene-continuity.md": {
+      "bytes": 5755,
+      "sha256": "3edf22a74098d0173117e249c46cfc7becc1f1aaeeef2ba7832726773476aaa3"
     },
     "workflows/methods/shot-checks.json": {
-      "bytes": 9124,
-      "sha256": "c55fff7e6663709049c73b4ebe760be1ead068b35f2a4ebdbe838d9b76b93ad0"
+      "bytes": 9829,
+      "sha256": "3abf63c28684b986d67a525c92e7669ada016c0bd7f7203e956c0a7c565ceb7d"
+    },
+    "workflows/README.md": {
+      "bytes": 11354,
+      "sha256": "1ed5da3caa86c51f67a8403e40ebf86bc908f49a065224b8a6bbf04c0f0dc98b"
+    },
+    "workflows/templates/scene-state.json": {
+      "bytes": 3656,
+      "sha256": "ace89464fd711b81b726ae295d53b4f6dba92ffc877ba525f4dd0f388dfe9b37"
     }
   },
   "framework_revision": "WORKFLOW-FRAMEWORK-20261121-01",
@@ -72,5 +84,7 @@
     "auto_sync_creative_skill_updates": false,
     "framework_changes": "explicit_user_request",
     "creative_skill_versions": "recorded_per_project_independently"
-  }
+  },
+  "latest_case_archive": "WF04-R01",
+  "archive_scope": "User usage retrospective and existing-check evidence references; no creativeSkillversion/source changes"
 }
