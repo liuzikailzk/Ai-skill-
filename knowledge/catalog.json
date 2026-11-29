@@ -2458,7 +2458,7 @@
         "新会话",
         "项目编号"
       ],
-      "summary": "独立编排入口与工作流001/002项目索引；按项目读取最新归档、旧编号与未解决范围，不替代创作Skill，不恢复制作。",
+      "summary": "独立编排入口与WF01—WF04项目索引；按项目读取最新归档、旧编号与未解决范围，不替代创作Skill，不恢复制作。",
       "status": "source_note",
       "kind": "source",
       "modes": [
@@ -2469,7 +2469,7 @@
         "film",
         "assets"
       ],
-      "sha256": "adfd4ed5a682cae6c401340efa1cda8e98d67bdf32369228367b6fb70e2ebff6",
+      "sha256": "1ed5da3caa86c51f67a8403e40ebf86bc908f49a065224b8a6bbf04c0f0dc98b",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
@@ -2741,12 +2741,12 @@
         "film",
         "assets"
       ],
-      "sha256": "fe13890a09d8666b5d3a9c80569000360d0a6e31378d3d492659b76b346a0909",
+      "sha256": "0ee9c2fe201e00ebd1729b9dc7630328c727a53fc72885999fdb00205512c08c",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only",
       "id": "workflow-project-index",
-      "title": "工作流001与002 项目编号和新会话接手索引",
+      "title": "工作流WF01—WF04 项目编号和新会话接手索引",
       "path": "workflows/cases/project-index.md",
       "tags": [
         "新会话",
@@ -2760,9 +2760,17 @@
         "未解决",
         "站位",
         "对话对象",
-        "验收漏检"
+        "验收漏检",
+        "WF03",
+        "工作流003",
+        "WF04",
+        "工作流004",
+        "医神",
+        "切碎",
+        "大脸",
+        "剪辑负担"
       ],
-      "summary": "按项目和归档号路由，保留旧编号；核对边关Q01/Q02/Q46及音色和实际剪接点缺口，不混用资产预算或验收。"
+      "summary": "按剧名/编号路由至最新错题本；保留医神切碎、大脸、节奏与交付未决，素材齐备和成片验收分列，不跨项目复用身份、预算及认可。"
     },
     {
       "status": "failure_case",
@@ -2863,9 +2871,57 @@
         "未解决"
       ],
       "summary": "第76集徒手改拍与身份复发、51—54语速及镜头接点、后段有脸参考冲突、【中】【下】齐镜但未听审；G01—G07局部做法，B01—B11错题候选与证据边界。"
+    },
+    {
+      "id": "workflow-yishen-casebook-20261129",
+      "title": "WF04-R01 医神制作心得与错题本",
+      "path": "workflows/cases/2026-11-29-yishen-production-casebook.md",
+      "tags": [
+        "医神出狱",
+        "医神",
+        "WF04",
+        "工作流004",
+        "错题本",
+        "切碎",
+        "大脸",
+        "近景",
+        "特写",
+        "对话",
+        "反应镜头",
+        "节奏",
+        "制作耗时",
+        "剪辑负担",
+        "遮脸参考",
+        "衣体串位",
+        "持物",
+        "动作因果",
+        "裁切救镜",
+        "旧帧",
+        "QA目录",
+        "素材齐备",
+        "漏集",
+        "合并集",
+        "失败案例",
+        "未解决"
+      ],
+      "summary": "用户指出切碎、大脸、反应与节奏问题；7项限定做法和Y01—Y16错题，保留站位/衣体/持物、导演文字进音轨、选版与QA旧帧、编号合并和交付状态边界；未重新制作或全批终审。",
+      "status": "failure_case",
+      "kind": "case",
+      "modes": [
+        "lookup",
+        "maintenance"
+      ],
+      "skills": [
+        "film",
+        "assets"
+      ],
+      "sha256": "ab954e048d4cdf7656fb3d2f08086d34cf5e6466461a376b3c6a10f4d005fb5e",
+      "rule_roots": [],
+      "owner_scope": "workflow-framework",
+      "update_trigger": "user_usage_evidence_only"
     }
   ],
-  "updated_on": "2026-11-22",
+  "updated_on": "2026-11-29",
   "last_weekly_review": {
     "path": "pending-review/2026-10-30/weekly-review.json",
     "new_candidates": 0,

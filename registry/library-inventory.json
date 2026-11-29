@@ -3875,6 +3875,14 @@
       "group": "repository"
     },
     {
+      "path": "workflows/cases/2026-11-29-yishen-evidence.json",
+      "group": "repository"
+    },
+    {
+      "path": "workflows/cases/2026-11-29-yishen-production-casebook.md",
+      "group": "repository"
+    },
+    {
       "path": "workflows/cases/project-index.md",
       "group": "repository"
     },
