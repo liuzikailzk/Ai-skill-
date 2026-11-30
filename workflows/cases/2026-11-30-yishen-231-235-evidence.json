@@ -1,0 +1,278 @@
+{
+  "archive": "WF04-R02",
+  "date": "2026-11-30",
+  "project": "医神出狱，我女儿被人关在猪圈",
+  "repositoryBase": "87c80d36da1cf83bc9057f5bc212776964a82595",
+  "scope": {
+    "primaryOriginalEpisodes": [
+      231,
+      232,
+      233,
+      234,
+      235
+    ],
+    "primaryDeliveryFiles": [
+      "230.mp4",
+      "231.mp4",
+      "232.mp4",
+      "233.mp4",
+      "234.mp4"
+    ],
+    "additionalOriginalEpisode": 236,
+    "additionalDeliveryFile": "235.mp4",
+    "numberingBasis": "User-authorized original50/51 merge and original52-329 decrement1, executed2026-11-29; original numbering remains production provenance."
+  },
+  "userFeedback": [
+    {
+      "id": "R02-F01",
+      "related": [
+        "Y02",
+        "Y03",
+        "Y09"
+      ],
+      "text": "镜头跳转过快，当前镜头一句话只讲了一个字，画面就直接跳转。"
+    },
+    {
+      "id": "R02-F02",
+      "related": [
+        "Y01",
+        "Y07"
+      ],
+      "text": "部分集数出现巨特、大脸，以及人物对着镜头说话。"
+    },
+    {
+      "id": "R02-F03",
+      "related": [
+        "Y02",
+        "Y03",
+        "Y12"
+      ],
+      "text": "同场能在20多秒或30秒完成的内容，分成4—5个生成段，导致画面不连贯。"
+    },
+    {
+      "id": "R02-F04",
+      "related": [
+        "Y01",
+        "Y02",
+        "Y03"
+      ],
+      "text": "部分镜头过短或过长，231—235尤其明显；说话可以换景别，不要话没说完就切走。"
+    }
+  ],
+  "media": [
+    {
+      "originalEpisode": 231,
+      "deliveryEpisode": 230,
+      "filename": "230.mp4",
+      "sha256": "f264d0ce5807f9e2cbb2bd2228ee2df1212edbbf36ce6d834a7d188838fce870",
+      "durationSeconds": 107.02,
+      "sampleFrames": 214,
+      "sampleFPS": 2
+    },
+    {
+      "originalEpisode": 232,
+      "deliveryEpisode": 231,
+      "filename": "231.mp4",
+      "sha256": "28dc85ec9e04d069995511b8616129dcb2649241ef39383f05d9904c168adb34",
+      "durationSeconds": 103.35,
+      "sampleFrames": 207,
+      "sampleFPS": 2
+    },
+    {
+      "originalEpisode": 233,
+      "deliveryEpisode": 232,
+      "filename": "232.mp4",
+      "sha256": "98dd6deafbd987c0999337c9358c23e8c2afe2830cfc469a6965aabf489b43b4",
+      "durationSeconds": 78.93,
+      "sampleFrames": 158,
+      "sampleFPS": 2
+    },
+    {
+      "originalEpisode": 234,
+      "deliveryEpisode": 233,
+      "filename": "233.mp4",
+      "sha256": "7aa7fd9370a4355a7819560508f75c62823b28b5a44fdb1dd25fc2587453b90a",
+      "durationSeconds": 65.34,
+      "sampleFrames": 131,
+      "sampleFPS": 2
+    },
+    {
+      "originalEpisode": 235,
+      "deliveryEpisode": 234,
+      "filename": "234.mp4",
+      "sha256": "47e42529f5fcbdc9730684cc31cdfd68dc0db119fc066007797f7795e222cb6a",
+      "durationSeconds": 65.13,
+      "sampleFrames": 130,
+      "sampleFPS": 2
+    },
+    {
+      "originalEpisode": 236,
+      "deliveryEpisode": 235,
+      "filename": "235.mp4",
+      "sha256": "3e1d5ddf0fbbd271a821e905defc4f43c4f9ab5f32cfda60d57b6c123b37b158",
+      "durationSeconds": 66.85,
+      "sampleFrames": 134,
+      "sampleFPS": 2
+    }
+  ],
+  "review": {
+    "sampleFrames": 974,
+    "contactSheets": 36,
+    "allContactSheetsVisuallyInspected": true,
+    "denseReviewWindows": [
+      {
+        "originalEpisode": 235,
+        "start": 56.9,
+        "end": 58.7,
+        "fps": 10
+      },
+      {
+        "originalEpisode": 234,
+        "start": 20.4,
+        "end": 22.6,
+        "fps": 10
+      },
+      {
+        "originalEpisode": 232,
+        "start": 72.9,
+        "end": 74.8,
+        "fps": 10
+      },
+      {
+        "originalEpisode": 234,
+        "start": 33.3,
+        "end": 34.5,
+        "fps": 10
+      }
+    ],
+    "asr": "Existing cached small Chinese transcription with auxiliary word times across6 complete source audio tracks",
+    "actualHearing": false,
+    "uninterruptedWholePlayback": false,
+    "cutDetection": "Candidate locator only; fades/matching backgrounds can be missed; opening and ending effects are not dialogue cuts.",
+    "sourceBodiesPublished": false,
+    "privateMediaPublished": false
+  },
+  "findings": [
+    {
+      "id": "R02-V01",
+      "originalEpisode": 231,
+      "deliveryEpisode": 230,
+      "ranges": [
+        [
+          0,
+          17.29
+        ],
+        [
+          24.79,
+          32.38
+        ],
+        [
+          42.88,
+          51.8
+        ]
+      ],
+      "observation": "车内开头约17秒主要保持一名说话人的同级构图；包厢多名角色依次单人正面/近轴台词覆盖，关系性构图与景别递进少。",
+      "status": "visual_sample_confirmed",
+      "limits": "这些区间不是频繁切镜的例证；不能把整集统一称为快切。正面构图本身不等于错误直视。"
+    },
+    {
+      "id": "R02-V02",
+      "originalEpisode": 232,
+      "deliveryEpisode": 231,
+      "ranges": [
+        [
+          62.13,
+          70.01
+        ],
+        [
+          73.42,
+          74.34
+        ],
+        [
+          74.34,
+          75.38
+        ]
+      ],
+      "observation": "同一女性对白由较松构图压近后持续，再回较松构图；其后约0.92秒男性反应、约1.04秒女性反应连续出现。",
+      "status": "visual_sample_and_local_dense_confirmed",
+      "limits": "同一说话者换景别本身可成立；需要评价情绪递进和反应作用，不以时长阈值自动判错。"
+    },
+    {
+      "id": "R02-V03",
+      "originalEpisode": 233,
+      "deliveryEpisode": 232,
+      "ranges": [
+        [
+          49.59,
+          55.59
+        ]
+      ],
+      "observation": "店内约6秒台词维持男主正面近轴构图，受话对象和空间关系在该构图中不明确。",
+      "status": "visual_sample_confirmed",
+      "limits": "可能存在柜台对面受话机位；是否无依据直接对观众说话仍需轴线/工程和听审复核。"
+    },
+    {
+      "id": "R02-V04",
+      "originalEpisode": 234,
+      "deliveryEpisode": 233,
+      "ranges": [
+        [
+          20.88,
+          22.04
+        ],
+        [
+          22.04,
+          33.85
+        ]
+      ],
+      "observation": "约1.17秒年轻人短问句后，切回长者约11.8秒的同级正面台词画面，较短问句与长段静态覆盖相邻。",
+      "status": "visual_sample_and_local_dense_confirmed",
+      "limits": "长短并存不是独立错误证明；本次确认构图与停留差异，节奏评价保留用户意见。转场在约33.85—34.15秒渐变，自动硬切检测曾漏过，不能把算法候选直接当真实镜头表。"
+    },
+    {
+      "id": "R02-V05",
+      "originalEpisode": 235,
+      "deliveryEpisode": 234,
+      "ranges": [
+        [
+          40.0,
+          47.63
+        ],
+        [
+          57.382,
+          58.174
+        ]
+      ],
+      "observation": "约40—47.6秒男主持盒正面讲话，空间关系弱；约57.38—58.17秒红领带男性紧正面近景，视线接近光轴，仅约0.792秒即切回黑衣男性，随后背景中仍见红领带男性。",
+      "status": "visual_sample_and_local_dense_confirmed",
+      "limits": "ASR辨出完整两字短问句，粗估57.34—57.94秒，故不将此例冒充首字后断句或漏尾字实证；是否尾音被截需实际听辨。此处为正面大脸与极短停留的具体样本，不自动称为极端巨特。"
+    },
+    {
+      "id": "R02-V06",
+      "originalEpisode": 236,
+      "deliveryEpisode": 235,
+      "ranges": [
+        [
+          4.29,
+          14.58
+        ],
+        [
+          32.13,
+          33.13
+        ]
+      ],
+      "observation": "补查重排后235文件：男主约10.3秒同级近景与其后约1秒女性短问句镜头并存。",
+      "status": "visual_sample_confirmed",
+      "limits": "本集是编号歧义覆盖，不能替代原235集；短问句也可能完整，不据秒数定断句。"
+    }
+  ],
+  "productionPlanAudit": {
+    "original231": "One car task and four28-second banquet tasks; a production task already contains several camera shots.",
+    "original235": "Same vault scene five production tasks22/28/26/26/12seconds; raw total114seconds, selected delivery65.13seconds. Props and cast change across tasks.",
+    "limit": "Task count alone does not prove needless splitting, nor that a whole114-second scene can fit a30-second job. No edit-project reconstruction or isolated performance comparison."
+  },
+  "status": "feedback_confirmed_visual_scope_recorded_not_repaired",
+  "pausedSkillUpdateRemainsPaused": true,
+  "creativeSkillVersionsUnchanged": true,
+  "newGenerationOrSpend": 0
+}

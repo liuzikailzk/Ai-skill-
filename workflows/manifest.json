@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "scope": "workflow-section-files-excluding-this-manifest",
-  "recorded_date": "2026-11-29",
+  "recorded_date": "2026-11-30",
   "files": {
     "workflows/adapters/dreama.md": {
       "bytes": 2598,
@@ -52,12 +52,20 @@
       "sha256": "5bcc123ba3bbf969889581f2946f5e1de04dd27ee3229e3709bcd0fd3e0519f8"
     },
     "workflows/cases/2026-11-29-yishen-production-casebook.md": {
-      "bytes": 14794,
-      "sha256": "ab954e048d4cdf7656fb3d2f08086d34cf5e6466461a376b3c6a10f4d005fb5e"
+      "bytes": 15315,
+      "sha256": "b1fd3d11692abec5f0e077b438c90e4d7b4560912476e373c3cafe23e1a948a5"
+    },
+    "workflows/cases/2026-11-30-yishen-231-235-cut-review.md": {
+      "bytes": 7001,
+      "sha256": "d39c5d446b5bac41f51753927f06dbca87e9e67027d61d6abce5082052c2e01b"
+    },
+    "workflows/cases/2026-11-30-yishen-231-235-evidence.json": {
+      "bytes": 8602,
+      "sha256": "f7e3799443d4655a68f95a2fb2ee26819b027b8d473c9f5bf2b9ddb6253fe5b9"
     },
     "workflows/cases/project-index.md": {
-      "bytes": 6933,
-      "sha256": "0ee9c2fe201e00ebd1729b9dc7630328c727a53fc72885999fdb00205512c08c"
+      "bytes": 7070,
+      "sha256": "4e7e53aadb3b5468ce2cd28e0d8cf53ae7b0f6cecc0aa97de3f010c77f12bc4d"
     },
     "workflows/methods/scene-continuity.md": {
       "bytes": 5755,
@@ -68,8 +76,8 @@
       "sha256": "3abf63c28684b986d67a525c92e7669ada016c0bd7f7203e956c0a7c565ceb7d"
     },
     "workflows/README.md": {
-      "bytes": 11354,
-      "sha256": "1ed5da3caa86c51f67a8403e40ebf86bc908f49a065224b8a6bbf04c0f0dc98b"
+      "bytes": 11783,
+      "sha256": "20990d07e8dbe6d9ab4af935d885ec195789a96c2bdcb7c70fae833f29dff7fa"
     },
     "workflows/templates/scene-state.json": {
       "bytes": 3656,
@@ -85,6 +93,6 @@
     "framework_changes": "explicit_user_request",
     "creative_skill_versions": "recorded_per_project_independently"
   },
-  "latest_case_archive": "WF04-R01",
-  "archive_scope": "User usage retrospective and existing-check evidence references; no creativeSkillversion/source changes"
+  "latest_case_archive": "WF04-R02",
+  "archive_scope": "User feedback and bounded visual/media evidence only; no creativeSkillsource/version changes or repair; paused Skill maintenance not resumed."
 }
