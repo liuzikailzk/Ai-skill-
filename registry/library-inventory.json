@@ -3887,6 +3887,14 @@
       "group": "repository"
     },
     {
+      "path": "workflows/cases/2026-11-30-yishen-231-235-cut-review.md",
+      "group": "repository"
+    },
+    {
+      "path": "workflows/cases/2026-11-30-yishen-231-235-evidence.json",
+      "group": "repository"
+    },
+    {
       "path": "workflows/cases/project-index.md",
       "group": "repository"
     },

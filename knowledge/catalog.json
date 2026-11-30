@@ -2469,7 +2469,7 @@
         "film",
         "assets"
       ],
-      "sha256": "1ed5da3caa86c51f67a8403e40ebf86bc908f49a065224b8a6bbf04c0f0dc98b",
+      "sha256": "20990d07e8dbe6d9ab4af935d885ec195789a96c2bdcb7c70fae833f29dff7fa",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
@@ -2741,7 +2741,7 @@
         "film",
         "assets"
       ],
-      "sha256": "0ee9c2fe201e00ebd1729b9dc7630328c727a53fc72885999fdb00205512c08c",
+      "sha256": "4e7e53aadb3b5468ce2cd28e0d8cf53ae7b0f6cecc0aa97de3f010c77f12bc4d",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only",
@@ -2904,7 +2904,7 @@
         "失败案例",
         "未解决"
       ],
-      "summary": "用户指出切碎、大脸、反应与节奏问题；7项限定做法和Y01—Y16错题，保留站位/衣体/持物、导演文字进音轨、选版与QA旧帧、编号合并和交付状态边界；未重新制作或全批终审。",
+      "summary": "用户指出切碎、大脸、反应与节奏问题；7项限定做法和Y01—Y16错题，保留站位/衣体/持物、导演文字进音轨、选版与QA旧帧、编号合并和交付状态边界；未重新制作或全批终审。 11月30日追加R02原231—235定点复核入口，原错误状态保留。",
       "status": "failure_case",
       "kind": "case",
       "modes": [
@@ -2915,13 +2915,62 @@
         "film",
         "assets"
       ],
-      "sha256": "ab954e048d4cdf7656fb3d2f08086d34cf5e6466461a376b3c6a10f4d005fb5e",
+      "sha256": "b1fd3d11692abec5f0e077b438c90e4d7b4560912476e373c3cafe23e1a948a5",
+      "rule_roots": [],
+      "owner_scope": "workflow-framework",
+      "update_trigger": "user_usage_evidence_only"
+    },
+    {
+      "id": "workflow-yishen-cut-review-20261130",
+      "title": "WF04-R02 医神231—235景别与对白切点复核",
+      "path": "workflows/cases/2026-11-30-yishen-231-235-cut-review.md",
+      "tags": [
+        "医神",
+        "医神出狱",
+        "WF04",
+        "工作流004",
+        "错题本",
+        "231",
+        "232",
+        "233",
+        "234",
+        "235",
+        "236",
+        "首字即切",
+        "断句",
+        "台词没说完",
+        "巨特",
+        "大脸",
+        "直视镜头",
+        "对镜头说话",
+        "受话对象",
+        "同场拆段",
+        "生成段",
+        "景别",
+        "反应镜头",
+        "长短失衡",
+        "节奏",
+        "编号映射",
+        "失败案例",
+        "未解决"
+      ],
+      "summary": "用户四条反馈与六份重排文件的974帧取样、四处局部加密和ASR定位；给出长短镜、近轴大脸及同场任务记录，区分画面切换与断音，未修复或实际听审。",
+      "status": "failure_case",
+      "kind": "case",
+      "modes": [
+        "lookup",
+        "maintenance"
+      ],
+      "skills": [
+        "film"
+      ],
+      "sha256": "d39c5d446b5bac41f51753927f06dbca87e9e67027d61d6abce5082052c2e01b",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
     }
   ],
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-11-30",
   "last_weekly_review": {
     "path": "pending-review/2026-10-30/weekly-review.json",
     "new_candidates": 0,
