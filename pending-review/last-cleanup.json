@@ -1,8 +1,46 @@
 {
-  "date": "2026-10-23",
-  "source_commit": "0d04b83b094f2fa6b17dd1ec7c548dbedc501102",
-  "manual": true,
+  "date": "2026-11-30",
+  "source_commit": "0c87807ceaee075bfb8a7a2e905979c4a94e1079",
+  "manual": false,
   "archived_count": 0,
-  "retained_count": 8,
-  "summary": "pending-review/archive/archive-summary-2026-10.md"
+  "retained_count": 21,
+  "summary": "pending-review/archive/archive-summary-2026-11.md",
+  "timezone": "Asia/Shanghai",
+  "recent_start": "2026-11-24",
+  "recent_end": "2026-11-30",
+  "retained_count_unit": "candidate_filename_matches_including_non_candidate_record",
+  "retained_candidate_count": 20,
+  "retained_non_candidate_record_count": 1,
+  "active_index_count": 20,
+  "backup": {
+    "branch": "backup/pre-pending-cleanup-20261130-0c87807",
+    "commit": "0c87807ceaee075bfb8a7a2e905979c4a94e1079",
+    "tree": "367d80abafd7bf5c34c6cb2835cef21354b0fbdd",
+    "remote_ref_readback_verified": true,
+    "recoverable_git_bundle_verified": true
+  },
+  "execution": {
+    "preview_command": "python3 tools/pending_review.py compact --date 2026-11-30 --source-commit 0c87807ceaee075bfb8a7a2e905979c4a94e1079",
+    "apply_command": "python3 tools/pending_review.py compact --date 2026-11-30 --source-commit 0c87807ceaee075bfb8a7a2e905979c4a94e1079 --apply",
+    "preview_and_apply_plan_equal": true,
+    "fixed_head_verified": true,
+    "eligible_count": 0,
+    "original_files_verified_unchanged": 21,
+    "deleted_paths": []
+  },
+  "terminal_evidence_review": {
+    "scope": "全部21份匹配文件的候选元数据；不顺延读取历史正文",
+    "verified_final_decision_count": 0,
+    "reason": "20个候选均无可核实archive_decision；未以年龄、candidate/active状态或审计PR合并代替最终人类决定。"
+  },
+  "index_normalization": {
+    "preserved_existing_candidate_entries": 20,
+    "preserved_existing_reasons_and_followup_paths": true,
+    "excluded_non_candidate_record": {
+      "source_path": "pending-review/2026-11-14/candidate-selection.json",
+      "source_commit": "0c87807ceaee075bfb8a7a2e905979c4a94e1079",
+      "sha256": "9b430951ab43f35c91f0e470edb25668da1286f500be93f7daafb53a03979aba",
+      "reason": "该文件明确candidate=null、existing_knowledge_practice_only；为选题记录，不新增为候选，原文件保留。"
+    }
+  }
 }
