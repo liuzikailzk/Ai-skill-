@@ -5,7 +5,7 @@ description: 把影视剧本、短剧、互动剧和动作场面转为动态镜�
 
 # 影视分镜
 
-当前发布版本：**1.4.17**（V1.4.17）。事实见 [version.json](version.json)。本次明确情绪修辞的画面转译，未新增经验证的制作技巧。
+当前发布版本：**1.4.18**（V1.4.18）。事实见 [version.json](version.json)。本次接入统一剧梦操作手册，明确状态参考、去脸、上传绑定、并行和交付操作；创作判断与情绪修辞规则保留，未新增经验证的制作技巧。
 
 ## 先按交付选择读取
 
@@ -25,6 +25,8 @@ description: 把影视剧本、短剧、互动剧和动作场面转为动态镜�
 
 正式逐镜交付使用一镜一份完整输入、起止秒数、景别/机位与运镜、动作和首帧/素材说明；参考绑定、状态衔接及完整风格词按交付正文检查。检查在内部完成，向用户交成果、必要设置和真实限制。历史open项保留，不能因文档精简宣布已解决。
 
+使用剧梦执行时，先直接读取[剧梦操作手册](../../workflows/adapters/dreama.md)的开工顺序、参考处理与绑定要求，再按当前操作读取相应段落。站位实帧只负责空间/动作状态，身份使用对应角色资产；禁止把角色贴进截图、叠脸或将带脸站位图混作身份参考。上传后核图与真实ID，保存后读回引用；不等整集完成才推进其他已就绪独立节点。手册与创作正文分别履责，阅读不等于实操或质量通过。
+
 ## 直接引用：命中才读
 
 | 用途 | 正文 |
@@ -37,6 +39,7 @@ description: 把影视剧本、短剧、互动剧和动作场面转为动态镜�
 | 当前视频模型、模式与时长 | [film-model](../../knowledge/shared/model-capability-gate.md) |
 | 参考、首帧及风格信息分工 | [film-input](../../knowledge/shared/input-and-style.md) |
 | 独立逐镜输入与交付检查 | [film-delivery](references/creative-delivery-policy.md) |
+| 剧梦执行：接入、站位去脸、上传引用、并行、检查与导出 | [dreama-operations](../../workflows/adapters/dreama.md) |
 | 动态图片的光影、支撑与接触 | [film-motion](../../knowledge/shared/motion-readiness-policy.md) |
 | 跨媒介适配 | [film-adapt](references/cross-skill-adaptation.md) |
 | 具体旧问题的复查 | [四项open](references/improvements/2026-10-16.md)、[严重open](references/improvements/2026-10-24.md) |

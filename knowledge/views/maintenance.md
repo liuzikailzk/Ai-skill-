@@ -32,3 +32,4 @@
 | workflow-baling-dahun-feedback-20261124 | failure_case；第76集徒手改拍与身份复发、51—54语速及镜头接点、后段有脸参考冲突、【中】【下】齐镜但未听审；G01—G07局部做法，B01—B11错题候选与证据边界。 | workflows/cases/2026-11-24-baling-dahun-feedback.md |
 | workflow-yishen-casebook-20261129 | failure_case；用户指出切碎、大脸、反应与节奏问题；7项限定做法和Y01—Y16错题，保留站位/衣体/持物、导演文字进音轨、选版与QA旧帧、编号合并和交付状态边界；未重新制作或全批终审。 11月30日追加R02原231—235定点复核入口，原错误状态保留。 | workflows/cases/2026-11-29-yishen-production-casebook.md |
 | workflow-yishen-cut-review-20261130 | failure_case；用户四条反馈与六份重排文件的974帧取样、四处局部加密和ASR定位；给出长短镜、近轴大脸及同场任务记录，区分画面切换与断音，未修复或实际听审。 | workflows/cases/2026-11-30-yishen-231-235-cut-review.md |
+| workflow-dreama-operations | user_control_rule；统一已有剧梦操作：项目/集镜ID、正确实帧、去脸验图、上传查回、真实绑定、独立节点并行、选版导出和故障恢复；历史操作与当前帮助验证分开记录。 | workflows/adapters/dreama.md |

@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "release_id": "FIGURATIVE-LANGUAGE-20261118-01",
-  "purpose": "Translate emotional figurative language into visible acting without inventing literal effects.",
-  "source_commit": "d336325d994ec0db4f09c266498b6f9db1bfc6a9",
+  "release_id": "DREAMA-OPERATIONS-20261201-01",
+  "purpose": "Canonical Dreama operating manual and direct filmSkill routing; no new verified creative capability.",
+  "source_commit": "8a0a9c19cdb3ca2e63b2ffe8079e2d6b1787c7a0",
   "skills": {
     "manga-reasoning-storyboard": {
       "path": "skills/manga-reasoning-storyboard",
@@ -274,9 +274,9 @@
     },
     "script-video-shot-director": {
       "path": "skills/script-video-shot-director",
-      "version": "1.4.17",
+      "version": "1.4.18",
       "file_count": 115,
-      "content_sha256": "1a80a08279937b010eea4ccbfb24417331e693d186f380bcf48906d62db8005a",
+      "content_sha256": "0884dd0536315b716296f5e58aea43f5d3b7607d95ee7cabf07c5ecc90d7fc29",
       "files": {
         "agents/openai.yaml": {
           "bytes": 508,
@@ -694,9 +694,9 @@
           "git_blob_sha": "d04bba6c6961202903a4bff118a30ee0d05efa4a"
         },
         "references/audit/registry.json": {
-          "bytes": 905,
-          "sha256": "4d7b25a064064bdca100871a46f58bd9de10a9910b98a66f86afdd3c4e5ce2cf",
-          "git_blob_sha": "c623279f48291abf2a3b0924a565cfad3cdd7be7"
+          "bytes": 903,
+          "sha256": "5b2abbf512b5c1b4dba864fa3dfaa1be2f8439d0d3a5d54744be9835b83605f9",
+          "git_blob_sha": "a00ae16cc44a0462020e90024a85ad1cd599da56"
         },
         "references/case-ingestion-policy.md": {
           "bytes": 491,
@@ -784,9 +784,9 @@
           "git_blob_sha": "f5eab53673db25fb7c578b6dbd8fef985293a63a"
         },
         "references/learning-log.md": {
-          "bytes": 54721,
-          "sha256": "ace69da4f5b36914190feb9304e95bf85a50be7d966c6cc54556c365388fab25",
-          "git_blob_sha": "35893e603c4d6137eb21ca830d2e4425968b1802"
+          "bytes": 56186,
+          "sha256": "2eb8e22b6de9336baa92f787b63e9f63d4178d61c6da153fd8ff9bf8be173141",
+          "git_blob_sha": "04d6dce4e57558753280de595ea368289a46b2a6"
         },
         "references/learning-policy.md": {
           "bytes": 479,
@@ -839,9 +839,9 @@
           "git_blob_sha": "e3799491676db75431d0d7c0ce49894cc260a044"
         },
         "SKILL.md": {
-          "bytes": 5388,
-          "sha256": "1b2a8aae594d1646b06c310e6a6a6b129ec3cffa00ff3438eaebee73968f9c58",
-          "git_blob_sha": "2cc17662f83138fdd412528d9161b1c1ce53b301"
+          "bytes": 6160,
+          "sha256": "0ab46a3078d4fe6824f3ddb92505ecad3af4308cf68a5b9909e5e8b91ff3ee74",
+          "git_blob_sha": "bc21f36e59168a8a752a6ad4e73dfcb9e0c7d4d7"
         },
         "tests/test_audit_gate.py": {
           "bytes": 4284,
@@ -849,9 +849,9 @@
           "git_blob_sha": "6a06042eedade5015cd139dc10b1c0f624a3a38e"
         },
         "version.json": {
-          "bytes": 2547,
-          "sha256": "670966c3c8dd81806e8afa6dac3340cb9ea18a61b5c9d80f002326da16b231c4",
-          "git_blob_sha": "3aa44f9ad596aa6f7f30014eeecd1bb61f863ab5"
+          "bytes": 2592,
+          "sha256": "8dffde7b03b137399a93068c488191d68db7d1334905067f2801ea88b7e76659",
+          "git_blob_sha": "ec9e8f0b5a62a4d98f868c29f3441adf6270c4ea"
         }
       }
     },
@@ -1122,7 +1122,7 @@
     "balance_before": 8,
     "balance_after": 7
   },
-  "previous_release_id": "WEEKLY-MAINTENANCE-20261117-01",
+  "previous_release_id": "FIGURATIVE-LANGUAGE-20261118-01",
   "last_audit_ledger_update": "2026-11-12",
   "last_weekly_review_integrity_update": {
     "review_id": "FRIDAY-REVIEW-20261023-01",
@@ -1244,13 +1244,13 @@
     },
     "README.md": {
       "bytes": 20441,
-      "sha256": "ad6a4646a81764bafa2b6bfbf2fd323b965d8875d0af246c3e5f13132083e403",
-      "git_blob_sha": "61d6639bb3f7a0cc9e85dec3e5a74dbd5c185291"
+      "sha256": "33e8f71eeb7e9db41382a7f9290061cb5169e955bdd6a97a42e233a4fb08f458",
+      "git_blob_sha": "ce3ec41d4c8e7c58313653c5f419df0f619616c7"
     },
     "knowledge/catalog.json": {
-      "bytes": 82935,
-      "sha256": "d168e5dc232e698331b7ead385f2b6b45ed82ab1ce8650cbfd330d578d9e9a3a",
-      "git_blob_sha": "d2e15bc4857954940f9d961d4c82bc0c95a497e6"
+      "bytes": 84689,
+      "sha256": "e7a963f9058229b65963e98907d0fd12907d77a97f6d81100680d7d52dcd67e5",
+      "git_blob_sha": "41984afc0c7de859bc9c4255232ca2030854d619"
     },
     "knowledge/learning.md": {
       "bytes": 7180,
@@ -1298,14 +1298,14 @@
       "git_blob_sha": "a7cf9330a64edab34892cb2c0849e60dfc9fbe69"
     },
     "knowledge/views/lookup.md": {
-      "bytes": 20125,
-      "sha256": "c39b8d92e62632d101232462520a7b63a01f61b5207b423c03f5f9f996338ff6",
-      "git_blob_sha": "3c9c9b81c017e27510ada324d6dadf8c664389a7"
+      "bytes": 20414,
+      "sha256": "c304b47ff679ce39b89f054b96c46472ddb4ec37f4b538300bf88636b1f9c7f1",
+      "git_blob_sha": "2c6ccbd808c4d389af26d4ba4f244923e8e830bc"
     },
     "knowledge/views/maintenance.md": {
-      "bytes": 6589,
-      "sha256": "568f830043526bfd128ce371b5a77aaa83df31d871b5cdc44249250a9f3c915b",
-      "git_blob_sha": "495ff42277ba485f201a77e941dafe076706b545"
+      "bytes": 6878,
+      "sha256": "5bd6352620f8b32fb5a5dc416476b9308bc15bbdf4700d12b9b3ee93c9e5f0dc",
+      "git_blob_sha": "f97f13eb981752a0cf06dad84de9297f0ca0b763"
     },
     "knowledge/views/production-assets.md": {
       "bytes": 2475,
@@ -1313,9 +1313,9 @@
       "git_blob_sha": "85510161ec82ed01ff50d1d336d62bd4683c7278"
     },
     "knowledge/views/production-film.md": {
-      "bytes": 6078,
-      "sha256": "2f3d0212481e37ee938ba1c09ca18943c43812f374b2761671fc9c8406b7f417",
-      "git_blob_sha": "dead3d657722937091fbee09ca3c868fd0355510"
+      "bytes": 6367,
+      "sha256": "b1f39159fda51983440395420925b18da4984971df900da5b235fca8b184a2b5",
+      "git_blob_sha": "aa8885ba9c124dd245c92623a01afcac4ff617a5"
     },
     "knowledge/views/production-manga.md": {
       "bytes": 2777,
@@ -1323,9 +1323,9 @@
       "git_blob_sha": "e31c4f40f7e76914add51c7ae2764c72da05030a"
     },
     "registry/library-inventory.json": {
-      "bytes": 107572,
-      "sha256": "f7cdbe5d0590db4af9b611c9582f2f89034edde33d69d55707ba8a5a6dbc3dee",
-      "git_blob_sha": "6aa2f5619dc2628cc857dc581d1ce0eec6f07568"
+      "bytes": 107810,
+      "sha256": "fb6a30a3e9d5b6526d05828a489e3173f2e6367d2396298dc8ec9f5271d2bce3",
+      "git_blob_sha": "1fd8c0502765a17671b2af2e4bb9dc0ba9668339"
     },
     "requirements-dev.txt": {
       "bytes": 14,
@@ -1454,9 +1454,10 @@
     }
   },
   "last_maintenance_integrity_update": {
-    "date": "2026-11-17",
-    "revision": "WEEKLY-MAINTENANCE-20261117-01",
-    "basis_commit": "88dea04a352e11ff72fc4a9038b98a3fa570cffa"
+    "date": "2026-12-01",
+    "revision": "DREAMA-OPERATIONS-20261201-01",
+    "basis_commit": "8a0a9c19cdb3ca2e63b2ffe8079e2d6b1787c7a0",
+    "scope": "Explicit user-authorized Dreama manual consolidation and film entry routing; paused creative draft excluded."
   },
   "last_prompt_rule_integrity_update": {
     "date": "2026-11-18",

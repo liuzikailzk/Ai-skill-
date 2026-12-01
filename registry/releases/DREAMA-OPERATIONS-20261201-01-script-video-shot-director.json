@@ -1,0 +1,30 @@
+{
+  "release_id": "DREAMA-OPERATIONS-20261201-01",
+  "version_policy_revision": "PATCH-FIRST-20261025-01",
+  "version": "1.4.18",
+  "kind": "patch",
+  "change_category": "maintenance",
+  "date": "2026-12-01",
+  "skills": [
+    "script-video-shot-director"
+  ],
+  "previous_versions": {
+    "script-video-shot-director": "1.4.17"
+  },
+  "authorization": {
+    "date": "2026-12-01",
+    "quote": "专门属于剧梦的操作手册……包括站位截图，怎么把脸蒙住，上传……在Skill里面写一个专门属于剧梦的操作手册",
+    "scope": "统一已有剧梦操作，扩写唯一适配手册并接入影视Skill直接入口；不执行新项目、不发布未验技巧、不合并此前暂停的导演细则草稿"
+  },
+  "scope": "Existing Dreama adapter becomes canonical operating manual; film entry routes directly; one blank operation record template. Other creative bodies, skill versions, learning, votes and credits unchanged.",
+  "manual": "workflows/adapters/dreama.md",
+  "template": "workflows/templates/dreama-shot-record.json",
+  "manual_revision": "DREAMA-OPERATIONS-20261201-01",
+  "no_new_verified_capability": true,
+  "validation_scope": "Existing project records and2026-12-01CLI1.0.5version/help only; static repository checks separately recorded. No new platform writes or generation.",
+  "previous_paused_draft_included": false,
+  "rollback": {
+    "commit": "8a0a9c19cdb3ca2e63b2ffe8079e2d6b1787c7a0",
+    "branch": "codex/backup-dreama-manual-20261201-8a0a9c1"
+  }
+}
