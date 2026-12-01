@@ -2691,6 +2691,10 @@
       "group": "registry"
     },
     {
+      "path": "registry/releases/DREAMA-OPERATIONS-20261201-01-script-video-shot-director.json",
+      "group": "registry"
+    },
+    {
       "path": "registry/releases/FIGURATIVE-LANGUAGE-20261118-01-manga-reasoning-storyboard.json",
       "group": "registry"
     },
@@ -3908,6 +3912,10 @@
     },
     {
       "path": "workflows/methods/shot-checks.json",
+      "group": "repository"
+    },
+    {
+      "path": "workflows/templates/dreama-shot-record.json",
       "group": "repository"
     },
     {

@@ -99,6 +99,30 @@
     "脸色铁青": [
       "修辞",
       "表情转译"
+    ],
+    "剧梦怎么操作": [
+      "剧梦",
+      "操作手册"
+    ],
+    "站位图怎么放": [
+      "站位图",
+      "真实引用",
+      "保存读回"
+    ],
+    "人物叠图": [
+      "不要叠图",
+      "叠脸",
+      "去脸"
+    ],
+    "不要一集一集生": [
+      "剧梦",
+      "并行",
+      "跨集"
+    ],
+    "同时生多个": [
+      "剧梦",
+      "并行",
+      "任务队列"
     ]
   },
   "entries": [
@@ -1158,7 +1182,7 @@
         "assets",
         "manga"
       ],
-      "sha256": "85bc7947b78a7c62724788d79c5308ab48b66b974853892e78bf68609d4b0ae7",
+      "sha256": "13c2f9a78588ba6a15cd9d4a5258ff25ee2ebb4cbb22b18becec7e709b13bdf0",
       "kind": "rule",
       "rule_roots": [
         "knowledge/maintenance.md"
@@ -2469,7 +2493,7 @@
         "film",
         "assets"
       ],
-      "sha256": "20990d07e8dbe6d9ab4af935d885ec195789a96c2bdcb7c70fae833f29dff7fa",
+      "sha256": "49671167dac1b1cb8d4cc7a9d181fe0e13595482c482a695657280a997100f62",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
@@ -2968,9 +2992,57 @@
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
+    },
+    {
+      "id": "workflow-dreama-operations",
+      "title": "剧梦专用操作手册",
+      "path": "workflows/adapters/dreama.md",
+      "tags": [
+        "剧梦",
+        "Dreama",
+        "操作手册",
+        "软件操作",
+        "CLI",
+        "站位图",
+        "截图",
+        "实帧",
+        "蒙脸",
+        "去脸",
+        "不要叠图",
+        "叠脸",
+        "衣体冲突",
+        "本地上传",
+        "素材库",
+        "真实引用",
+        "保存读回",
+        "并行",
+        "跨集",
+        "任务队列",
+        "选版",
+        "裁点",
+        "导出",
+        "重新加载"
+      ],
+      "summary": "统一已有剧梦操作：项目/集镜ID、正确实帧、去脸验图、上传查回、真实绑定、独立节点并行、选版导出和故障恢复；历史操作与当前帮助验证分开记录。",
+      "status": "user_control_rule",
+      "kind": "rule",
+      "modes": [
+        "production",
+        "lookup",
+        "maintenance"
+      ],
+      "skills": [
+        "film"
+      ],
+      "sha256": "18c2cd0286fcf982500e2bd84a8479b64642303b237e34b56bf36f3b9048e514",
+      "rule_roots": [
+        "skills/script-video-shot-director/SKILL.md"
+      ],
+      "owner_scope": "workflow-framework",
+      "update_trigger": "user_usage_evidence_only"
     }
   ],
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-01",
   "last_weekly_review": {
     "path": "pending-review/2026-10-30/weekly-review.json",
     "new_candidates": 0,
