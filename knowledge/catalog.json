@@ -149,7 +149,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "bf9b0fcf42ff1753665c57dbf4e0cfe608f06b35885d27f01e46c78140645ee2",
+      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
       "kind": "rule",
       "section": "收到剧本后的流程",
       "context_sections": [
@@ -189,7 +189,7 @@
       "skills": [
         "assets"
       ],
-      "sha256": "2d4f33a069b6bbef41c1140af711ba2c5c351b630ffc804716ad105ff125582c",
+      "sha256": "e784c904d1b52af968733c8210e9bfbea00649db54a796ec1d3cd6ccb9827cd5",
       "kind": "rule",
       "rule_roots": [
         "skills/script-visual-assets/SKILL.md"
@@ -455,7 +455,7 @@
         "画风",
         "确认"
       ],
-      "summary": "沿用已确认信息，只补影响制作的关键缺口。",
+      "summary": "承接剧本解析阶段已确认的时代、世界、对标和整体风格；只补关键缺口，避免重复确认。",
       "status": "existing_rule",
       "modes": [
         "production",
@@ -467,7 +467,7 @@
         "film",
         "manga"
       ],
-      "sha256": "cac53ef0786b6132903d96443f79e711cd093644a8d9c469bf50ac2c8c646542",
+      "sha256": "303bdf2f670554766270b718fc33d72c6cc9f66f7ddd3ced62205b26e1c3bc42",
       "aliases": [
         "manga-style"
       ],
@@ -545,7 +545,7 @@
         "画风",
         "确认"
       ],
-      "summary": "沿用已确认信息，只补影响制作的关键缺口。",
+      "summary": "承接剧本解析阶段已确认的时代、世界、对标和整体风格；只补关键缺口，避免重复确认。",
       "status": "existing_rule",
       "modes": [
         "production",
@@ -556,7 +556,7 @@
       "skills": [
         "assets"
       ],
-      "sha256": "9948935721a946f61741c50b14448089cad5a88ec1ca99cdc973b769419c4342",
+      "sha256": "3adf22e539554b393d21a60b72c5ff047d7c15430b3561bc97ca35699b72ee9c",
       "kind": "rule",
       "rule_roots": [
         "skills/script-visual-assets/SKILL.md"
@@ -1182,7 +1182,7 @@
         "assets",
         "manga"
       ],
-      "sha256": "13c2f9a78588ba6a15cd9d4a5258ff25ee2ebb4cbb22b18becec7e709b13bdf0",
+      "sha256": "db7994e380b76070372159a53768b571af7c4bb4a0bb7ce4df711b069090b009",
       "kind": "rule",
       "rule_roots": [
         "knowledge/maintenance.md"
@@ -1987,7 +1987,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "bf9b0fcf42ff1753665c57dbf4e0cfe608f06b35885d27f01e46c78140645ee2",
+      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
       "kind": "method",
       "section": "建立人物关系",
       "context_sections": [
@@ -2021,7 +2021,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "bf9b0fcf42ff1753665c57dbf4e0cfe608f06b35885d27f01e46c78140645ee2",
+      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
       "kind": "method",
       "section": "情感与爱情戏",
       "context_sections": [
@@ -2054,7 +2054,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "bf9b0fcf42ff1753665c57dbf4e0cfe608f06b35885d27f01e46c78140645ee2",
+      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
       "kind": "method",
       "section": "喜剧",
       "context_sections": [
@@ -2087,7 +2087,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "bf9b0fcf42ff1753665c57dbf4e0cfe608f06b35885d27f01e46c78140645ee2",
+      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
       "kind": "method",
       "section": "悬疑",
       "context_sections": [
@@ -2118,7 +2118,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "bf9b0fcf42ff1753665c57dbf4e0cfe608f06b35885d27f01e46c78140645ee2",
+      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
       "kind": "method",
       "section": "职场与权力戏",
       "context_sections": [
@@ -2149,7 +2149,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "bf9b0fcf42ff1753665c57dbf4e0cfe608f06b35885d27f01e46c78140645ee2",
+      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
       "kind": "method",
       "section": "声音处理",
       "context_sections": [
@@ -2288,10 +2288,16 @@
         "眼睛发光",
         "两眼通红",
         "兴奋",
-        "表情转译"
+        "表情转译",
+        "时代",
+        "世界设定",
+        "视觉锚点",
+        "对标",
+        "整体风格",
+        "资产交接"
       ],
-      "summary": "全量阅读后分层解析；分别记录事实、解释、局部变化与源段落，不靠标签改剧情；情绪修辞转成有对象的可见表演，区分生理变化与真实特效，保留原对白。",
-      "sha256": "099add7d35014b683f02ccd62f1a78039b6440dbf677f517422755a0aea02ed8",
+      "summary": "完整阅读后按全剧、场景、节拍解析并保留原文依据；面向制作时前置时代、世界、对标与整体风格并向资产和分镜交接，事实与设计分开；情绪修辞转为可见表演。",
+      "sha256": "98f059ea803f5cbadd9dcb08ae5fedef89b950788370927d64cd56179be0d037",
       "rule_roots": [
         "skills/manga-reasoning-storyboard/SKILL.md",
         "skills/script-video-shot-director/SKILL.md",
@@ -2350,7 +2356,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "bf9b0fcf42ff1753665c57dbf4e0cfe608f06b35885d27f01e46c78140645ee2",
+      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
       "kind": "method",
       "section": "遵循因果顺序",
       "context_sections": [
@@ -2382,7 +2388,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "bf9b0fcf42ff1753665c57dbf4e0cfe608f06b35885d27f01e46c78140645ee2",
+      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
       "kind": "method",
       "section": "保持动作连续性",
       "context_sections": [

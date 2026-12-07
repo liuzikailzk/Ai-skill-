@@ -1,0 +1,27 @@
+{
+  "release_id": "WORLD-STYLE-ANALYSIS-20261207-01",
+  "version_policy_revision": "PATCH-FIRST-20261025-01",
+  "version": "1.4.17",
+  "kind": "patch",
+  "change_category": "governance",
+  "date": "2026-12-07",
+  "skills": [
+    "script-visual-assets"
+  ],
+  "previous_versions": {
+    "script-visual-assets": "1.4.16"
+  },
+  "authorization": {
+    "date": "2026-12-07",
+    "quote": "确定时代与世界，查找对标，统一风格，这个是不是可以加到前面解析剧本的规则里面，这样会更方便？因为一般都是先解析剧本，然后再是资产",
+    "scope": "将面向制作的时代、世界、对标和整体风格前移到剧本解析阶段；下游承接已确认结果，保留事实、设计选择及确认边界。"
+  },
+  "scope": "Shared world/style preparation moves into production-oriented script analysis; asset and shot creation reuse the same confirmed project record.",
+  "no_new_verified_capability": true,
+  "credit_delta": 0,
+  "validation_scope": "Repository consistency and document review; no generated-media evaluation.",
+  "rollback": {
+    "commit": "78705238c7b33afdef18179ff70587b2c8e0072f",
+    "branch": "backup/pre-world-style-analysis-20261207"
+  }
+}
