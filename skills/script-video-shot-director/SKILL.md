@@ -5,7 +5,7 @@ description: 把影视剧本、短剧、互动剧和动作场面转为动态镜�
 
 # 影视分镜
 
-当前发布版本：**1.4.19**（V1.4.19）。事实见 [version.json](version.json)。本次将时代、世界与整体风格前移至剧本解析，后续直接承接；未新增已验证制作技巧。
+当前发布版本：**1.4.20**（V1.4.20）。事实见 [version.json](version.json)。本次将官方查新与逐集卡审预检加入制作向剧本解析第一步，并交接后续资产、分镜与宣发；未新增已验证制作技巧。
 
 ## 先按交付选择读取
 
@@ -27,12 +27,14 @@ description: 把影视剧本、短剧、互动剧和动作场面转为动态镜�
 
 使用剧梦执行时，先直接读取[剧梦操作手册](../../workflows/adapters/dreama.md)的开工顺序、参考处理与绑定要求，再按当前操作读取相应段落。站位实帧只负责空间/动作状态，身份使用对应角色资产；禁止把角色贴进截图、叠脸或将带脸站位图混作身份参考。上传后核图与真实ID，保存后读回引用；不等整集完成才推进其他已就绪独立节点。手册与创作正文分别履责，阅读不等于实操或质量通过。
 
-面向制作的剧本解析先完成时代、世界与整体风格基准；资产和分镜承接同一记录，只补缺项。纯剧情分析不自动启动视觉对标或制作，详见本页直接引用的 script-analysis。
+面向制作的剧本解析第一步执行官方查新与逐集卡审预检，直接选择本页的 content-compliance、compliance-sources 和 script-analysis；通读后确定时代、世界与整体风格。资产、分镜和宣发承接同一修改清单与项目基准，只补适用缺项。纯剧情问答不自动扩成整剧审查或启动制作；卡审仅给有依据的风险与改法，不保证通过。
 
 ## 直接引用：命中才读
 
 | 用途 | 正文 |
 |---|---|
+| 制作向解析第一步、逐集卡审与修改交接 | [content-compliance](../../knowledge/shared/content-compliance-policy.md) |
+| 至少三家政府来源、平台规则与实际核验记录 | [compliance-sources](../../knowledge/shared/content-compliance-sources.json) |
 | 理解原文、组织镜头 | [film-core](references/production-core.md) |
 | 打斗、受力及表演方法 | [action](references/direction-and-action.md) |
 | 全剧、场景、节拍与原文依据 | [script-analysis](../../knowledge/shared/script-analysis-policy.md) |

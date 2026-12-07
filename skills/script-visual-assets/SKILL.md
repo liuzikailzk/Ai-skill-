@@ -5,7 +5,7 @@ description: 从剧本、已确认设定或设计需求制作静态视觉资产�
 
 # 任务式读取入口
 
-当前发布版本：**1.4.17**（V1.4.17）。事实见 [version.json](version.json)。本次将时代、世界与整体风格前移至剧本解析，后续直接承接；未新增已验证制作技巧。
+当前发布版本：**1.4.18**（V1.4.18）。事实见 [version.json](version.json)。本次将官方查新与逐集卡审预检加入制作向剧本解析第一步，并交接后续资产、分镜与宣发；未新增已验证制作技巧。
 
 版本规则：保持 `V1.次.修`；日常整理/治理与优化只升第三段，`1.0.9→1.0.10` 不进位。仅新增实测有效制作能力且通过既有审核与用户确认才升次版本；已发布历史保留。
 
@@ -43,12 +43,14 @@ description: 从剧本、已确认设定或设计需求制作静态视觉资产�
 
 人物外形与服装、场景空间、道具单一状态分别锁定；只制作用户指定类别和范围。基础场景不混入人物与剧情活动道具，状态帧不冒充基础资产。这些基础素材约束不禁止海报成品中的人物、文字、背景及设计光影。
 
-面向制作的剧本解析先完成时代、世界与整体风格基准；资产和分镜承接同一记录，只补缺项。纯剧情分析不自动启动视觉对标或制作，详见本页直接引用的 script-analysis。
+面向制作的剧本解析第一步执行官方查新与逐集卡审预检，直接选择本页的 content-compliance、compliance-sources 和 script-analysis；通读后确定时代、世界与整体风格。资产、分镜和宣发承接同一修改清单与项目基准，只补适用缺项。纯剧情问答不自动扩成整剧审查或启动制作；卡审仅给有依据的风险与改法，不保证通过。
 
 ## 按任务选择的直接引用
 
 | 需要处理的问题 | 正文（命中才读） |
 |---|---|
+| 制作向解析第一步、逐集卡审与修改交接 | [content-compliance](../../knowledge/shared/content-compliance-policy.md) |
+| 至少三家政府来源、平台规则与实际核验记录 | [compliance-sources](../../knowledge/shared/content-compliance-sources.json) |
 | 宣传海报、封面、横幅、产品展示与包装装饰 | [assets-design](references/graphic-design.md) |
 | 人物、服装、场景与道具资产 | [assets-core](references/production-core.md) |
 | 前期风格与对标（assets） | [assets-style](references/style-preproduction-policy.md) |

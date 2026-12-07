@@ -13,5 +13,7 @@
 | failure-light-assets | failure_case；光源消失后反光、支撑不足、漏交动态词；仅失败预警，禁止作为正面范例，不重做本片。 | skills/script-visual-assets/references/failures/2026-10-24-borrowed-light.md |
 | skill-refresh | existing_rule；实际读取固定commit，相关规则更新即重审全部当前交付；旧基线未知也重审；保留项目事实并交完整新版。 | knowledge/skill-refresh.md |
 | assets-design | user_control_rule；用户职责规则：海报/封面/展示图及卡片/装饰的文案、版式、尺寸和素材交付检查；不套影视基础素材限制，效果待实际验证。 | skills/script-visual-assets/references/graphic-design.md |
-| script-analysis | user_control_rule；完整阅读后按全剧、场景、节拍解析并保留原文依据；面向制作时前置时代、世界、对标与整体风格并向资产和分镜交接，事实与设计分开；情绪修辞转为可见表演。 | knowledge/shared/script-analysis-policy.md |
+| script-analysis | user_control_rule；制作向解析第一步先官方查新，再随完整阅读逐集卡审；之后确定时代、世界、对标及风格，按全剧、场景、节拍解析，向资产分镜交接依据与改法。 | knowledge/shared/script-analysis-policy.md |
 | production-routing | user_control_rule；按任务阶段和节拍选择合格方法；保留风格、状态连续性、证据与读取预算。 | knowledge/shared/production-routing-policy.md |
+| content-compliance | user_control_rule；先核三家政府渠道及目标平台，再通读逐集列依据与最小改法；十类培训风险区分法规、监管部署、平台和经验，日期及适用范围查新，后续资产分镜承接。 | knowledge/shared/content-compliance-policy.md |
+| compliance-sources | user_control_rule；三家政府官网及目标平台官方渠道、可定位原文、日期、性质与访问边界；记录是历史核验快照，制作时按触发条件查新，不把课堂比例或摘要当法规。 | knowledge/shared/content-compliance-sources.json |

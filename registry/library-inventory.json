@@ -63,6 +63,14 @@
       "group": "runtime"
     },
     {
+      "path": "knowledge/shared/content-compliance-policy.md",
+      "group": "runtime"
+    },
+    {
+      "path": "knowledge/shared/content-compliance-sources.json",
+      "group": "runtime"
+    },
+    {
       "path": "knowledge/shared/credit-policy-assets-manga.md",
       "group": "runtime"
     },
@@ -2668,6 +2676,18 @@
     },
     {
       "path": "registry/releases/ASSET-SCOPE-20261029-01-1.4.5.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/CONTENT-COMPLIANCE-FIRST-20261207-01-manga-reasoning-storyboard.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/CONTENT-COMPLIANCE-FIRST-20261207-01-script-video-shot-director.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/CONTENT-COMPLIANCE-FIRST-20261207-01-script-visual-assets.json",
       "group": "registry"
     },
     {
