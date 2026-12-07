@@ -149,7 +149,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
+      "sha256": "58a81bfb0703d7567d8d56f9b19d8a069f4e15ff941925bb4c9a01d7728282df",
       "kind": "rule",
       "section": "收到剧本后的流程",
       "context_sections": [
@@ -189,7 +189,7 @@
       "skills": [
         "assets"
       ],
-      "sha256": "e784c904d1b52af968733c8210e9bfbea00649db54a796ec1d3cd6ccb9827cd5",
+      "sha256": "34d2b36d82fc8a32d28b45ff8db76cdd885dc3743832a224e7de3a98a3f451d5",
       "kind": "rule",
       "rule_roots": [
         "skills/script-visual-assets/SKILL.md"
@@ -1182,7 +1182,7 @@
         "assets",
         "manga"
       ],
-      "sha256": "db7994e380b76070372159a53768b571af7c4bb4a0bb7ce4df711b069090b009",
+      "sha256": "419bbff487bb8831f58eb608459628d56c600717ca2f65486655c0f3f945ecad",
       "kind": "rule",
       "rule_roots": [
         "knowledge/maintenance.md"
@@ -1987,7 +1987,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
+      "sha256": "58a81bfb0703d7567d8d56f9b19d8a069f4e15ff941925bb4c9a01d7728282df",
       "kind": "method",
       "section": "建立人物关系",
       "context_sections": [
@@ -2021,7 +2021,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
+      "sha256": "58a81bfb0703d7567d8d56f9b19d8a069f4e15ff941925bb4c9a01d7728282df",
       "kind": "method",
       "section": "情感与爱情戏",
       "context_sections": [
@@ -2054,7 +2054,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
+      "sha256": "58a81bfb0703d7567d8d56f9b19d8a069f4e15ff941925bb4c9a01d7728282df",
       "kind": "method",
       "section": "喜剧",
       "context_sections": [
@@ -2087,7 +2087,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
+      "sha256": "58a81bfb0703d7567d8d56f9b19d8a069f4e15ff941925bb4c9a01d7728282df",
       "kind": "method",
       "section": "悬疑",
       "context_sections": [
@@ -2118,7 +2118,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
+      "sha256": "58a81bfb0703d7567d8d56f9b19d8a069f4e15ff941925bb4c9a01d7728282df",
       "kind": "method",
       "section": "职场与权力戏",
       "context_sections": [
@@ -2149,7 +2149,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
+      "sha256": "58a81bfb0703d7567d8d56f9b19d8a069f4e15ff941925bb4c9a01d7728282df",
       "kind": "method",
       "section": "声音处理",
       "context_sections": [
@@ -2294,10 +2294,13 @@
         "视觉锚点",
         "对标",
         "整体风格",
-        "资产交接"
+        "资产交接",
+        "卡审",
+        "逐集预检",
+        "官方查新"
       ],
-      "summary": "完整阅读后按全剧、场景、节拍解析并保留原文依据；面向制作时前置时代、世界、对标与整体风格并向资产和分镜交接，事实与设计分开；情绪修辞转为可见表演。",
-      "sha256": "98f059ea803f5cbadd9dcb08ae5fedef89b950788370927d64cd56179be0d037",
+      "summary": "制作向解析第一步先官方查新，再随完整阅读逐集卡审；之后确定时代、世界、对标及风格，按全剧、场景、节拍解析，向资产分镜交接依据与改法。",
+      "sha256": "a1c60ab2365b8b8182c57b401d7d3926f5a5ab3652ec2d60e6bf24097890f2c2",
       "rule_roots": [
         "skills/manga-reasoning-storyboard/SKILL.md",
         "skills/script-video-shot-director/SKILL.md",
@@ -2356,7 +2359,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
+      "sha256": "58a81bfb0703d7567d8d56f9b19d8a069f4e15ff941925bb4c9a01d7728282df",
       "kind": "method",
       "section": "遵循因果顺序",
       "context_sections": [
@@ -2388,7 +2391,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "e430a034eeca876f6ea1a1bfd53a96fb4006d9724ebfa61469e2eb471aa673cd",
+      "sha256": "58a81bfb0703d7567d8d56f9b19d8a069f4e15ff941925bb4c9a01d7728282df",
       "kind": "method",
       "section": "保持动作连续性",
       "context_sections": [
@@ -3046,9 +3049,83 @@
       ],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
+    },
+    {
+      "id": "content-compliance",
+      "title": "解析第一步：卡审查新与逐集预检",
+      "path": "knowledge/shared/content-compliance-policy.md",
+      "skills": [
+        "film",
+        "assets",
+        "manga"
+      ],
+      "modes": [
+        "production",
+        "analysis",
+        "lookup"
+      ],
+      "status": "user_control_rule",
+      "kind": "rule",
+      "tags": [
+        "卡审",
+        "内容审核",
+        "剧本解析",
+        "逐集预检",
+        "修改意见",
+        "未成年人",
+        "暴力",
+        "性暗示",
+        "官方查新",
+        "最新政策",
+        "培训规则"
+      ],
+      "summary": "先核三家政府渠道及目标平台，再通读逐集列依据与最小改法；十类培训风险区分法规、监管部署、平台和经验，日期及适用范围查新，后续资产分镜承接。",
+      "sha256": "e2d50daa21bd25cf4b3f0eea8b00ba3844e0967afc4ae6d78ac94b9b6000da4a",
+      "rule_roots": [
+        "skills/manga-reasoning-storyboard/SKILL.md",
+        "skills/script-video-shot-director/SKILL.md",
+        "skills/script-visual-assets/SKILL.md"
+      ]
+    },
+    {
+      "id": "compliance-sources",
+      "title": "卡审官方渠道与核验来源索引",
+      "path": "knowledge/shared/content-compliance-sources.json",
+      "skills": [
+        "film",
+        "assets",
+        "manga"
+      ],
+      "modes": [
+        "production",
+        "analysis",
+        "lookup"
+      ],
+      "status": "user_control_rule",
+      "kind": "rule",
+      "tags": [
+        "卡审",
+        "官方渠道",
+        "官方查新",
+        "最新政策",
+        "广电总局",
+        "网信办",
+        "司法部",
+        "抖音",
+        "AI标识",
+        "备案",
+        "未成年人"
+      ],
+      "summary": "三家政府官网及目标平台官方渠道、可定位原文、日期、性质与访问边界；记录是历史核验快照，制作时按触发条件查新，不把课堂比例或摘要当法规。",
+      "sha256": "eb4b85d6e46a8a7199753d1fb27dccbb8724e49777ba7594234de9d4f32a7bf1",
+      "rule_roots": [
+        "skills/manga-reasoning-storyboard/SKILL.md",
+        "skills/script-video-shot-director/SKILL.md",
+        "skills/script-visual-assets/SKILL.md"
+      ]
     }
   ],
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-07",
   "last_weekly_review": {
     "path": "pending-review/2026-10-30/weekly-review.json",
     "new_candidates": 0,

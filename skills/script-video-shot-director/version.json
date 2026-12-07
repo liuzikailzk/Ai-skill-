@@ -1,8 +1,8 @@
 {
   "skill": "script-video-shot-director",
   "category": "影视分镜",
-  "display_version": "影视分镜-script-video-shot-director V1.4.19",
-  "version": "1.4.19",
+  "display_version": "影视分镜-script-video-shot-director V1.4.20",
+  "version": "1.4.20",
   "release_status": "published",
   "governance_revision": "AUDIT-GOV-20261013-01",
   "governance_authorization": "User instruction 2026-10-13 14:35 Asia/Shanghai",
@@ -13,17 +13,17 @@
   "report_credit_revision": "REPORT-CREDIT-20261014-01",
   "creative_delivery_revision": "FILM-PRACTICAL-20261112-01",
   "quality_cases_revision": "CREATIVE-DELIVERY-CASES-20261015-01",
-  "previous_version": "1.4.18",
+  "previous_version": "1.4.19",
   "version_format": "semver",
-  "version_revision": "WORLD-STYLE-ANALYSIS-20261207-01",
+  "version_revision": "CONTENT-COMPLIANCE-FIRST-20261207-01",
   "version_authorization": {
     "date": "2026-12-07",
-    "quote": "确定时代与世界，查找对标，统一风格，这个是不是可以加到前面解析剧本的规则里面，这样会更方便？因为一般都是先解析剧本，然后再是资产",
-    "scope": "将面向制作的时代、世界、对标和整体风格前移到剧本解析阶段；下游承接已确认结果，保留事实、设计选择及确认边界。"
+    "quote": "然后还有卡审规则，你总结一下，也要放到第一个步骤里面，然后除了这些目前有的，已经上过课的规则，还需要有一个官方来源，因为卡审规则在不断更新，Skill也要与时俱进，所以必须要有一个可以去查的官方渠道，至少三个",
+    "scope": "将已有培训要点和当期官方来源查新加入制作向剧本解析第一步；至少三个官方渠道，区分来源效力，更新共享Skill及后续制作交接。"
   },
   "cross_skill_revision": "THREE-SKILL-INTEGRATION-20261017-01",
   "release_date": "2026-12-07",
-  "release_record": "../../registry/releases/WORLD-STYLE-ANALYSIS-20261207-01-script-video-shot-director.json",
+  "release_record": "../../registry/releases/CONTENT-COMPLIANCE-FIRST-20261207-01-script-video-shot-director.json",
   "legacy_version_history": {
     "label": "1.01",
     "display_version": "影视分镜-script-video-shot-director V1.01",
@@ -46,5 +46,6 @@
   "weekly_maintenance_revision": "WEEKLY-MAINTENANCE-20261117-01",
   "figurative_language_revision": "FIGURATIVE-LANGUAGE-20261118-01",
   "dreama_operations_revision": "DREAMA-OPERATIONS-20261201-01",
-  "world_style_analysis_revision": "WORLD-STYLE-ANALYSIS-20261207-01"
+  "world_style_analysis_revision": "WORLD-STYLE-ANALYSIS-20261207-01",
+  "content_compliance_revision": "CONTENT-COMPLIANCE-FIRST-20261207-01"
 }

@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "revision": "CONTENT-COMPLIANCE-FIRST-20261207-01",
+  "last_verified_date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "scope": "中国境内微短剧与AI内容的查新渠道及已查看原文索引；核验日期不是永久有效保证",
+  "minimum_independent_government_channels": 3,
+  "default_government_channels": [
+    "NRTA",
+    "CAC",
+    "MOJ"
+  ],
+  "target_platform_rule_check_required": true,
+  "channels": [
+    {
+      "id": "NRTA",
+      "name": "国家广播电视总局",
+      "type": "government",
+      "portal": "https://www.nrta.gov.cn/",
+      "domains": [
+        "nrta.gov.cn"
+      ],
+      "query_terms": [
+        "微短剧",
+        "内容审核",
+        "备案",
+        "特殊题材",
+        "专项治理",
+        "实施细则"
+      ],
+      "use": "微短剧管理、分类审核、特殊题材及治理公告",
+      "access_observed": "官网及本表所列原文可读；使用标题和官方域名定位更新"
+    },
+    {
+      "id": "CAC",
+      "name": "国家互联网信息办公室／中国网信网",
+      "type": "government",
+      "portal": "https://www.cac.gov.cn/",
+      "domains": [
+        "cac.gov.cn"
+      ],
+      "query_terms": [
+        "微短剧",
+        "未成年人",
+        "清朗",
+        "生成合成",
+        "内容标注",
+        "深度合成"
+      ],
+      "use": "网络内容治理、未成年人、AI标识和短视频发布标签",
+      "access_observed": "官网及所列原文可读"
+    },
+    {
+      "id": "MOJ",
+      "name": "司法部国家行政法规库",
+      "type": "government",
+      "portal": "https://xzfg.moj.gov.cn/",
+      "domains": [
+        "xzfg.moj.gov.cn",
+        "moj.gov.cn"
+      ],
+      "query_terms": [
+        "未成年人网络保护条例",
+        "广播电视管理条例",
+        "修订",
+        "废止"
+      ],
+      "use": "核对行政法规正文、施行时间与历史沿革；不承担平台内部规则解释",
+      "access_observed": "首页为动态页面，本次M1法规详情原文可读；首页无文本不代表没有更新"
+    },
+    {
+      "id": "DOUYIN",
+      "name": "抖音规则中心／抖音开放平台官方公告",
+      "type": "platform_official",
+      "portal": "https://www.douyin.com/rule/main",
+      "domains": [
+        "douyin.com",
+        "developer.open-douyin.com",
+        "partner.open-douyin.com"
+      ],
+      "query_terms": [
+        "微短剧",
+        "内容治理",
+        "片名",
+        "备案审核",
+        "AI",
+        "公告"
+      ],
+      "use": "抖音适用产品的内容、宣推与提交要求；其他平台另查本平台官方入口",
+      "access_observed": "规则中心为动态页面，P1/P2开放平台公告可读；社区公约CDN本次打开失败，不据搜索摘要认定现行全文",
+      "scope_limit": "小程序公告仅按其明示产品适用，不自动等同红果或所有平台规则"
+    }
+  ],
+  "documents": [
+    {
+      "id": "N1",
+      "channel": "NRTA",
+      "kind": "departmental_rule",
+      "title": "国家广播电视总局令第16号：《微短剧发展管理办法》",
+      "publisher": "国家广播电视总局",
+      "url": "https://www.nrta.gov.cn/art/2026/7/31/art_113_73785.html",
+      "published_date": "2026-07-31",
+      "issued_date": "2026-07-30",
+      "effective_date": "2026-09-01",
+      "locators": [
+        "第五条分类",
+        "第十二、十四条备案和特殊题材",
+        "第十七、十九条审核",
+        "第二十五至二十八条内容、语言、标注和推广",
+        "第三十四条AI逐集标识"
+      ],
+      "summary": "核实际题材、备案与播前审核路径；内容和推广同查，AI作品按规定逐集标识。特殊题材征求相关意见有具体条件，投资阈值和实施细则需另核当期正式文件。",
+      "verification": "official_full_text_read",
+      "checked_date": "2026-12-07"
+    },
+    {
+      "id": "N2",
+      "channel": "NRTA",
+      "kind": "regulatory_governance_news",
+      "title": "国家广播电视总局召开微短剧专项治理推进会",
+      "publisher": "国家广播电视总局／网络视听节目管理司",
+      "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+      "published_date": "2026-12-01",
+      "effective_date": null,
+      "locators": [
+        "八个方面重点治理举措",
+        "加快制定实施细则"
+      ],
+      "summary": "治理低俗与同质化、强化儿童内容保护和播出审核。降低套路题材占比、限制推荐加热不等于题材一律禁播；会议报道不是另造文号的法律或已发布实施细则。",
+      "verification": "official_full_text_read",
+      "checked_date": "2026-12-07"
+    },
+    {
+      "id": "N3",
+      "channel": "NRTA",
+      "kind": "regulatory_governance_news",
+      "title": "国家广播电视总局部署开展新一轮微短剧专项治理工作",
+      "publisher": "国家广播电视总局／网络视听节目管理司",
+      "url": "https://www.nrta.gov.cn/art/2026/11/6/art_114_74410.html",
+      "published_date": "2026-11-06",
+      "campaign_start": "2026-11-01",
+      "campaign_end": "2026-12-31",
+      "locators": [
+        "内容创作方面",
+        "传播推广方面"
+      ],
+      "summary": "关注儿童不良、软色情、极端对立、拜金、严重失当家庭伦理、特殊题材程序、盗脸偷声及片名引流；需核专项期限与后续安排。",
+      "verification": "official_full_text_read",
+      "checked_date": "2026-12-07"
+    },
+    {
+      "id": "C1",
+      "channel": "CAC",
+      "kind": "joint_departmental_normative_document",
+      "title": "关于印发《人工智能生成合成内容标识办法》的通知",
+      "publisher": "国家网信办、工业和信息化部、公安部、国家广播电视总局",
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "document_number": "国信办通字〔2025〕2号",
+      "published_date": "2025-03-14",
+      "issued_date": "2025-03-07",
+      "effective_date": "2025-09-01",
+      "locators": [
+        "第三至六条显式、隐式及传播标识",
+        "第十条用户声明与标识保护"
+      ],
+      "summary": "区分服务提供者、传播平台和发布用户的义务；用户主动声明并使用标识功能，不得恶意删除、篡改、伪造或隐匿标识。",
+      "verification": "official_full_text_read",
+      "checked_date": "2026-12-07"
+    },
+    {
+      "id": "C2",
+      "channel": "CAC",
+      "kind": "regulatory_governance_news",
+      "title": "中央网信办全面部署推进规范短视频内容标注工作",
+      "publisher": "中央网信办／中国网信网",
+      "url": "https://www.cac.gov.cn/2026-05/12/c_1780328273038196.htm",
+      "published_date": "2026-05-12",
+      "effective_date": null,
+      "locators": [
+        "全面推进落实三项工作"
+      ],
+      "summary": "部署虚构演绎、AI生成、营销等发布标签及存量补标；按当前平台入口如实标注，与法定AI标识义务分别核对。",
+      "verification": "official_full_text_read",
+      "checked_date": "2026-12-07"
+    },
+    {
+      "id": "M1",
+      "channel": "MOJ",
+      "kind": "administrative_regulation",
+      "title": "未成年人网络保护条例",
+      "publisher": "国务院；司法部国家行政法规库提供正文",
+      "url": "https://xzfg.moj.gov.cn/mobile/law/detail?LawID=1694",
+      "document_number": "国务院令第766号",
+      "issued_date": "2023-10-16",
+      "effective_date": "2024-01-01",
+      "locators": [
+        "第二十二至二十七条网络信息内容规范"
+      ],
+      "summary": "区分危害与可能影响未成年人身心健康的信息及相应禁止、提示和服务范围要求；不能把提示标识当成允许传播所有有害内容。",
+      "verification": "official_relevant_chapter_read",
+      "checked_date": "2026-12-07"
+    },
+    {
+      "id": "P1",
+      "channel": "DOUYIN",
+      "kind": "platform_rule_notice",
+      "title": "抖音关于微短剧内容治理公告",
+      "publisher": "抖音开放平台团队",
+      "url": "https://developer.open-douyin.com/forum/bulletin/post/677fda1959af933646146433",
+      "published_date": "2025-01-09",
+      "updated_date": "2025-01-09",
+      "locators": ["正文：内容问题类型及治理措施"],
+      "scope": "公告面向抖音短剧小程序开发者，涉及正片、二创及广告素材",
+      "summary": "检查低俗、拜金、不良婚恋、不当伦理、极端复仇、暴力血腥和迷信等导向；本公告不是全国法规或全部平台最新内部细则。",
+      "verification": "official_full_text_read",
+      "checked_date": "2026-12-07"
+    },
+    {
+      "id": "P2",
+      "channel": "DOUYIN",
+      "kind": "platform_rule_notice",
+      "title": "抖音微短剧违规片名治理公告",
+      "publisher": "抖音开放平台团队",
+      "url": "https://developer.open-douyin.com/forum/bulletin/post/67769bdfcdcd33230b320560",
+      "published_date": "2025-01-02",
+      "updated_date": "2025-01-06",
+      "effective_date": "2025-01-02",
+      "locators": ["正文：片名治理要求、违规案例及处理"],
+      "scope": "抖音小程序微短剧片名",
+      "summary": "片名与内容共同检查低俗、不良导向及伦理问题，案例仅按其条件参考；修改后按平台审核恢复流程处理。",
+      "verification": "official_full_text_read",
+      "checked_date": "2026-12-07"
+    },
+    {
+      "id": "I1",
+      "channel": "NRTA",
+      "kind": "industry_self_regulation_republished_by_government",
+      "title": "网络短视频内容审核标准细则（2021）",
+      "publisher": "中国网络视听节目服务协会；国家广播电视总局官网转载",
+      "url": "https://www.nrta.gov.cn/art/2021/12/15/art_110_59299.html",
+      "republished_date": "2021-12-15",
+      "locators": [
+        "具体细则第50至84项等相关表现条件"
+      ],
+      "summary": "行业自律辅助依据，按语境和表现条件使用，不冒称国家标准或当前所有平台统一条款；后续修订及适用性需查新。",
+      "verification": "official_republication_read",
+      "checked_date": "2026-12-07"
+    }
+  ],
+  "known_access_limits": [
+    "国家法律法规数据库 flk.npc.gov.cn 本次工具无法打开，未计入已核实的三个政府渠道。",
+    "动态规则中心的搜索摘要不证明完整现行条款；需要时在官方界面查看或读取同平台公开原文。"
+  ]
+}

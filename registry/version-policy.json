@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "format": "V1.次.修（三段整数，每段可多位）",
   "machine_format": "major.minor.patch",
-  "current_release": "1.4.19",
+  "current_release": "1.4.20",
   "skills": [
     "script-video-shot-director",
     "manga-reasoning-storyboard",
@@ -36,11 +36,11 @@
   "last_patch": {
     "date": "2026-12-07",
     "versions": {
-      "script-video-shot-director": "1.4.19",
-      "script-visual-assets": "1.4.17",
-      "manga-reasoning-storyboard": "1.3.17"
+      "script-video-shot-director": "1.4.20",
+      "script-visual-assets": "1.4.18",
+      "manga-reasoning-storyboard": "1.3.18"
     },
-    "reason": "时代、世界与整体风格前移至共享剧本解析，资产及分镜直接承接；仅规则流程修订。"
+    "reason": "制作向剧本解析第一步加入官方查新、培训要点分层及逐集卡审，后续资产分镜宣发承接；仅规则治理修订。"
   },
   "last_minor": {
     "version": "1.4.0",
@@ -53,9 +53,9 @@
     "reason": "用户明确批准首批模块检索与按任务读取治理；漫画独立递增至1.3.0"
   },
   "current_versions": {
-    "script-video-shot-director": "1.4.19",
-    "script-visual-assets": "1.4.17",
-    "manga-reasoning-storyboard": "1.3.17"
+    "script-video-shot-director": "1.4.20",
+    "script-visual-assets": "1.4.18",
+    "manga-reasoning-storyboard": "1.3.18"
   },
   "previous_revision": "SEMVER-20261023-01",
   "patch_rollover": false,

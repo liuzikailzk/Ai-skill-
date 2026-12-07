@@ -75,7 +75,7 @@
 | action-performance | existing_baseline；保留台词意图与可见反应，不将情绪统一处理为大喊。 | skills/script-video-shot-director/references/direction-and-action.md → 日常与表演 |
 | action-reveal | existing_baseline；按隐藏信息和揭示节点选择范围与速度，保持空间和力量依据。 | skills/script-video-shot-director/references/direction-and-action.md → 悬念、威慑与揭示 |
 | action-pace | existing_baseline；游戏化与动画化手段需项目允许；保留稳定区间，效果未作普遍验证。 | skills/script-video-shot-director/references/direction-and-action.md → ACT、节奏与镜头响应 |
-| script-analysis | user_control_rule；完整阅读后按全剧、场景、节拍解析并保留原文依据；面向制作时前置时代、世界、对标与整体风格并向资产和分镜交接，事实与设计分开；情绪修辞转为可见表演。 | knowledge/shared/script-analysis-policy.md |
+| script-analysis | user_control_rule；制作向解析第一步先官方查新，再随完整阅读逐集卡审；之后确定时代、世界、对标及风格，按全剧、场景、节拍解析，向资产分镜交接依据与改法。 | knowledge/shared/script-analysis-policy.md |
 | production-routing | user_control_rule；按任务阶段和节拍选择合格方法；保留风格、状态连续性、证据与读取预算。 | knowledge/shared/production-routing-policy.md |
 | film-information | existing_baseline；按原文因果和观众获知顺序组织信息；揭示本身不等于悬疑或威胁。 | skills/script-video-shot-director/references/production-core.md → 遵循因果顺序 |
 | film-continuity | existing_baseline；为一般身体移动、接触和交接保留动作过程；不把非战斗活动强套攻防方法，示例不作为项目剧情。 | skills/script-video-shot-director/references/production-core.md → 保持动作连续性 |
@@ -98,3 +98,5 @@
 | workflow-yishen-casebook-20261129 | failure_case；用户指出切碎、大脸、反应与节奏问题；7项限定做法和Y01—Y16错题，保留站位/衣体/持物、导演文字进音轨、选版与QA旧帧、编号合并和交付状态边界；未重新制作或全批终审。 11月30日追加R02原231—235定点复核入口，原错误状态保留。 | workflows/cases/2026-11-29-yishen-production-casebook.md |
 | workflow-yishen-cut-review-20261130 | failure_case；用户四条反馈与六份重排文件的974帧取样、四处局部加密和ASR定位；给出长短镜、近轴大脸及同场任务记录，区分画面切换与断音，未修复或实际听审。 | workflows/cases/2026-11-30-yishen-231-235-cut-review.md |
 | workflow-dreama-operations | user_control_rule；统一已有剧梦操作：项目/集镜ID、正确实帧、去脸验图、上传查回、真实绑定、独立节点并行、选版导出和故障恢复；历史操作与当前帮助验证分开记录。 | workflows/adapters/dreama.md |
+| content-compliance | user_control_rule；先核三家政府渠道及目标平台，再通读逐集列依据与最小改法；十类培训风险区分法规、监管部署、平台和经验，日期及适用范围查新，后续资产分镜承接。 | knowledge/shared/content-compliance-policy.md |
+| compliance-sources | user_control_rule；三家政府官网及目标平台官方渠道、可定位原文、日期、性质与访问边界；记录是历史核验快照，制作时按触发条件查新，不把课堂比例或摘要当法规。 | knowledge/shared/content-compliance-sources.json |

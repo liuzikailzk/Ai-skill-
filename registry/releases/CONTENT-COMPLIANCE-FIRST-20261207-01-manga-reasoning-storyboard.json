@@ -1,0 +1,27 @@
+{
+  "release_id": "CONTENT-COMPLIANCE-FIRST-20261207-01",
+  "version_policy_revision": "PATCH-FIRST-20261025-01",
+  "version": "1.3.18",
+  "kind": "patch",
+  "change_category": "governance",
+  "date": "2026-12-07",
+  "skills": [
+    "manga-reasoning-storyboard"
+  ],
+  "previous_versions": {
+    "manga-reasoning-storyboard": "1.3.17"
+  },
+  "authorization": {
+    "date": "2026-12-07",
+    "quote": "然后还有卡审规则，你总结一下，也要放到第一个步骤里面，然后除了这些目前有的，已经上过课的规则，还需要有一个官方来源，因为卡审规则在不断更新，Skill也要与时俱进，所以必须要有一个可以去查的官方渠道，至少三个",
+    "scope": "将已有培训要点和当期官方来源查新加入制作向剧本解析第一步；至少三个官方渠道，区分来源效力，更新共享Skill及后续制作交接。"
+  },
+  "scope": "Official-source refresh and episode-level risk precheck as the first step of production-oriented script analysis, with training provenance boundaries and downstream reuse.",
+  "no_new_verified_capability": true,
+  "credit_delta": 0,
+  "validation_scope": "Repository consistency, source access and rule review; no full course or generated-media evaluation.",
+  "rollback": {
+    "commit": "a4e3d31e5792829804877d962f0cfea301de00d8",
+    "branch": "backup/pre-compliance-first-step-20261207"
+  }
+}
