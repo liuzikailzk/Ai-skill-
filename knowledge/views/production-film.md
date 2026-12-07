@@ -8,7 +8,7 @@
 | action | existing_baseline；已有动作设计要求；不能把术语写进提示词等同成片有效。 | skills/script-video-shot-director/references/direction-and-action.md → 打斗与受力 |
 | film-input | existing_baseline；区分参考、首帧与动态信息；具体能力仍须当前入口核验。 | knowledge/shared/input-and-style.md |
 | film-model | existing_rule；正式视频词及试写前核验准确模型、入口、输入模式和时长；不沿用过期参数。 | knowledge/shared/model-capability-gate.md |
-| film-style | existing_rule；沿用已确认信息，只补影响制作的关键缺口。 | knowledge/shared/style-preproduction-film-manga.md |
+| film-style | existing_rule；承接剧本解析阶段已确认的时代、世界、对标和整体风格；只补关键缺口，避免重复确认。 | knowledge/shared/style-preproduction-film-manga.md |
 | film-adapt | existing_rule；共享证据但分别判断本媒介适用性，不共享验证结论。 | skills/script-video-shot-director/references/cross-skill-adaptation.md |
 | film-open | open_issue；保留open问题，依据本媒介处理，不因整理而关闭。 | skills/script-video-shot-director/references/improvements/2026-10-16.md |
 | film-motion | existing_rule；检查光源、身体支撑、起始状态及对应驱动词；静态检查不等于视频验证。 | knowledge/shared/motion-readiness-policy.md |
@@ -28,7 +28,7 @@
 | action-performance | existing_baseline；保留台词意图与可见反应，不将情绪统一处理为大喊。 | skills/script-video-shot-director/references/direction-and-action.md → 日常与表演 |
 | action-reveal | existing_baseline；按隐藏信息和揭示节点选择范围与速度，保持空间和力量依据。 | skills/script-video-shot-director/references/direction-and-action.md → 悬念、威慑与揭示 |
 | action-pace | existing_baseline；游戏化与动画化手段需项目允许；保留稳定区间，效果未作普遍验证。 | skills/script-video-shot-director/references/direction-and-action.md → ACT、节奏与镜头响应 |
-| script-analysis | user_control_rule；全量阅读后分层解析；分别记录事实、解释、局部变化与源段落，不靠标签改剧情；情绪修辞转成有对象的可见表演，区分生理变化与真实特效，保留原对白。 | knowledge/shared/script-analysis-policy.md |
+| script-analysis | user_control_rule；完整阅读后按全剧、场景、节拍解析并保留原文依据；面向制作时前置时代、世界、对标与整体风格并向资产和分镜交接，事实与设计分开；情绪修辞转为可见表演。 | knowledge/shared/script-analysis-policy.md |
 | production-routing | user_control_rule；按任务阶段和节拍选择合格方法；保留风格、状态连续性、证据与读取预算。 | knowledge/shared/production-routing-policy.md |
 | film-information | existing_baseline；按原文因果和观众获知顺序组织信息；揭示本身不等于悬疑或威胁。 | skills/script-video-shot-director/references/production-core.md → 遵循因果顺序 |
 | film-continuity | existing_baseline；为一般身体移动、接触和交接保留动作过程；不把非战斗活动强套攻防方法，示例不作为项目剧情。 | skills/script-video-shot-director/references/production-core.md → 保持动作连续性 |

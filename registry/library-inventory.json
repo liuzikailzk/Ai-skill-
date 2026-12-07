@@ -2851,6 +2851,18 @@
       "group": "registry"
     },
     {
+      "path": "registry/releases/WORLD-STYLE-ANALYSIS-20261207-01-manga-reasoning-storyboard.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/WORLD-STYLE-ANALYSIS-20261207-01-script-video-shot-director.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/WORLD-STYLE-ANALYSIS-20261207-01-script-visual-assets.json",
+      "group": "registry"
+    },
+    {
       "path": "registry/runtime-policy.json",
       "group": "registry"
     },

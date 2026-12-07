@@ -1,8 +1,8 @@
 {
   "skill": "script-video-shot-director",
   "category": "影视分镜",
-  "display_version": "影视分镜-script-video-shot-director V1.4.18",
-  "version": "1.4.18",
+  "display_version": "影视分镜-script-video-shot-director V1.4.19",
+  "version": "1.4.19",
   "release_status": "published",
   "governance_revision": "AUDIT-GOV-20261013-01",
   "governance_authorization": "User instruction 2026-10-13 14:35 Asia/Shanghai",
@@ -13,17 +13,17 @@
   "report_credit_revision": "REPORT-CREDIT-20261014-01",
   "creative_delivery_revision": "FILM-PRACTICAL-20261112-01",
   "quality_cases_revision": "CREATIVE-DELIVERY-CASES-20261015-01",
-  "previous_version": "1.4.17",
+  "previous_version": "1.4.18",
   "version_format": "semver",
-  "version_revision": "DREAMA-OPERATIONS-20261201-01",
+  "version_revision": "WORLD-STYLE-ANALYSIS-20261207-01",
   "version_authorization": {
-    "date": "2026-12-01",
-    "quote": "专门属于剧梦的操作手册……包括站位截图，怎么把脸蒙住，上传……在Skill里面写一个专门属于剧梦的操作手册",
-    "scope": "统一已有剧梦操作，扩写唯一适配手册并接入影视Skill直接入口；不执行新项目、不发布未验技巧、不合并此前暂停的导演细则草稿"
+    "date": "2026-12-07",
+    "quote": "确定时代与世界，查找对标，统一风格，这个是不是可以加到前面解析剧本的规则里面，这样会更方便？因为一般都是先解析剧本，然后再是资产",
+    "scope": "将面向制作的时代、世界、对标和整体风格前移到剧本解析阶段；下游承接已确认结果，保留事实、设计选择及确认边界。"
   },
   "cross_skill_revision": "THREE-SKILL-INTEGRATION-20261017-01",
-  "release_date": "2026-12-01",
-  "release_record": "../../registry/releases/DREAMA-OPERATIONS-20261201-01-script-video-shot-director.json",
+  "release_date": "2026-12-07",
+  "release_record": "../../registry/releases/WORLD-STYLE-ANALYSIS-20261207-01-script-video-shot-director.json",
   "legacy_version_history": {
     "label": "1.01",
     "display_version": "影视分镜-script-video-shot-director V1.01",
@@ -45,5 +45,6 @@
   "daily_ledger_revision": "DAILY-LEDGER-20261113-01",
   "weekly_maintenance_revision": "WEEKLY-MAINTENANCE-20261117-01",
   "figurative_language_revision": "FIGURATIVE-LANGUAGE-20261118-01",
-  "dreama_operations_revision": "DREAMA-OPERATIONS-20261201-01"
+  "dreama_operations_revision": "DREAMA-OPERATIONS-20261201-01",
+  "world_style_analysis_revision": "WORLD-STYLE-ANALYSIS-20261207-01"
 }
