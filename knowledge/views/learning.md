@@ -26,6 +26,7 @@
 | film-severe | open_issue；《借光》光影、物理与交付仍open，不能交付已知失败图。 | skills/script-video-shot-director/references/improvements/2026-10-24.md |
 | assets-severe | open_issue；《借光》光影、物理与交付仍open，不能交付已知失败图。 | skills/script-visual-assets/references/improvements/2026-10-24.md |
 | case-stepback-continuous | user_accepted_case；用户认可本次成片效果很好；镜头/视角/景别仍待调整。仅案例依据，不证明单个词普遍有效。 | skills/script-video-shot-director/references/cases/2026-10-18-stepback-continuous.md |
+| case-baihu-banquet-pressure | user_accepted_case；认可本版提示词风格。本轮视频整体75分，镜头选择待改。近中远受力、同机位看人墙让路和赵天雄反应。 | skills/script-video-shot-director/references/cases/2026-12-10-baihu-banquet-pressure.md |
 | case-stepback-final | user_accepted_case；用户认可更有感觉；晃动生硬，第三方指出发力/下肢僵硬和招式单一。保留全部缺陷。 | skills/script-video-shot-director/references/cases/2026-10-17-stepback-final.md |
 | case-watch | user_accepted_partial；仅接稳再松手、跨镜一致性局部认可；非整片通过。 | skills/script-video-shot-director/references/verified-practices/2026-10-16-returned-watch.md |
 | failure-light-film | failure_case；光源消失后反光、支撑不足、漏交动态词；仅失败预警，禁止作为正面范例，不重做本片。 | skills/script-video-shot-director/references/failures/2026-10-24-borrowed-light.md |

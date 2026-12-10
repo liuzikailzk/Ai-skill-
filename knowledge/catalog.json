@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "revision": "RETRIEVAL-20261111-01",
-  "coverage": "首批现行制作正文/规则、三个认可记录、两套严重失败和未决候选元数据；不索引历史快照。缺项不代表知识不存在。",
+  "coverage": "首批现行制作正文/规则、用户认可记录、两套严重失败和未决候选元数据；不索引历史快照。缺项不代表知识不存在。",
   "aliases": {
     "打击感": [
       "打斗",
@@ -248,7 +248,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "49d2c5e1c491d026c8c96001634d640b32df7c51db15a17acbbc984364fb83cb",
+      "sha256": "136c11231f5ebc8affaf369766b42a3fe4643e4bd5b78fd1cf3f0d25a4766bed",
       "kind": "method",
       "section": "打斗与受力",
       "context_sections": [
@@ -806,6 +806,41 @@
       ]
     },
     {
+      "id": "case-baihu-banquet-pressure",
+      "title": "第47集第5镜｜白虎踏地，宴会厅压场",
+      "path": "skills/script-video-shot-director/references/cases/2026-12-10-baihu-banquet-pressure.md",
+      "tags": [
+        "47-5",
+        "白虎",
+        "宴会厅",
+        "压场",
+        "场面不够大",
+        "逼格",
+        "反应镜头",
+        "男主没反应",
+        "听者反应",
+        "同机位",
+        "都市高武",
+        "群像受力"
+      ],
+      "summary": "认可本版提示词风格。本轮视频整体75分，镜头选择待改。近中远受力、同机位看人墙让路和赵天雄反应。",
+      "status": "user_accepted_case",
+      "modes": [
+        "production",
+        "analysis",
+        "learning",
+        "lookup"
+      ],
+      "skills": [
+        "film"
+      ],
+      "sha256": "8afe45c43576dde6762bbd271177a657fdb12458ead0162a91bee19ce350de27",
+      "kind": "case",
+      "rule_roots": [
+        "skills/script-video-shot-director/SKILL.md"
+      ]
+    },
+    {
       "id": "case-stepback-final",
       "title": "《退一步》17日晚优化版及第三方反馈",
       "path": "skills/script-video-shot-director/references/cases/2026-10-17-stepback-final.md",
@@ -1182,7 +1217,7 @@
         "assets",
         "manga"
       ],
-      "sha256": "419bbff487bb8831f58eb608459628d56c600717ca2f65486655c0f3f945ecad",
+      "sha256": "afccdc9927a5f91012fed99c592df7839200612ad544a85532284b8a153f14ad",
       "kind": "rule",
       "rule_roots": [
         "knowledge/maintenance.md"
@@ -2181,7 +2216,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "49d2c5e1c491d026c8c96001634d640b32df7c51db15a17acbbc984364fb83cb",
+      "sha256": "136c11231f5ebc8affaf369766b42a3fe4643e4bd5b78fd1cf3f0d25a4766bed",
       "kind": "method",
       "section": "日常与表演",
       "context_sections": [
@@ -2214,7 +2249,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "49d2c5e1c491d026c8c96001634d640b32df7c51db15a17acbbc984364fb83cb",
+      "sha256": "136c11231f5ebc8affaf369766b42a3fe4643e4bd5b78fd1cf3f0d25a4766bed",
       "kind": "method",
       "section": "悬念、威慑与揭示",
       "context_sections": [
@@ -2247,7 +2282,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "49d2c5e1c491d026c8c96001634d640b32df7c51db15a17acbbc984364fb83cb",
+      "sha256": "136c11231f5ebc8affaf369766b42a3fe4643e4bd5b78fd1cf3f0d25a4766bed",
       "kind": "method",
       "section": "ACT、节奏与镜头响应",
       "context_sections": [
