@@ -27,9 +27,10 @@
 | weekly-maintenance | user_control_rule；整理已保存成果、去重归档、多标签检索与校验周包；默认周日早上执行，原始记录和候选状态保留。 | knowledge/shared/weekly-maintenance-policy.md |
 | workflow-s7-retrospective-20261118 | failure_case；追加19项问题与限定解决状态，包含11—20集及11集修正反证；实帧引用已验证，内容验收仍不稳定、制作暂停，非全片认可。 | workflows/cases/2026-11-18-season7-retrospective.md |
 | workflow-bianguan4-casebook-20261121 | failure_case；57项按集镜、问题标签及复查范围归档。含151夺刀判退、169对镜说话、161误绑图和音色、183三人站位与返工新错。 | workflows/cases/2026-11-21-bianguan4-casebook.md |
-| workflow-project-index | source_note；按剧名/编号路由至最新错题本；保留医神切碎、大脸、节奏与交付未决，素材齐备和成片验收分列，不跨项目复用身份、预算及认可。 | workflows/cases/project-index.md |
+| workflow-project-index | source_note；按剧名/编号路由至最新错题本；保留医神切碎、大脸、节奏与交付未决，素材齐备和成片验收分列，不跨项目复用身份、预算及认可。 WF05为《仙帝归位她悔断肠》，制作中。 | workflows/cases/project-index.md |
 | workflow-s7-feedback-20261121 | failure_case；追加24条反馈位置与8个典型案例；旧抽查漏项重开、对话四种职责、实际状态引用、63集授权边界及修后回归，未声称新修复。 | workflows/cases/2026-11-21-season7-feedback-supplement.md |
 | workflow-baling-dahun-feedback-20261124 | failure_case；第76集徒手改拍与身份复发、51—54语速及镜头接点、后段有脸参考冲突、【中】【下】齐镜但未听审；G01—G07局部做法，B01—B11错题候选与证据边界。 | workflows/cases/2026-11-24-baling-dahun-feedback.md |
 | workflow-yishen-casebook-20261129 | failure_case；用户指出切碎、大脸、反应与节奏问题；7项限定做法和Y01—Y16错题，保留站位/衣体/持物、导演文字进音轨、选版与QA旧帧、编号合并和交付状态边界；未重新制作或全批终审。 11月30日追加R02原231—235定点复核入口，原错误状态保留。 | workflows/cases/2026-11-29-yishen-production-casebook.md |
+| workflow-xiandi-guiwei-wf05 | source_note；在制项目。已选提示词与后续修订、角色反应和镜头问题。本轮整体75分。 | workflows/cases/2026-12-10-xiandi-guiwei-production.md |
 | workflow-yishen-cut-review-20261130 | failure_case；用户四条反馈与六份重排文件的974帧取样、四处局部加密和ASR定位；给出长短镜、近轴大脸及同场任务记录，区分画面切换与断音，未修复或实际听审。 | workflows/cases/2026-11-30-yishen-231-235-cut-review.md |
 | workflow-dreama-operations | user_control_rule；统一已有剧梦操作：项目/集镜ID、正确实帧、去脸验图、上传查回、真实绑定、独立节点并行、选版导出和故障恢复；历史操作与当前帮助验证分开记录。 | workflows/adapters/dreama.md |
