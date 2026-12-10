@@ -1,15 +1,19 @@
 {
   "schema": 1,
   "scope": "workflow-section-files-excluding-this-manifest",
-  "recorded_date": "2026-12-01",
+  "recorded_date": "2026-12-10",
   "files": {
-    "workflows/adapters/dreama.md": {
-      "bytes": 29116,
-      "sha256": "18c2cd0286fcf982500e2bd84a8479b64642303b237e34b56bf36f3b9048e514"
-    },
     "workflows/AGENTS.md": {
       "bytes": 2924,
       "sha256": "90fb4f881c50d4ef9bae3b0e9cac426bb7e1038f59d90c17e121a5494bfc1d54"
+    },
+    "workflows/README.md": {
+      "bytes": 12807,
+      "sha256": "d6cf191342230d40deaea876212d9061817d307012d98c1c6c00c323427c7863"
+    },
+    "workflows/adapters/dreama.md": {
+      "bytes": 29116,
+      "sha256": "18c2cd0286fcf982500e2bd84a8479b64642303b237e34b56bf36f3b9048e514"
     },
     "workflows/cases/2026-11-17-season7-continuity.md": {
       "bytes": 4347,
@@ -63,9 +67,13 @@
       "bytes": 8602,
       "sha256": "f7e3799443d4655a68f95a2fb2ee26819b027b8d473c9f5bf2b9ddb6253fe5b9"
     },
+    "workflows/cases/2026-12-10-xiandi-guiwei-production.md": {
+      "bytes": 10460,
+      "sha256": "7c45ca0bf6929a8235c537295405bb290f96fb58ec6030064c8661d4b9a43fd5"
+    },
     "workflows/cases/project-index.md": {
-      "bytes": 7070,
-      "sha256": "4e7e53aadb3b5468ce2cd28e0d8cf53ae7b0f6cecc0aa97de3f010c77f12bc4d"
+      "bytes": 7410,
+      "sha256": "6efb1bf2a9d62f15e5cd24f6038a8ab5372a8058d615e03244cfaffed4b0c9c4"
     },
     "workflows/methods/scene-continuity.md": {
       "bytes": 5755,
@@ -74,10 +82,6 @@
     "workflows/methods/shot-checks.json": {
       "bytes": 9829,
       "sha256": "3abf63c28684b986d67a525c92e7669ada016c0bd7f7203e956c0a7c565ceb7d"
-    },
-    "workflows/README.md": {
-      "bytes": 12622,
-      "sha256": "49671167dac1b1cb8d4cc7a9d181fe0e13595482c482a695657280a997100f62"
     },
     "workflows/templates/dreama-shot-record.json": {
       "bytes": 4312,
@@ -97,8 +101,8 @@
     "framework_changes": "explicit_user_request",
     "creative_skill_versions": "recorded_per_project_independently"
   },
-  "latest_case_archive": "WF04-R02",
-  "archive_scope": "User feedback and bounded visual/media evidence only; no creativeSkillsource/version changes or repair; paused Skill maintenance not resumed.",
+  "latest_case_archive": "WF05-R01",
+  "archive_scope": "WF05 ongoing project record, selected prompt style and shot-specific feedback. Latest production-round score: 75/100. Project review remains open.",
   "adapter_revisions": {
     "dreama": "DREAMA-OPERATIONS-20261201-01"
   },
