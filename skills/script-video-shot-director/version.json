@@ -1,8 +1,8 @@
 {
   "skill": "script-video-shot-director",
   "category": "影视分镜",
-  "display_version": "影视分镜-script-video-shot-director V1.4.20",
-  "version": "1.4.20",
+  "display_version": "影视分镜-script-video-shot-director V1.4.21",
+  "version": "1.4.21",
   "release_status": "published",
   "governance_revision": "AUDIT-GOV-20261013-01",
   "governance_authorization": "User instruction 2026-10-13 14:35 Asia/Shanghai",
@@ -13,17 +13,17 @@
   "report_credit_revision": "REPORT-CREDIT-20261014-01",
   "creative_delivery_revision": "FILM-PRACTICAL-20261112-01",
   "quality_cases_revision": "CREATIVE-DELIVERY-CASES-20261015-01",
-  "previous_version": "1.4.19",
+  "previous_version": "1.4.20",
   "version_format": "semver",
-  "version_revision": "CONTENT-COMPLIANCE-FIRST-20261207-01",
+  "version_revision": "FILM-SCALE-REACTION-20261210-01",
   "version_authorization": {
-    "date": "2026-12-07",
-    "quote": "然后还有卡审规则，你总结一下，也要放到第一个步骤里面，然后除了这些目前有的，已经上过课的规则，还需要有一个官方来源，因为卡审规则在不断更新，Skill也要与时俱进，所以必须要有一个可以去查的官方渠道，至少三个",
-    "scope": "将已有培训要点和当期官方来源查新加入制作向剧本解析第一步；至少三个官方渠道，区分来源效力，更新共享Skill及后续制作交接。"
+    "date": "2026-12-10",
+    "quote": "对了，这个风格的提示词很舒服，我很喜欢，你更新到Skill中，然后还有你做视频的思路，我觉得这次的质量能给75分，主要是有些镜头给的还是不太好，但是可以记一下",
+    "scope": "影视分镜提示词、视频调度方法及本轮75分反馈。"
   },
   "cross_skill_revision": "THREE-SKILL-INTEGRATION-20261017-01",
-  "release_date": "2026-12-07",
-  "release_record": "../../registry/releases/CONTENT-COMPLIANCE-FIRST-20261207-01-script-video-shot-director.json",
+  "release_date": "2026-12-10",
+  "release_record": "../../registry/releases/FILM-SCALE-REACTION-20261210-01-script-video-shot-director.json",
   "legacy_version_history": {
     "label": "1.01",
     "display_version": "影视分镜-script-video-shot-director V1.01",

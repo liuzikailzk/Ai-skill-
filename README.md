@@ -65,7 +65,7 @@
 
 | Skill | 当前版本 | 文件 |
 |---|---|---|
-| 影视分镜 | V1.4.20 | [script-video-shot-director](skills/script-video-shot-director/SKILL.md) |
+| 影视分镜 | V1.4.21 | [script-video-shot-director](skills/script-video-shot-director/SKILL.md) |
 | 漫画分镜 | V1.3.18 | [manga-reasoning-storyboard](skills/manga-reasoning-storyboard/SKILL.md) |
 | 资产 | V1.4.18 | [script-visual-assets](skills/script-visual-assets/SKILL.md) |
 

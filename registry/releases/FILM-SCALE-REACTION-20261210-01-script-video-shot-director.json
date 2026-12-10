@@ -1,0 +1,26 @@
+{
+  "release_id": "FILM-SCALE-REACTION-20261210-01",
+  "version_policy_revision": "PATCH-FIRST-20261025-01",
+  "version": "1.4.21",
+  "kind": "patch",
+  "change_category": "prompt_adjustment",
+  "date": "2026-12-10",
+  "skills": [
+    "script-video-shot-director"
+  ],
+  "previous_versions": {
+    "script-video-shot-director": "1.4.20"
+  },
+  "authorization": {
+    "date": "2026-12-10",
+    "quote": "对了，这个风格的提示词很舒服，我很喜欢，你更新到Skill中，然后还有你做视频的思路，我觉得这次的质量能给75分，主要是有些镜头给的还是不太好，但是可以记一下",
+    "scope": "影视分镜提示词、视频调度方法及本轮75分反馈。"
+  },
+  "scope": "镜头落点、反应镜头与空间压迫感；47-5提示词认可；本轮制作75/100。",
+  "no_new_verified_capability": true,
+  "credit_delta": 0,
+  "validation_scope": "文稿、检索、版本与仓库校验。重拍成片待核。",
+  "rollback": {
+    "commit": "b79ee794163435b58136233d519e48101d4c1731"
+  }
+}

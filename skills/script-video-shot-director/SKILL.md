@@ -5,7 +5,7 @@ description: 把影视剧本、短剧、互动剧和动作场面转为动态镜�
 
 # 影视分镜
 
-当前发布版本：**1.4.20**（V1.4.20）。事实见 [version.json](version.json)。本次将官方查新与逐集卡审预检加入制作向剧本解析第一步，并交接后续资产、分镜与宣发；未新增已验证制作技巧。
+当前发布版本：**1.4.21**（V1.4.21）。事实见 [version.json](version.json)。本次补入听者反应、场面规模与同机位前后对照的分镜写法。
 
 ## 先按交付选择读取
 
@@ -47,6 +47,7 @@ description: 把影视剧本、短剧、互动剧和动作场面转为动态镜�
 | 动态图片的光影、支撑与接触 | [film-motion](../../knowledge/shared/motion-readiness-policy.md) |
 | 跨媒介适配 | [film-adapt](references/cross-skill-adaptation.md) |
 | 具体旧问题的复查 | [四项open](references/improvements/2026-10-16.md)、[严重open](references/improvements/2026-10-24.md) |
+| 都市高武压场、群像受力、听者反应与切镜落点 | [白虎宴会厅 47-5](references/cases/2026-12-10-baihu-banquet-pressure.md) |
 | 具体案例对照 | [退一步连续版](references/cases/2026-10-18-stepback-continuous.md)、[退一步优化版](references/cases/2026-10-17-stepback-final.md)、[交接局部实践](references/verified-practices/2026-10-16-returned-watch.md)、[借光失败](references/failures/2026-10-24-borrowed-light.md) |
 | 用户明确认可后的归档 | [归档流程](../../knowledge/shared/case-ingestion-policy.md)、[案例字段](../../knowledge/shared/case-record-template.md) |
 | 检查或更新版本 | [刷新并重审当前交付](../../knowledge/skill-refresh.md) |

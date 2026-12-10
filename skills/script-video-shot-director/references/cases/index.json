@@ -60,6 +60,26 @@
       "reuse_evidence": [],
       "verification_basis": "用户认可；本次全片2fps视觉抽样，未连续播放和监听音轨；不等于技巧active",
       "full_case_archived": true
+    },
+    {
+      "case_id": "CASE-20261210-BAIHU-BANQUET-47-5",
+      "date": "2026-12-10",
+      "path": "references/cases/2026-12-10-baihu-banquet-pressure.md",
+      "skill_version": "1.4.20",
+      "status": "prompt_style_recognized",
+      "recognition_quote": "对了，这个风格的提示词很舒服，我很喜欢，你更新到Skill中，然后还有你做视频的思路，我觉得这次的质量能给75分，主要是有些镜头给的还是不太好，但是可以记一下",
+      "scope": "提示词风格与导演思路",
+      "production_round_score": "75/100",
+      "score_scope": "本轮制作整体评价",
+      "open_points": [
+        "镜头选择和情绪落点",
+        "本版重拍成片和音画验收"
+      ],
+      "prompt_sha256": "e8e0b320c43b46c50ee4a076df1d67c3b902c82e5e08503000d2a3a0fbf23772",
+      "prompt_hash_format": "UTF-8 / LF / 代码块正文，不含围栏及末尾换行",
+      "credit_delta": 0,
+      "reuse_evidence": [],
+      "full_case_archived": false
     }
   ],
   "cross_skill_revision": "THREE-SKILL-INTEGRATION-20261017-01"

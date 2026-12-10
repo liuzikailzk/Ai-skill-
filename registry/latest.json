@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "release_id": "CONTENT-COMPLIANCE-FIRST-20261207-01",
-  "purpose": "First-step compliance source refresh and episode risk precheck with downstream handoff; no new verified creative capability.",
-  "source_commit": "a4e3d31e5792829804877d962f0cfea301de00d8",
+  "release_id": "FILM-SCALE-REACTION-20261210-01",
+  "purpose": "Film shot design on scale and reactions; user feedback on the prompt and production round.",
+  "source_commit": "b79ee794163435b58136233d519e48101d4c1731",
   "skills": {
     "manga-reasoning-storyboard": {
       "path": "skills/manga-reasoning-storyboard",
@@ -274,9 +274,9 @@
     },
     "script-video-shot-director": {
       "path": "skills/script-video-shot-director",
-      "version": "1.4.20",
-      "file_count": 115,
-      "content_sha256": "91b8623605b0e32800e35365ae06a68b1d8225a158902bb3b1416f7d701cc518",
+      "version": "1.4.21",
+      "file_count": 116,
+      "content_sha256": "4f4c37d6cfc865b87d36341ec38d7a49e4abb713cf9a7965262507df55178e04",
       "files": {
         "agents/openai.yaml": {
           "bytes": 508,
@@ -694,9 +694,9 @@
           "git_blob_sha": "d04bba6c6961202903a4bff118a30ee0d05efa4a"
         },
         "references/audit/registry.json": {
-          "bytes": 910,
-          "sha256": "ef887115fdaa6bb7fd22743dc22fc9e081c8cf9d87c6a8e7f83d71e154f7e191",
-          "git_blob_sha": "35b86229e82406856bd03dd1b4ae88d74de432b2"
+          "bytes": 905,
+          "sha256": "0ffdecf9db9dce5fdb243ea966d571c0d809e6dbff94faf3bc62b2ac8100ad0b",
+          "git_blob_sha": "e56b586d967e5f8a9ade77b912323099397cd90e"
         },
         "references/case-ingestion-policy.md": {
           "bytes": 491,
@@ -718,10 +718,15 @@
           "sha256": "f92bcbd64d29cf2cfc97c08322843eb7855d0c262e119798c2a3c334c17342ce",
           "git_blob_sha": "cf7a8532ce47582df565a580449486b779c13e03"
         },
+        "references/cases/2026-12-10-baihu-banquet-pressure.md": {
+          "bytes": 6496,
+          "sha256": "8afe45c43576dde6762bbd271177a657fdb12458ead0162a91bee19ce350de27",
+          "git_blob_sha": "e47f46a46fc10b58256a1718151613c516ddb2ad"
+        },
         "references/cases/index.json": {
-          "bytes": 3310,
-          "sha256": "2e455914233d4048edd61ac0373f4896bb77564680277b0cfe81057e47b8f520",
-          "git_blob_sha": "c154c9b167cf7e7eecd5bb1ec5cf7e3239858538"
+          "bytes": 4328,
+          "sha256": "d4a5d9c7c5559a89d51a1df153707c6e7a3fb727396df41646a2070e411b6a96",
+          "git_blob_sha": "5304a7d9f248dfea968332b1d41d312db1beb20b"
         },
         "references/creative-delivery-policy.md": {
           "bytes": 3384,
@@ -749,9 +754,9 @@
           "git_blob_sha": "5e37ada290756eb4e929e63faf0aca205efa8765"
         },
         "references/direction-and-action.md": {
-          "bytes": 5707,
-          "sha256": "49d2c5e1c491d026c8c96001634d640b32df7c51db15a17acbbc984364fb83cb",
-          "git_blob_sha": "8b760a5fa1723af54be1c8cc04a6e1422d0b14be"
+          "bytes": 7124,
+          "sha256": "136c11231f5ebc8affaf369766b42a3fe4643e4bd5b78fd1cf3f0d25a4766bed",
+          "git_blob_sha": "f239cf259cc8b83f6597a757b21df64442b36334"
         },
         "references/dual-save-policy.md": {
           "bytes": 481,
@@ -784,9 +789,9 @@
           "git_blob_sha": "f5eab53673db25fb7c578b6dbd8fef985293a63a"
         },
         "references/learning-log.md": {
-          "bytes": 57701,
-          "sha256": "2da239df9fe497cf5a414e94bd3ff34663d7f54bedd79ea9f3b7fbee225bd8d3",
-          "git_blob_sha": "33f309c93645b4c21c980ee7c49f094192bd8329"
+          "bytes": 58118,
+          "sha256": "ea734f5fb493912cad83b841c297a1cd8a550a83844620855e7f0aabcd03cbb9",
+          "git_blob_sha": "30313f555bf13ea89d868f27462e9d8b9d7fb643"
         },
         "references/learning-policy.md": {
           "bytes": 479,
@@ -839,9 +844,9 @@
           "git_blob_sha": "e3799491676db75431d0d7c0ce49894cc260a044"
         },
         "SKILL.md": {
-          "bytes": 6828,
-          "sha256": "a6a703e8688fec08be1fa383f857d4810139b11b70fe2f7b03d0592acccc0f3c",
-          "git_blob_sha": "838bb9874683744757cb911f37d4b08098f4e93b"
+          "bytes": 6901,
+          "sha256": "b115620acbc0f6d45ad4f6647ede8dca5e0c8c01a64f54687fc586b551253880",
+          "git_blob_sha": "dde4f79731125c8dbacb1609daeac5aa64a5593a"
         },
         "tests/test_audit_gate.py": {
           "bytes": 4284,
@@ -849,9 +854,9 @@
           "git_blob_sha": "6a06042eedade5015cd139dc10b1c0f624a3a38e"
         },
         "version.json": {
-          "bytes": 2906,
-          "sha256": "008fd4332103a60183ee9d098d816b1c868395cf5595660bcec825ec81c0653a",
-          "git_blob_sha": "6b5f5ed8359699f4d3773b42092ccc02673b5fd9"
+          "bytes": 2706,
+          "sha256": "ff5a003e89b82320b6b9dbd5f7d05755397dc9b0d11295c724573d89a63358f2",
+          "git_blob_sha": "b88e4aa1246410f8bbbe1e80b15e843c4b05c810"
         }
       }
     },
@@ -1254,13 +1259,13 @@
     },
     "README.md": {
       "bytes": 20441,
-      "sha256": "efb6f590cb92fca3e58a74ec7117b006074a8dd3fe428a45861cd71b397159b0",
-      "git_blob_sha": "0813ae80829caa442220da25f8631edeeb17e58f"
+      "sha256": "03ed146cf19a222689c4dfb8a21cd2dfed4341b450ba9397b6cd2818df5cc91d",
+      "git_blob_sha": "bc6a04e38a0daf617b54c15763fa76b1f60b5c04"
     },
     "knowledge/catalog.json": {
-      "bytes": 87303,
-      "sha256": "def607f51913cb898e5cf3259d15307fd96764e27784d299d0182ff0de8dfcba",
-      "git_blob_sha": "cc0bee2b8aa4cf0b19c327a9c09a7b2dc65536a8"
+      "bytes": 88352,
+      "sha256": "e17408d2f53e280817725d5f3c08ebad4726702aa4bc81019880f1c946ce7b6b",
+      "git_blob_sha": "aecce0624b60a777ba5aaaf462326402dcb6a2f4"
     },
     "knowledge/learning.md": {
       "bytes": 7180,
@@ -1293,9 +1298,9 @@
       "git_blob_sha": "0d163b15a68163cda651435a804ead40b48d1211"
     },
     "knowledge/views/analysis-film.md": {
-      "bytes": 6723,
-      "sha256": "c5cbd6acb6b9aa2347a42efb89c382f090f57a5d1346db9ca6f00a1afdf40651",
-      "git_blob_sha": "de23f6d10b50604a9c3b159dad9a70207941e840"
+      "bytes": 7009,
+      "sha256": "59b311daffc01675d62084259bd4458c537eb64a0ecda75caf31befab1f58312",
+      "git_blob_sha": "4bb9ef2f5a6017f7389e7011980c3cbfc022dc7f"
     },
     "knowledge/views/analysis-manga.md": {
       "bytes": 3422,
@@ -1303,14 +1308,14 @@
       "git_blob_sha": "efa4c092962bb2b00603c256f30170a0b6121544"
     },
     "knowledge/views/learning.md": {
-      "bytes": 15984,
-      "sha256": "02e732a8840664a7635fb06cc4c772c885774ba39310d097fbc8e10dc06a9a76",
-      "git_blob_sha": "75b36028176c41be9e8e8a9dc223c87a984507e1"
+      "bytes": 16270,
+      "sha256": "0d881141563f4bc658a615907eae4d3806e0faa14c94c53934bfde01b74c2cd5",
+      "git_blob_sha": "cedd8fc7a00200ccd2501da594cae98bc3394589"
     },
     "knowledge/views/lookup.md": {
-      "bytes": 21121,
-      "sha256": "5ccff66a12b83fc2d6eb7e9f66a77cac4ab109bd55e18da8b5cd6c442308ef53",
-      "git_blob_sha": "b9228ba30782a208180bc565dfc9427e4951eac9"
+      "bytes": 21407,
+      "sha256": "773a81373789aebdf8e433e5ad798dfcf7ad0f038f8cdccf76ab4f202627d8ec",
+      "git_blob_sha": "e88fb02456f0312d2b13e990de3a81d0be23b138"
     },
     "knowledge/views/maintenance.md": {
       "bytes": 6878,
@@ -1323,9 +1328,9 @@
       "git_blob_sha": "ca5d7a2a856b259ef39ae117cc5a317eec2cba21"
     },
     "knowledge/views/production-film.md": {
-      "bytes": 7014,
-      "sha256": "1ca80adf8162738360622b1d8e98923db5802f89bbb76d30bc25514b1cb0c4cd",
-      "git_blob_sha": "c6cac5d7739612d0a44806936278655f351d1dad"
+      "bytes": 7300,
+      "sha256": "c96955913ee35242e0fc3cb4ed7c73fcc81d0bd99ef5697e5e75c7b4870b3ddf",
+      "git_blob_sha": "595b193959e3063e2d63f8d84fe234af0319bfcc"
     },
     "knowledge/views/production-manga.md": {
       "bytes": 3424,
@@ -1333,9 +1338,9 @@
       "git_blob_sha": "64c7abbc3d92e80035ffe4910d31c88c215f12cd"
     },
     "registry/library-inventory.json": {
-      "bytes": 108849,
-      "sha256": "787ff18847368cb4a47ad2aea43842c57295b8cb6e2ebf9449020718b525b356",
-      "git_blob_sha": "3ce66c30f5166f047f0a4e51f0ba8a8a18ac8dbe"
+      "bytes": 109130,
+      "sha256": "2ec6356d8e3aed2be77537d2592671907b10aa0181a2389dc71615ecd200c5fe",
+      "git_blob_sha": "499fe4ce8359ecce3406d411657ba319a82621a1"
     },
     "requirements-dev.txt": {
       "bytes": 14,
