@@ -2537,7 +2537,7 @@
         "film",
         "assets"
       ],
-      "sha256": "49671167dac1b1cb8d4cc7a9d181fe0e13595482c482a695657280a997100f62",
+      "sha256": "d6cf191342230d40deaea876212d9061817d307012d98c1c6c00c323427c7863",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
@@ -2809,12 +2809,12 @@
         "film",
         "assets"
       ],
-      "sha256": "4e7e53aadb3b5468ce2cd28e0d8cf53ae7b0f6cecc0aa97de3f010c77f12bc4d",
+      "sha256": "6efb1bf2a9d62f15e5cd24f6038a8ab5372a8058d615e03244cfaffed4b0c9c4",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only",
       "id": "workflow-project-index",
-      "title": "工作流WF01—WF04 项目编号和新会话接手索引",
+      "title": "工作流WF01—WF05 项目编号和新会话接手索引",
       "path": "workflows/cases/project-index.md",
       "tags": [
         "新会话",
@@ -2836,9 +2836,12 @@
         "医神",
         "切碎",
         "大脸",
-        "剪辑负担"
+        "剪辑负担",
+        "工作流005",
+        "WF05",
+        "仙帝归位她悔断肠"
       ],
-      "summary": "按剧名/编号路由至最新错题本；保留医神切碎、大脸、节奏与交付未决，素材齐备和成片验收分列，不跨项目复用身份、预算及认可。"
+      "summary": "按剧名/编号路由至最新错题本；保留医神切碎、大脸、节奏与交付未决，素材齐备和成片验收分列，不跨项目复用身份、预算及认可。 WF05为《仙帝归位她悔断肠》，制作中。"
     },
     {
       "status": "failure_case",
@@ -2984,6 +2987,40 @@
         "assets"
       ],
       "sha256": "b1fd3d11692abec5f0e077b438c90e4d7b4560912476e373c3cafe23e1a948a5",
+      "rule_roots": [],
+      "owner_scope": "workflow-framework",
+      "update_trigger": "user_usage_evidence_only"
+    },
+    {
+      "id": "workflow-xiandi-guiwei-wf05",
+      "title": "WF05《仙帝归位她悔断肠》在制项目与逐镜反馈",
+      "path": "workflows/cases/2026-12-10-xiandi-guiwei-production.md",
+      "tags": [
+        "仙帝归位她悔断肠",
+        "老婆带小三回家，我仙帝归位她悔断肠",
+        "WF05",
+        "WF05-R01",
+        "金瞳入场",
+        "白虎宴会厅",
+        "赵彪撞墙",
+        "苏婉清心声",
+        "提示词偏好",
+        "逐镜反馈",
+        "52集",
+        "47-5"
+      ],
+      "summary": "在制项目。已选提示词与后续修订、角色反应和镜头问题。本轮整体75分。",
+      "status": "source_note",
+      "kind": "source",
+      "modes": [
+        "lookup",
+        "maintenance"
+      ],
+      "skills": [
+        "film",
+        "assets"
+      ],
+      "sha256": "7c45ca0bf6929a8235c537295405bb290f96fb58ec6030064c8661d4b9a43fd5",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"

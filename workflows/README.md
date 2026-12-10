@@ -51,6 +51,8 @@ python tools/shot_review.py "下马后接下一镜" --receipt shot.json --phase 
 
 先按[项目编号索引](cases/project-index.md)选择当前项目：**工作流001（WF01）为重生八零第七季，工作流002（WF02）为边关悍卒4下部，工作流003（WF03）为八零大婚三阶段项目**。索引保留每轮归档号、旧问题号与待验范围；阅读案例不等于完成当前软件/成片验证，也不恢复暂停制作。
 
+接《仙帝归位她悔断肠》时，先读[WF05-R01 在制档案](cases/2026-12-10-xiandi-guiwei-production.md)，按集镜号取用已选提示词、后来改法与待验镜头。
+
 新会话接第七季时直接读[WF01-R03 本次反馈补充](cases/2026-11-21-season7-feedback-supplement.md)及相关旧问题；接边关时直接读[WF02-R01 Q01—Q57错题本](cases/2026-11-21-bianguan4-casebook.md)；接八零大婚时读[WF03-R01 项目反馈候选](cases/2026-11-24-baling-dahun-feedback.md)，仍须核当前项目的实际资产与选片。接医神时读[WF04-R01 制作心得与错题本](cases/2026-11-29-yishen-production-casebook.md)，重点保留用户对切碎、大脸、节奏和交付质量的最新批评。共同关注站位、对话对象、真实参考和验收漏检，人物、帧、预算与验收结论保持项目内隔离。
 
 ## 最新使用复盘
