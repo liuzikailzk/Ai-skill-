@@ -1,0 +1,27 @@
+{
+  "release_id": "COMPLIANCE-LEXICON-20261214-01",
+  "version_policy_revision": "PATCH-FIRST-20261025-01",
+  "version": "1.4.21",
+  "kind": "patch",
+  "change_category": "governance",
+  "date": "2026-12-14",
+  "skills": [
+    "script-visual-assets"
+  ],
+  "previous_versions": {
+    "script-visual-assets": "1.4.20"
+  },
+  "authorization": {
+    "date": "2026-12-14",
+    "quote": "刚刚更新了一些新的卡审违禁词，更新一下哦",
+    "scope": "将用户提供的v1.3敏感词库及粗口专项接入既有卡审第一步，保留条件、来源与专项分组，按现行维护流程发布。"
+  },
+  "scope": "Import v1.3 conditional screening lexicon and exact-subset profanity group index into first-step script review; preserve source scope and semantic/audio review.",
+  "no_new_verified_capability": true,
+  "credit_delta": 0,
+  "validation_scope": "Lossless CSV import, subset reconstruction, repository checks and source review; not official content approval.",
+  "rollback": {
+    "commit": "b65bfbc0815f6c8ec7652700a3d4643485dd6afa",
+    "branch": "backup/pre-compliance-lexicon-20261214"
+  }
+}

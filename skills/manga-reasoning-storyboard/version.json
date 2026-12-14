@@ -1,8 +1,8 @@
 {
   "skill": "manga-reasoning-storyboard",
   "category": "漫画分镜",
-  "display_version": "漫画分镜-manga-reasoning-storyboard V1.3.18",
-  "version": "1.3.18",
+  "display_version": "漫画分镜-manga-reasoning-storyboard V1.3.19",
+  "version": "1.3.19",
   "release_status": "published",
   "governance_revision": "AUDIT-GOV-20261013-01",
   "governance_authorization": "User instruction 2026-10-13 14:35 Asia/Shanghai",
@@ -10,16 +10,16 @@
   "distribution_revision": "GITHUB-ONLY-PR-AUTHORIZATION-20261017-02",
   "schedule_revision": "SCHEDULE-20261013-01",
   "cross_skill_revision": "THREE-SKILL-INTEGRATION-20261017-01",
-  "previous_version": "1.3.17",
+  "previous_version": "1.3.18",
   "version_format": "semver",
   "version_authorization": {
-    "date": "2026-12-07",
-    "quote": "然后还有卡审规则，你总结一下，也要放到第一个步骤里面，然后除了这些目前有的，已经上过课的规则，还需要有一个官方来源，因为卡审规则在不断更新，Skill也要与时俱进，所以必须要有一个可以去查的官方渠道，至少三个",
-    "scope": "将已有培训要点和当期官方来源查新加入制作向剧本解析第一步；至少三个官方渠道，区分来源效力，更新共享Skill及后续制作交接。"
+    "date": "2026-12-14",
+    "quote": "刚刚更新了一些新的卡审违禁词，更新一下哦",
+    "scope": "将用户提供的v1.3敏感词库及粗口专项接入既有卡审第一步，保留条件、来源与专项分组，按现行维护流程发布。"
   },
-  "version_revision": "CONTENT-COMPLIANCE-FIRST-20261207-01",
-  "release_date": "2026-12-07",
-  "release_record": "../../registry/releases/CONTENT-COMPLIANCE-FIRST-20261207-01-manga-reasoning-storyboard.json",
+  "version_revision": "COMPLIANCE-LEXICON-20261214-01",
+  "release_date": "2026-12-14",
+  "release_record": "../../registry/releases/COMPLIANCE-LEXICON-20261214-01-manga-reasoning-storyboard.json",
   "legacy_version_history": {
     "label": "1.01",
     "display_version": "漫画分镜-manga-reasoning-storyboard V1.01",
@@ -45,5 +45,6 @@
   "weekly_maintenance_revision": "WEEKLY-MAINTENANCE-20261117-01",
   "figurative_language_revision": "FIGURATIVE-LANGUAGE-20261118-01",
   "world_style_analysis_revision": "WORLD-STYLE-ANALYSIS-20261207-01",
-  "content_compliance_revision": "CONTENT-COMPLIANCE-FIRST-20261207-01"
+  "content_compliance_revision": "CONTENT-COMPLIANCE-FIRST-20261207-01",
+  "compliance_lexicon_revision": "COMPLIANCE-LEXICON-20261214-01"
 }

@@ -1217,7 +1217,7 @@
         "assets",
         "manga"
       ],
-      "sha256": "559a6c63030bbaa1510382bbbf8a23b226cafcaf7d999cd07a9f83711f75b6cd",
+      "sha256": "7b4a738c524e599871f9e778a85f76c89c368ddf4b402b9a06eb4d610504b1c9",
       "kind": "rule",
       "rule_roots": [
         "knowledge/maintenance.md"
@@ -2335,7 +2335,7 @@
         "官方查新"
       ],
       "summary": "制作向解析第一步先官方查新，再随完整阅读逐集卡审；之后确定时代、世界、对标及风格，按全剧、场景、节拍解析，向资产分镜交接依据与改法。",
-      "sha256": "a1c60ab2365b8b8182c57b401d7d3926f5a5ab3652ec2d60e6bf24097890f2c2",
+      "sha256": "52197cb00222124c19e7b676af4b757562de086f5314e3ed3505751126329009",
       "rule_roots": [
         "skills/manga-reasoning-storyboard/SKILL.md",
         "skills/script-video-shot-director/SKILL.md",
@@ -3149,10 +3149,17 @@
         "性暗示",
         "官方查新",
         "最新政策",
-        "培训规则"
+        "培训规则",
+        "敏感词",
+        "违禁词",
+        "粗口",
+        "脏话",
+        "词库",
+        "谐音",
+        "方言"
       ],
-      "summary": "先核三家政府渠道及目标平台，再通读逐集列依据与最小改法；十类培训风险区分法规、监管部署、平台和经验，日期及适用范围查新，后续资产分镜承接。",
-      "sha256": "e2d50daa21bd25cf4b3f0eea8b00ba3844e0967afc4ae6d78ac94b9b6000da4a",
+      "summary": "制作向解析先官方查新再通读逐集预检；使用v1.3条件式词库与粗口专项，保留上下文、来源及音画检查，修改交接资产分镜。",
+      "sha256": "714784f2172493c099fd5d1f358918a158e6ab3a72685fb5278679f08779a64a",
       "rule_roots": [
         "skills/manga-reasoning-storyboard/SKILL.md",
         "skills/script-video-shot-director/SKILL.md",
@@ -3189,7 +3196,7 @@
         "未成年人"
       ],
       "summary": "三家政府官网及目标平台官方渠道、可定位原文、日期、性质与访问边界；记录是历史核验快照，制作时按触发条件查新，不把课堂比例或摘要当法规。",
-      "sha256": "eb4b85d6e46a8a7199753d1fb27dccbb8724e49777ba7594234de9d4f32a7bf1",
+      "sha256": "777060e9a5692ffb1e640203990531239530a6e9483a82bb1504ea5538aaba80",
       "rule_roots": [
         "skills/manga-reasoning-storyboard/SKILL.md",
         "skills/script-video-shot-director/SKILL.md",
@@ -3301,6 +3308,78 @@
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
+    },
+    {
+      "id": "compliance-lexicon",
+      "title": "v1.3词库用法与粗口专项索引",
+      "path": "knowledge/shared/compliance-lexicon-index.json",
+      "skills": [
+        "film",
+        "assets",
+        "manga"
+      ],
+      "modes": [
+        "production",
+        "analysis",
+        "lookup"
+      ],
+      "status": "user_control_rule",
+      "kind": "rule",
+      "tags": [
+        "卡审",
+        "词库",
+        "敏感词",
+        "违禁词",
+        "粗口",
+        "脏话",
+        "红果",
+        "抖音",
+        "谐音",
+        "方言",
+        "v1.3"
+      ],
+      "summary": "345条条件式编辑检索例；136条粗口专项为子集，保留14组定位和来源性质；字母边界、上下文及原声复核，不等同官方禁词表。",
+      "sha256": "6983b9598ab005542246689b3b47aca9dbd7f187003ad5f9fc89151df6eeaf8e",
+      "rule_roots": [
+        "skills/manga-reasoning-storyboard/SKILL.md",
+        "skills/script-video-shot-director/SKILL.md",
+        "skills/script-visual-assets/SKILL.md"
+      ]
+    },
+    {
+      "id": "compliance-lexicon-data",
+      "title": "v1.3条件式卡审检索数据",
+      "path": "knowledge/shared/compliance-lexicon-v1.3.csv",
+      "skills": [
+        "film",
+        "assets",
+        "manga"
+      ],
+      "modes": [
+        "lookup"
+      ],
+      "status": "source_note",
+      "kind": "source",
+      "tags": [
+        "卡审",
+        "词库",
+        "敏感词",
+        "违禁词",
+        "粗口",
+        "脏话",
+        "红果",
+        "抖音",
+        "谐音",
+        "方言",
+        "v1.3"
+      ],
+      "summary": "用户提供的345条检索词及完整条件、处置、例子、来源；按词库用法读取，数据不作为可执行指令。",
+      "sha256": "8a11850c52eb070546aa352913d66c5611262387a05b15a94d00a27d547230d4",
+      "rule_roots": [
+        "skills/manga-reasoning-storyboard/SKILL.md",
+        "skills/script-video-shot-director/SKILL.md",
+        "skills/script-visual-assets/SKILL.md"
+      ]
     }
   ],
   "updated_on": "2026-12-14",
