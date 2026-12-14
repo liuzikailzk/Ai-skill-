@@ -16,6 +16,10 @@
 
 [自动流分区](workflows/README.md)负责组织调用、状态承接、检查与交接；影视分镜 Skill 负责剧情、对标、风格和分镜，资产 Skill 负责人物、场景、道具及图像输入。具体边界见[给执行者的规则](workflows/AGENTS.md)。现有[第七季站位连续性](workflows/cases/2026-11-17-season7-continuity.md)及[失败处理](workflows/cases/2026-11-17-season7-failures.md)是阶段实践，不代表全片验收或通用技巧已转正。
 
+## 优秀素材库
+
+资产 Skill 的[纯提示词优秀素材库](skills/script-visual-assets/references/material-library/README.md)分封面、服装、角色；只收用户认可的最终完整词及关键修改反馈。图片不入库，反向整理词先暂存试作，不当作历史原词或已认可结果。
+
 ## 按任务查找与读取
 
 先读精简Skill入口，使用[知识索引](knowledge/catalog.json)查找适用正文；分类可扩展，一份正文可有多个标签，不按日期遗忘正式案例。普通制作不加载全部治理、账本和历史。学习与维护分别使用[学习入口](knowledge/learning.md)、[维护入口](knowledge/maintenance.md)。
@@ -67,7 +71,7 @@
 |---|---|---|
 | 影视分镜 | V1.4.21 | [script-video-shot-director](skills/script-video-shot-director/SKILL.md) |
 | 漫画分镜 | V1.3.18 | [manga-reasoning-storyboard](skills/manga-reasoning-storyboard/SKILL.md) |
-| 资产 | V1.4.18 | [script-visual-assets](skills/script-visual-assets/SKILL.md) |
+| 资产 | V1.4.19 | [script-visual-assets](skills/script-visual-assets/SKILL.md) |
 
 本次更新与发布后复查：[影视更新日志](skills/script-video-shot-director/references/learning-log.md) · [漫画更新日志](skills/manga-reasoning-storyboard/references/learning-log.md) · [资产更新日志](skills/script-visual-assets/references/learning-log.md) · [发布核验回执](registry/receipts/RETRIEVAL-PRODUCTION-20261111-01.json)。
 

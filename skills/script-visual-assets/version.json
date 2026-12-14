@@ -1,8 +1,8 @@
 {
   "skill": "script-visual-assets",
   "category": "资产",
-  "display_version": "资产-script-visual-assets V1.4.18",
-  "version": "1.4.18",
+  "display_version": "资产-script-visual-assets V1.4.19",
+  "version": "1.4.19",
   "release_status": "published",
   "governance_revision": "AUDIT-GOV-20261013-01",
   "governance_authorization": "User instruction 2026-10-13 14:35 Asia/Shanghai",
@@ -10,16 +10,21 @@
   "distribution_revision": "GITHUB-ONLY-PR-AUTHORIZATION-20261017-02",
   "schedule_revision": "SCHEDULE-20261013-01",
   "cross_skill_revision": "THREE-SKILL-INTEGRATION-20261017-01",
-  "previous_version": "1.4.17",
+  "previous_version": "1.4.18",
   "version_format": "semver",
   "version_authorization": {
-    "date": "2026-12-07",
-    "quote": "然后还有卡审规则，你总结一下，也要放到第一个步骤里面，然后除了这些目前有的，已经上过课的规则，还需要有一个官方来源，因为卡审规则在不断更新，Skill也要与时俱进，所以必须要有一个可以去查的官方渠道，至少三个",
-    "scope": "将已有培训要点和当期官方来源查新加入制作向剧本解析第一步；至少三个官方渠道，区分来源效力，更新共享Skill及后续制作交接。"
+    "date": "2026-12-14",
+    "quote": "行，就按这个来，在Skill里建一个优秀素材库，分封面、服装、角色，先把《医神出狱，接我女儿回家》这张七人封面放进去，留一张压缩图、提示词和关键修改反馈，以后我认可的素材再往里加。",
+    "latest_scope": [
+      "我还是觉得不要放图，纯提示词会比较好",
+      "因为最后给你的提示词一定是我觉得已经可以了的",
+      "这个就很为难，我找不到提示词了，只能找到这张图，你要不给我反向解析一下，我先去试试，如果差不多就按照这一版为主"
+    ],
+    "scope": "建立纯文字优秀素材库及检索；医神封面反推词先暂存、由用户试作后决定正式版。"
   },
-  "version_revision": "CONTENT-COMPLIANCE-FIRST-20261207-01",
-  "release_date": "2026-12-07",
-  "release_record": "../../registry/releases/CONTENT-COMPLIANCE-FIRST-20261207-01-script-visual-assets.json",
+  "version_revision": "EXCELLENT-MATERIAL-PROMPTS-20261214-01",
+  "release_date": "2026-12-14",
+  "release_record": "../../registry/releases/EXCELLENT-MATERIAL-PROMPTS-20261214-01-script-visual-assets.json",
   "legacy_version_history": {
     "label": "1.01",
     "display_version": "资产-script-visual-assets V1.01",

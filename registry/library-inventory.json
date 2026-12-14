@@ -2375,6 +2375,18 @@
       "group": "pending"
     },
     {
+      "path": "pending-review/2026-12-14/material-library/MAT-COVER-000001-historical-prompt.txt",
+      "group": "pending"
+    },
+    {
+      "path": "pending-review/2026-12-14/material-library/MAT-COVER-000001-reverse-prompt.txt",
+      "group": "pending"
+    },
+    {
+      "path": "pending-review/2026-12-14/material-library/MAT-COVER-000001.md",
+      "group": "pending"
+    },
+    {
       "path": "pending-review/README.md",
       "group": "pending"
     },
@@ -2712,6 +2724,10 @@
     },
     {
       "path": "registry/releases/DREAMA-OPERATIONS-20261201-01-script-video-shot-director.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/EXCELLENT-MATERIAL-PROMPTS-20261214-01-script-visual-assets.json",
       "group": "registry"
     },
     {
@@ -3755,6 +3771,26 @@
       "group": "runtime"
     },
     {
+      "path": "skills/script-visual-assets/references/material-library/README.md",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-visual-assets/references/material-library/characters/index.json",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-visual-assets/references/material-library/costumes/index.json",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-visual-assets/references/material-library/covers/index.json",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-visual-assets/references/material-library/index.json",
+      "group": "runtime"
+    },
+    {
       "path": "skills/script-visual-assets/references/pending-review-policy.md",
       "group": "runtime"
     },
@@ -3811,6 +3847,10 @@
       "group": "tools"
     },
     {
+      "path": "tools/query_materials.py",
+      "group": "tools"
+    },
+    {
       "path": "tools/read_knowledge.py",
       "group": "tools"
     },
@@ -3848,6 +3888,10 @@
     },
     {
       "path": "tools/tests/test_learning_curriculum.py",
+      "group": "tools"
+    },
+    {
+      "path": "tools/tests/test_material_prompts.py",
       "group": "tools"
     },
     {

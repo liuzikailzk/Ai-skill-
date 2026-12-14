@@ -1217,7 +1217,7 @@
         "assets",
         "manga"
       ],
-      "sha256": "afccdc9927a5f91012fed99c592df7839200612ad544a85532284b8a153f14ad",
+      "sha256": "920f1c6d4613291995f979f8fa887bb0f0475a544ffe075a06a78c996ab32216",
       "kind": "rule",
       "rule_roots": [
         "knowledge/maintenance.md"
@@ -3195,9 +3195,42 @@
         "skills/script-video-shot-director/SKILL.md",
         "skills/script-visual-assets/SKILL.md"
       ]
+    },
+    {
+      "id": "assets-material-library",
+      "title": "优秀素材库｜封面、服装、角色最终提示词",
+      "path": "skills/script-visual-assets/references/material-library/README.md",
+      "tags": [
+        "优秀素材库",
+        "素材库",
+        "优秀素材",
+        "认可素材",
+        "最终提示词",
+        "提示词收藏",
+        "服装参考",
+        "角色参考",
+        "封面参考",
+        "素材入库"
+      ],
+      "summary": "纯文字参考库：用户认可最终词原样收录，保留关键修改反馈与标签；不放图片。反推稿先隔离试作，不自动转正。",
+      "status": "user_control_rule",
+      "modes": [
+        "production",
+        "analysis",
+        "maintenance",
+        "lookup"
+      ],
+      "skills": [
+        "assets"
+      ],
+      "sha256": "dfc30800326a65becca4f25c81e05346acc795cee9190636669eba32b2291a33",
+      "kind": "rule",
+      "rule_roots": [
+        "skills/script-visual-assets/SKILL.md"
+      ]
     }
   ],
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-14",
   "last_weekly_review": {
     "path": "pending-review/2026-10-30/weekly-review.json",
     "new_candidates": 0,

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "revision": "EXCELLENT-MATERIAL-PROMPTS-20261214-01",
+  "library": "优秀素材库",
+  "storage_mode": "text_only",
+  "categories": [
+    {
+      "id": "covers",
+      "label": "封面",
+      "index_path": "skills/script-visual-assets/references/material-library/covers/index.json"
+    },
+    {
+      "id": "costumes",
+      "label": "服装",
+      "index_path": "skills/script-visual-assets/references/material-library/costumes/index.json"
+    },
+    {
+      "id": "characters",
+      "label": "角色",
+      "index_path": "skills/script-visual-assets/references/material-library/characters/index.json"
+    }
+  ],
+  "default_search": "只返回用户认可的最终提示词；暂存必须显式选择",
+  "acceptance_basis": "因为最后给你的提示词一定是我觉得已经可以了的"
+}

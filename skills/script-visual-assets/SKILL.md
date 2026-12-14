@@ -5,7 +5,7 @@ description: 从剧本、已确认设定或设计需求制作静态视觉资产�
 
 # 任务式读取入口
 
-当前发布版本：**1.4.18**（V1.4.18）。事实见 [version.json](version.json)。本次将官方查新与逐集卡审预检加入制作向剧本解析第一步，并交接后续资产、分镜与宣发；未新增已验证制作技巧。
+当前发布版本：**1.4.19**（V1.4.19）。事实见 [version.json](version.json)。本次建立封面、服装、角色三类纯提示词优秀素材库；用户明确提交的最终词原样收录，反推词先试作再认可；未新增已验证制作技巧。
 
 版本规则：保持 `V1.次.修`；日常整理/治理与优化只升第三段，`1.0.9→1.0.10` 不进位。仅新增实测有效制作能力且通过既有审核与用户确认才升次版本；已发布历史保留。
 
@@ -26,6 +26,12 @@ description: 从剧本、已确认设定或设计需求制作静态视觉资产�
 资产包括影视制作素材、宣传展示设计、包装装饰素材。先按用户用途选类：人物/服装/场景/道具读 assets-core；海报/封面/横幅/产品展示图及卡片/边框/标题字/图标/贴纸/透明装饰读 assets-design。混合需求只组合实际涉及模块，不先加载全部。宣传设计无需虚构剧本或默认四视图；使用已锁定人物、产品、Logo时保留其识别特征。文字提示词和风格词是资产的配套输入，不能冒充成品。
 
 先使用检索结果的 `read_plan_ids` 定向读取；`optional_evidence_ids` 仅为可选案例。`tools/read_knowledge.py` 可按 ID 返回正文与入口；使用 `--state` 时必须提供 `--project-revision`，绑定任务、原文与解析版本。入口变化、正文变化或适用条件变化都须重读；规划清单不等于已读。分析只执行当前阶段适用条款，不因正文包含制作步骤启动生成。
+
+## 优秀素材库（纯提示词）
+
+用户要求参考库、收藏可用提示词或查找认可素材时，直接读[优秀素材库](references/material-library/README.md)，按封面、服装、角色检索；可运行 `python tools/query_materials.py "检索词" --category covers`，没有执行环境时筛选该库分类索引。先看少量元数据，命中后才读完整词，不默认加载整个库。
+
+用户明确交来的最终提示词就是其认可依据，原样保存，不擅自改写，不重复索要认可。只留完整词、关键修改反馈和标签，不上传图片。只有成图的反推词须隔离标待用户试作，不自动转正式；生成或用户试作反馈回来后再按其最终确认版本收录。原项目事实不自动套到新项目。
 
 ## 必须保留的底线
 
@@ -51,6 +57,7 @@ description: 从剧本、已确认设定或设计需求制作静态视觉资产�
 |---|---|
 | 制作向解析第一步、逐集卡审与修改交接 | [content-compliance](../../knowledge/shared/content-compliance-policy.md) |
 | 至少三家政府来源、平台规则与实际核验记录 | [compliance-sources](../../knowledge/shared/content-compliance-sources.json) |
+| 优秀素材、认可最终提示词、封面/服装/角色参考与归档 | [assets-material-library](references/material-library/README.md) |
 | 宣传海报、封面、横幅、产品展示与包装装饰 | [assets-design](references/graphic-design.md) |
 | 人物、服装、场景与道具资产 | [assets-core](references/production-core.md) |
 | 前期风格与对标（assets） | [assets-style](references/style-preproduction-policy.md) |
