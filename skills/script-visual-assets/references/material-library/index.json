@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "EXCELLENT-MATERIAL-PROMPTS-20261214-01",
+  "revision": "MATERIAL-REFERENCE-EXCEPTIONS-20261214-01",
   "library": "优秀素材库",
-  "storage_mode": "text_only",
+  "storage_mode": "prompt_first_optional_reference",
   "categories": [
     {
       "id": "covers",
@@ -21,5 +21,6 @@
     }
   ],
   "default_search": "只返回用户认可的最终提示词；暂存必须显式选择",
-  "acceptance_basis": "因为最后给你的提示词一定是我觉得已经可以了的"
+  "acceptance_basis": "因为最后给你的提示词一定是我觉得已经可以了的",
+  "reference_policy": "必要典型案例可登记压缩参考图，普通素材只留文字；检索不自动加载图片。"
 }

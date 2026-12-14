@@ -17,4 +17,4 @@
 | production-routing | user_control_rule；按任务阶段和节拍选择合格方法；保留风格、状态连续性、证据与读取预算。 | knowledge/shared/production-routing-policy.md |
 | content-compliance | user_control_rule；先核三家政府渠道及目标平台，再通读逐集列依据与最小改法；十类培训风险区分法规、监管部署、平台和经验，日期及适用范围查新，后续资产分镜承接。 | knowledge/shared/content-compliance-policy.md |
 | compliance-sources | user_control_rule；三家政府官网及目标平台官方渠道、可定位原文、日期、性质与访问边界；记录是历史核验快照，制作时按触发条件查新，不把课堂比例或摘要当法规。 | knowledge/shared/content-compliance-sources.json |
-| assets-material-library | user_control_rule；纯文字参考库：用户认可最终词原样收录，保留关键修改反馈与标签；不放图片。反推稿先隔离试作，不自动转正。 | skills/script-visual-assets/references/material-library/README.md |
+| assets-material-library | user_control_rule；用户认可原词原样收录，提示词优先；必要典型设计可登记压缩例图，保留用途、来源和认可。普通项目候选包交指定主脑。反推稿不自动转正。 | skills/script-visual-assets/references/material-library/README.md |

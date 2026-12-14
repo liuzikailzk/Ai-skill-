@@ -1217,7 +1217,7 @@
         "assets",
         "manga"
       ],
-      "sha256": "920f1c6d4613291995f979f8fa887bb0f0475a544ffe075a06a78c996ab32216",
+      "sha256": "559a6c63030bbaa1510382bbbf8a23b226cafcaf7d999cd07a9f83711f75b6cd",
       "kind": "rule",
       "rule_roots": [
         "knowledge/maintenance.md"
@@ -2526,7 +2526,7 @@
         "新会话",
         "项目编号"
       ],
-      "summary": "独立编排入口与WF01—WF04项目索引；按项目读取最新归档、旧编号与未解决范围，不替代创作Skill，不恢复制作。",
+      "summary": "独立编排、项目错题本与结项回传入口；回顾好坏反馈、认可原词和资产，交指定主脑审核，不赋予普通项目共享写权限。",
       "status": "source_note",
       "kind": "source",
       "modes": [
@@ -2537,7 +2537,7 @@
         "film",
         "assets"
       ],
-      "sha256": "d6cf191342230d40deaea876212d9061817d307012d98c1c6c00c323427c7863",
+      "sha256": "6266cea17f4ebcb5b4deaa404d7903ac206286c54adde74b13c1ce9e57a2935b",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
@@ -3210,9 +3210,13 @@
         "服装参考",
         "角色参考",
         "封面参考",
-        "素材入库"
+        "素材入库",
+        "必要参考图",
+        "典型案例",
+        "压缩例图",
+        "主脑回传"
       ],
-      "summary": "纯文字参考库：用户认可最终词原样收录，保留关键修改反馈与标签；不放图片。反推稿先隔离试作，不自动转正。",
+      "summary": "用户认可原词原样收录，提示词优先；必要典型设计可登记压缩例图，保留用途、来源和认可。普通项目候选包交指定主脑。反推稿不自动转正。",
       "status": "user_control_rule",
       "modes": [
         "production",
@@ -3223,11 +3227,45 @@
       "skills": [
         "assets"
       ],
-      "sha256": "dfc30800326a65becca4f25c81e05346acc795cee9190636669eba32b2291a33",
+      "sha256": "9c46680d549288a08d28374d6bc7db55eaea9ba08bcc546b7744407372726c16",
       "kind": "rule",
       "rule_roots": [
         "skills/script-visual-assets/SKILL.md"
       ]
+    },
+    {
+      "id": "workflow-project-closeout",
+      "title": "项目结束总结词｜错题本与素材候选回传主脑",
+      "path": "workflows/templates/project-closeout-prompt.md",
+      "tags": [
+        "结项",
+        "项目结束",
+        "总结词",
+        "复盘",
+        "封面完成",
+        "打包",
+        "主脑",
+        "反馈",
+        "优秀提示词",
+        "场景图",
+        "人设图",
+        "服装"
+      ],
+      "summary": "回顾整段可访问会话；好坏反馈、认可原词及封面/场景/人设/服装进项目包，必要典型例图可附；主脑统一审核入库，普通项目不改共享仓库。",
+      "status": "source_note",
+      "kind": "source",
+      "modes": [
+        "lookup",
+        "maintenance"
+      ],
+      "skills": [
+        "film",
+        "assets"
+      ],
+      "sha256": "15717c99ad8aa358ac7808cf30239acf5c1a976cc6048c63ecbdd65cbad89493",
+      "rule_roots": [],
+      "owner_scope": "workflow-framework",
+      "update_trigger": "explicit_user_request"
     }
   ],
   "updated_on": "2026-12-14",

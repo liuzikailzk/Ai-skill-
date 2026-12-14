@@ -1,8 +1,8 @@
 {
   "skill": "script-visual-assets",
   "category": "资产",
-  "display_version": "资产-script-visual-assets V1.4.19",
-  "version": "1.4.19",
+  "display_version": "资产-script-visual-assets V1.4.20",
+  "version": "1.4.20",
   "release_status": "published",
   "governance_revision": "AUDIT-GOV-20261013-01",
   "governance_authorization": "User instruction 2026-10-13 14:35 Asia/Shanghai",
@@ -10,21 +10,17 @@
   "distribution_revision": "GITHUB-ONLY-PR-AUTHORIZATION-20261017-02",
   "schedule_revision": "SCHEDULE-20261013-01",
   "cross_skill_revision": "THREE-SKILL-INTEGRATION-20261017-01",
-  "previous_version": "1.4.18",
+  "previous_version": "1.4.19",
   "version_format": "semver",
   "version_authorization": {
     "date": "2026-12-14",
-    "quote": "行，就按这个来，在Skill里建一个优秀素材库，分封面、服装、角色，先把《医神出狱，接我女儿回家》这张七人封面放进去，留一张压缩图、提示词和关键修改反馈，以后我认可的素材再往里加。",
-    "latest_scope": [
-      "我还是觉得不要放图，纯提示词会比较好",
-      "因为最后给你的提示词一定是我觉得已经可以了的",
-      "这个就很为难，我找不到提示词了，只能找到这张图，你要不给我反向解析一下，我先去试试，如果差不多就按照这一版为主"
-    ],
-    "scope": "建立纯文字优秀素材库及检索；医神封面反推词先暂存、由用户试作后决定正式版。"
+    "quote": "比如说我觉得有一个非常好看的衣服，不给参考图做不出来，就可以存参考图",
+    "scope": "提示词优先，必要典型案例可存压缩例图；项目结束的反馈与认可素材回传指定主脑统一入库。",
+    "additional_quote": "然后这件事情做完了，我想增加一个要求，如果每次都放图片，放多了肯定会满，但是如果说一些特殊的典型案例，必须要例图，也是可以放图片的，这样就可以减少仓库的压力"
   },
-  "version_revision": "EXCELLENT-MATERIAL-PROMPTS-20261214-01",
+  "version_revision": "MATERIAL-REFERENCE-EXCEPTIONS-20261214-01",
   "release_date": "2026-12-14",
-  "release_record": "../../registry/releases/EXCELLENT-MATERIAL-PROMPTS-20261214-01-script-visual-assets.json",
+  "release_record": "../../registry/releases/MATERIAL-REFERENCE-EXCEPTIONS-20261214-01-script-visual-assets.json",
   "legacy_version_history": {
     "label": "1.01",
     "display_version": "资产-script-visual-assets V1.01",

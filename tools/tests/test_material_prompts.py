@@ -1,4 +1,5 @@
 import hashlib
+import base64
 import json
 from pathlib import Path
 import sys
@@ -60,6 +61,64 @@ class MaterialPromptTests(unittest.TestCase):
         e=self.add();e['prompt_provenance']='assistant_reverse_analysis_not_historical_original'
         self.write(materials.LIBRARY+'/covers/index.json',{'category':'covers','entries':[e],'pending_records':[]})
         with self.assertRaisesRegex(ValueError,'Unconfirmed'):
+            materials.validate(self.root)
+
+    def add_reference(self):
+        e = self.add()
+        self.write(materials.LIBRARY+'/index.json', {
+            'storage_mode':'prompt_first_optional_reference',
+            'categories':[{'id':c,'index_path':materials.LIBRARY+'/'+c+'/index.json'} for c in materials.CATEGORIES]})
+        # A one-pixel PNG is a test fixture, never an approved library asset.
+        body = base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=')
+        path = materials.LIBRARY+'/covers/required-reference.png'
+        (self.root/path).write_bytes(body)
+        e['reference_images'] = [{'path':path,'bytes':len(body),'sha256':hashlib.sha256(body).hexdigest(),
+            'width':1,'height':1,'source':'isolated test fixture','recognition_quote':'fixture approval',
+            'purpose':'costume construction','why_needed':'unusual overlapping cut is lost in text'}]
+        self.save_entry(e)
+        return e
+
+    def save_entry(self, e):
+        self.write(materials.LIBRARY+'/covers/index.json', {'category':'covers','entries':[e],'pending_records':[]})
+
+    def test_declared_necessary_reference_is_supported_without_loading_image_in_search(self):
+        e = self.add_reference()
+        result = materials.validate(self.root)
+        self.assertEqual(result['reference_images'], 1)
+        self.assertEqual(result['reference_image_bytes'], e['reference_images'][0]['bytes'])
+        # Search reads metadata even when the image file is not opened or available.
+        (self.root/e['reference_images'][0]['path']).unlink()
+        found = materials.search('七人', root=self.root)
+        self.assertEqual(found['matches'][0]['reference_images'], e['reference_images'])
+        self.assertEqual(found['prompt_bodies_read'], 0)
+
+    def test_unregistered_image_is_rejected(self):
+        e = self.add_reference()
+        e.pop('reference_images'); self.save_entry(e)
+        with self.assertRaisesRegex(ValueError, 'Undeclared'):
+            materials.validate(self.root)
+
+    def test_changed_reference_cannot_silently_replace_approved_image(self):
+        e = self.add_reference()
+        p = self.root/e['reference_images'][0]['path']
+        p.write_bytes(p.read_bytes()+b'changed')
+        with self.assertRaisesRegex(ValueError, 'bytes/hash mismatch'):
+            materials.validate(self.root)
+
+    def test_reference_without_necessity_or_approval_is_rejected(self):
+        for key in ('why_needed', 'recognition_quote'):
+            with self.subTest(key=key):
+                e = self.add_reference()
+                e['reference_images'][0][key] = ''
+                self.save_entry(e)
+                with self.assertRaisesRegex(ValueError, 'necessity'):
+                    materials.validate(self.root)
+
+    def test_reference_cannot_escape_its_entry(self):
+        e = self.add_reference()
+        e['reference_images'][0]['path'] = '../outside.png'
+        self.save_entry(e)
+        with self.assertRaisesRegex(ValueError, 'belong'):
             materials.validate(self.root)
 
 

@@ -1,19 +1,15 @@
 {
   "schema": 1,
   "scope": "workflow-section-files-excluding-this-manifest",
-  "recorded_date": "2026-12-10",
+  "recorded_date": "2026-12-14",
   "files": {
-    "workflows/AGENTS.md": {
-      "bytes": 2924,
-      "sha256": "90fb4f881c50d4ef9bae3b0e9cac426bb7e1038f59d90c17e121a5494bfc1d54"
-    },
-    "workflows/README.md": {
-      "bytes": 12807,
-      "sha256": "d6cf191342230d40deaea876212d9061817d307012d98c1c6c00c323427c7863"
-    },
     "workflows/adapters/dreama.md": {
       "bytes": 29116,
       "sha256": "18c2cd0286fcf982500e2bd84a8479b64642303b237e34b56bf36f3b9048e514"
+    },
+    "workflows/AGENTS.md": {
+      "bytes": 3408,
+      "sha256": "552b0cbadaaebefcee518019b72a535e3d58019c2075afdeecea5eb044a08d6e"
     },
     "workflows/cases/2026-11-17-season7-continuity.md": {
       "bytes": 4347,
@@ -83,9 +79,17 @@
       "bytes": 9829,
       "sha256": "3abf63c28684b986d67a525c92e7669ada016c0bd7f7203e956c0a7c565ceb7d"
     },
+    "workflows/README.md": {
+      "bytes": 13993,
+      "sha256": "6266cea17f4ebcb5b4deaa404d7903ac206286c54adde74b13c1ce9e57a2935b"
+    },
     "workflows/templates/dreama-shot-record.json": {
       "bytes": 4312,
       "sha256": "e5f9aaec2f0035981029c30b8603103f4600dd5d63d04473bf8582290bf7f891"
+    },
+    "workflows/templates/project-closeout-prompt.md": {
+      "bytes": 7465,
+      "sha256": "15717c99ad8aa358ac7808cf30239acf5c1a976cc6048c63ecbdd65cbad89493"
     },
     "workflows/templates/scene-state.json": {
       "bytes": 3656,
@@ -107,5 +111,7 @@
     "dreama": "DREAMA-OPERATIONS-20261201-01"
   },
   "latest_manual_revision": "DREAMA-OPERATIONS-20261201-01",
-  "manual_scope": "Explicit user-authorized operating consolidation; creativeSkill direct routing versioned separately; case conclusions and prior paused draft unchanged."
+  "manual_scope": "Explicit user-authorized operating consolidation; creativeSkill direct routing versioned separately; case conclusions and prior paused draft unchanged.",
+  "closeout_revision": "PROJECT-CLOSEOUT-HANDOFF-20261214-01",
+  "closeout_scope": "Explicit user-requested end-of-project conversation review and candidate bundle handoff to designated maintenance project; not a new production claim or automatic job."
 }

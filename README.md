@@ -18,7 +18,7 @@
 
 ## 优秀素材库
 
-资产 Skill 的[纯提示词优秀素材库](skills/script-visual-assets/references/material-library/README.md)分封面、服装、角色；只收用户认可的最终完整词及关键修改反馈。图片不入库，反向整理词先暂存试作，不当作历史原词或已认可结果。
+资产 Skill 的[优秀素材库](skills/script-visual-assets/references/material-library/README.md)分封面、服装、角色，以认可完整词和关键反馈为主；文字难以复原的典型设计可附必要压缩参考图。反推词先待试作，不冒称历史原词。项目及封面完成后，用[项目结束总结词](workflows/templates/project-closeout-prompt.md)整理正反反馈、认可词与场景/人设/服装候选，交指定主脑审核入库。
 
 ## 按任务查找与读取
 
@@ -71,7 +71,7 @@
 |---|---|---|
 | 影视分镜 | V1.4.21 | [script-video-shot-director](skills/script-video-shot-director/SKILL.md) |
 | 漫画分镜 | V1.3.18 | [manga-reasoning-storyboard](skills/manga-reasoning-storyboard/SKILL.md) |
-| 资产 | V1.4.19 | [script-visual-assets](skills/script-visual-assets/SKILL.md) |
+| 资产 | V1.4.20 | [script-visual-assets](skills/script-visual-assets/SKILL.md) |
 
 本次更新与发布后复查：[影视更新日志](skills/script-video-shot-director/references/learning-log.md) · [漫画更新日志](skills/manga-reasoning-storyboard/references/learning-log.md) · [资产更新日志](skills/script-visual-assets/references/learning-log.md) · [发布核验回执](registry/receipts/RETRIEVAL-PRODUCTION-20261111-01.json)。
 
