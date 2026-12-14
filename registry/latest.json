@@ -863,8 +863,8 @@
     "script-visual-assets": {
       "path": "skills/script-visual-assets",
       "version": "1.4.19",
-      "file_count": 54,
-      "content_sha256": "550eb80b2c881f01fff0ff063301b2a7c52a204c68f095edacb8a25cc7b87eb0",
+      "file_count": 57,
+      "content_sha256": "5b44eab7e5cba3d95a359df46f60a897d397c562e3ac3e0a820062ee56f91c5f",
       "files": {
         "agents/openai.yaml": {
           "bytes": 528,
@@ -1087,9 +1087,24 @@
           "git_blob_sha": "98f45a3952c7c24dc608846ed4cc9c245f4c12fd"
         },
         "references/material-library/covers/index.json": {
-          "bytes": 1411,
-          "sha256": "ff272b511a6642e4b4c87712c95bd395fbbd6854f2ca9413e6194c02d957123d",
-          "git_blob_sha": "fd18903728debf79e2a3aedb74a7bca11fa468c5"
+          "bytes": 2231,
+          "sha256": "94ad1723e72b8d80bac7cb971751c4cd26a39a8f1198b2dedb393a990349a329",
+          "git_blob_sha": "0f031b4a870372041d9a0e41aeb05e5d1900fc4d"
+        },
+        "references/material-library/covers/MAT-COVER-000001/prompt-v1.txt": {
+          "bytes": 5622,
+          "sha256": "9b234942accf28c97576f3098c8f81f69168a9ce5f11b57722f35c0416466a56",
+          "git_blob_sha": "0f91265f8d3974b9ee36e1216f37e00cee072ec2"
+        },
+        "references/material-library/covers/MAT-COVER-000001/README.md": {
+          "bytes": 9166,
+          "sha256": "10d91dad122205731ca1a74865d0e11c2e3e7c1bb3392ae8cad7912fb3e77cf2",
+          "git_blob_sha": "0e1e0476e4c691ee6f28ed1a6ea31a88c5daf7b3"
+        },
+        "references/material-library/covers/MAT-COVER-000001/style-v1.txt": {
+          "bytes": 229,
+          "sha256": "706e404096dad6e6cf6e9b565b8b41919b7084fac86421aa33c01677579447f6",
+          "git_blob_sha": "1e92712f2cd4f962378eade473446d54f4a09b97"
         },
         "references/material-library/index.json": {
           "bytes": 829,
@@ -1363,9 +1378,9 @@
       "git_blob_sha": "64c7abbc3d92e80035ffe4910d31c88c215f12cd"
     },
     "registry/library-inventory.json": {
-      "bytes": 110575,
-      "sha256": "2b0772c32ec216f7a3e28f3cf1de27f875bee98d39d5ebdf608c00c6f730f90b",
-      "git_blob_sha": "ea83ee77846d45aeff43bddbe589e15ec3465a2b"
+      "bytes": 111017,
+      "sha256": "17475e22a035d5faa6d08e10702db42b0a8282612009d0b02c670ffb11a6d3ef",
+      "git_blob_sha": "6c007d0f5a46f8dfa7f93d5fb86be85719fbc0e6"
     },
     "requirements-dev.txt": {
       "bytes": 14,

@@ -3,12 +3,11 @@
   "revision": "EXCELLENT-MATERIAL-PROMPTS-20261214-01",
   "category": "covers",
   "label": "封面",
-  "entries": [],
-  "pending_records": [
+  "entries": [
     {
       "id": "MAT-COVER-000001",
-      "title": "《医神出狱，接我女儿回家》七人封面反向解析",
-      "status": "pending_user_trial",
+      "title": "《医神出狱，接我女儿回家》第一季七人群像封面",
+      "status": "user_accepted_final_prompt",
       "category": "covers",
       "tags": [
         "医神出狱",
@@ -19,18 +18,32 @@
         "父女",
         "金红标题",
         "封面",
-        "海报"
+        "海报",
+        "第一季",
+        "2:3",
+        "医神出狱，我女儿被人关在猪圈"
       ],
-      "summary": "按用户提供成图反推；原始定稿词未找回，用户要求先试。不是已认可最终提示词。",
-      "prompt_path": "pending-review/2026-12-14/material-library/MAT-COVER-000001-reverse-prompt.txt",
+      "summary": "用户确认的七人群像封面最终提示词；父女居中、奶奶右前、两位帮助者左右中层、两名反派上层；2:3，金红两行片名与第一季。",
+      "prompt_path": "skills/script-visual-assets/references/material-library/covers/MAT-COVER-000001/prompt-v1.txt",
       "prompt_sha256": "9b234942accf28c97576f3098c8f81f69168a9ce5f11b57722f35c0416466a56",
-      "card_path": "pending-review/2026-12-14/material-library/MAT-COVER-000001.md",
-      "prompt_provenance": "assistant_reverse_analysis_not_historical_original",
+      "card_path": "skills/script-visual-assets/references/material-library/covers/MAT-COVER-000001/README.md",
+      "prompt_provenance": "user_confirmed_final",
       "recognition": {
         "date": "2026-12-14",
-        "quote": "这个就很为难，我找不到提示词了，只能找到这张图，你要不给我反向解析一下，我先去试试，如果差不多就按照这一版为主",
-        "scope": "允许反向解析并由用户试作；没有给本反推词最终认可"
-      }
+        "timezone": "Asia/Shanghai",
+        "quote": "可以，就这一版了，放素材库里面吧，注意标注是哪一部剧",
+        "scope": "确认上一条完整反推提示词及配套风格词，作为本剧七人封面正式文字版本；不推定用户已完成试生成或认可新生成图片。"
+      },
+      "drama_title": "医神出狱，接我女儿回家",
+      "original_drama_title": "医神出狱，我女儿被人关在猪圈",
+      "version": 1,
+      "style_path": "skills/script-visual-assets/references/material-library/covers/MAT-COVER-000001/style-v1.txt",
+      "style_sha256": "706e404096dad6e6cf6e9b565b8b41919b7084fac86421aa33c01677579447f6",
+      "derivation": "assistant_reverse_analysis_not_historical_original",
+      "source_record_path": "pending-review/2026-12-14/material-library/MAT-COVER-000001.md",
+      "image_storage": "none_text_only"
     }
-  ]
+  ],
+  "pending_records": [],
+  "last_record_update": "2026-12-14"
 }

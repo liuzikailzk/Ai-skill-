@@ -3783,6 +3783,18 @@
       "group": "runtime"
     },
     {
+      "path": "skills/script-visual-assets/references/material-library/covers/MAT-COVER-000001/README.md",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-visual-assets/references/material-library/covers/MAT-COVER-000001/prompt-v1.txt",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-visual-assets/references/material-library/covers/MAT-COVER-000001/style-v1.txt",
+      "group": "runtime"
+    },
+    {
       "path": "skills/script-visual-assets/references/material-library/covers/index.json",
       "group": "runtime"
     },
