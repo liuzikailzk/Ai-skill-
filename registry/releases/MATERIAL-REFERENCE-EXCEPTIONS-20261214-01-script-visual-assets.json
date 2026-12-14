@@ -1,0 +1,29 @@
+{
+  "release_id": "MATERIAL-REFERENCE-EXCEPTIONS-20261214-01",
+  "version_policy_revision": "PATCH-FIRST-20261025-01",
+  "version": "1.4.20",
+  "kind": "patch",
+  "change_category": "governance",
+  "date": "2026-12-14",
+  "skills": [
+    "script-visual-assets"
+  ],
+  "previous_versions": {
+    "script-visual-assets": "1.4.19"
+  },
+  "authorization": {
+    "date": "2026-12-14",
+    "quote": "比如说我觉得有一个非常好看的衣服，不给参考图做不出来，就可以存参考图",
+    "scope": "提示词优先，必要典型案例可存压缩例图；项目结束的反馈与认可素材回传指定主脑统一入库。",
+    "additional_quote": "然后这件事情做完了，我想增加一个要求，如果每次都放图片，放多了肯定会满，但是如果说一些特殊的典型案例，必须要例图，也是可以放图片的，这样就可以减少仓库的压力"
+  },
+  "scope": "素材库必要参考图例外、登记与检查；结项回传主脑边界。",
+  "no_new_verified_capability": true,
+  "credit_delta": 0,
+  "uploaded_images": 0,
+  "validation_scope": "登记元数据、哈希、搜索与拒绝未登记图、文件完整性；无本轮素材生成或压缩质量实测。",
+  "workflow_revision_separate": "PROJECT-CLOSEOUT-HANDOFF-20261214-01",
+  "rollback": {
+    "commit": "d7ed4e8bdbb7c1cb31a4c9b21eb9c84cdac59ce8"
+  }
+}

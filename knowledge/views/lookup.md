@@ -83,7 +83,7 @@
 | PUSH-CONTACT-20261112-S | candidate；A/B实图及一次修正：侧板接触更明确，A原有支撑；B箱高/表演漂移，C仅修高度，未证整体改善。 | pending-review/2026-11-12/candidate-PUSH-CONTACT-20261112-S.json |
 | viewing-discovery-trial-20261112 | source_note；24–44秒抽帧观察植物与栅栏的信息揭示；外部网页测试辅助脚本三项通过，浏览器权限阻塞，UI未完成；核对等待建议与官方文档差异。仅来源记录，不新增制作方法。 | pending-review/2026-11-12/viewing-discovery-trial/report.md |
 | prop-view-practice-20261114 | source_note；两张静态实图标记均正确，严格平视均失败；只留既有原则案例，图片GitHub上传未完成，不新增方法。 | pending-review/2026-11-14/audit-report.md |
-| workflow-overview | source_note；独立编排入口与WF01—WF04项目索引；按项目读取最新归档、旧编号与未解决范围，不替代创作Skill，不恢复制作。 | workflows/README.md |
+| workflow-overview | source_note；独立编排、项目错题本与结项回传入口；回顾好坏反馈、认可原词和资产，交指定主脑审核，不赋予普通项目共享写权限。 | workflows/README.md |
 | workflow-scene-method | source_note；跨软件方法记录：检查首镜、传递实际状态、按依赖续拍；未宣称所有平台验证。 | workflows/methods/scene-continuity.md |
 | workflow-s7-continuity | user_accepted_partial；用户认可局部流程：固定状态复用基准、变化后更新；全片及声音终审未完成。 | workflows/cases/2026-11-17-season7-continuity.md |
 | workflow-s7-failures | failure_case；保存输入矛盾、旧参考带回离场人、两桌合并等失败及处理边界，不把局部修正写成全片通过。 | workflows/cases/2026-11-17-season7-failures.md |
@@ -102,4 +102,5 @@
 | workflow-dreama-operations | user_control_rule；统一已有剧梦操作：项目/集镜ID、正确实帧、去脸验图、上传查回、真实绑定、独立节点并行、选版导出和故障恢复；历史操作与当前帮助验证分开记录。 | workflows/adapters/dreama.md |
 | content-compliance | user_control_rule；先核三家政府渠道及目标平台，再通读逐集列依据与最小改法；十类培训风险区分法规、监管部署、平台和经验，日期及适用范围查新，后续资产分镜承接。 | knowledge/shared/content-compliance-policy.md |
 | compliance-sources | user_control_rule；三家政府官网及目标平台官方渠道、可定位原文、日期、性质与访问边界；记录是历史核验快照，制作时按触发条件查新，不把课堂比例或摘要当法规。 | knowledge/shared/content-compliance-sources.json |
-| assets-material-library | user_control_rule；纯文字参考库：用户认可最终词原样收录，保留关键修改反馈与标签；不放图片。反推稿先隔离试作，不自动转正。 | skills/script-visual-assets/references/material-library/README.md |
+| assets-material-library | user_control_rule；用户认可原词原样收录，提示词优先；必要典型设计可登记压缩例图，保留用途、来源和认可。普通项目候选包交指定主脑。反推稿不自动转正。 | skills/script-visual-assets/references/material-library/README.md |
+| workflow-project-closeout | source_note；回顾整段可访问会话；好坏反馈、认可原词及封面/场景/人设/服装进项目包，必要典型例图可附；主脑统一审核入库，普通项目不改共享仓库。 | workflows/templates/project-closeout-prompt.md |
