@@ -103,3 +103,4 @@
 | content-compliance | user_control_rule；先核三家政府渠道及目标平台，再通读逐集列依据与最小改法；十类培训风险区分法规、监管部署、平台和经验，日期及适用范围查新，后续资产分镜承接。 | knowledge/shared/content-compliance-policy.md |
 | compliance-sources | user_control_rule；三家政府官网及目标平台官方渠道、可定位原文、日期、性质与访问边界；记录是历史核验快照，制作时按触发条件查新，不把课堂比例或摘要当法规。 | knowledge/shared/content-compliance-sources.json |
 | assets-material-library | user_control_rule；纯文字参考库：用户认可最终词原样收录，保留关键修改反馈与标签；不放图片。反推稿先隔离试作，不自动转正。 | skills/script-visual-assets/references/material-library/README.md |
+| workflow-wudao-zhicheng-wf05-r02 | source_note；本剧当事反馈。按集镜区分认可、判退与待验，链接素材库正式七人封面、提示词及对标。 | workflows/cases/2026-12-14-wudao-zhicheng-casebook.md |

@@ -3795,6 +3795,14 @@
       "group": "runtime"
     },
     {
+      "path": "skills/script-visual-assets/references/material-library/covers/MAT-COVER-000002/README.md",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-visual-assets/references/material-library/covers/MAT-COVER-000002/prompt-v1.txt",
+      "group": "runtime"
+    },
+    {
       "path": "skills/script-visual-assets/references/material-library/covers/index.json",
       "group": "runtime"
     },
@@ -3996,6 +4004,14 @@
     },
     {
       "path": "workflows/cases/2026-12-10-xiandi-guiwei-production.md",
+      "group": "repository"
+    },
+    {
+      "path": "workflows/cases/2026-12-14-wudao-zhicheng-casebook.md",
+      "group": "repository"
+    },
+    {
+      "path": "workflows/cases/2026-12-14-wudao-zhicheng-prompts.md",
       "group": "repository"
     },
     {

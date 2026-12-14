@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "scope": "workflow-section-files-excluding-this-manifest",
-  "recorded_date": "2026-12-10",
+  "recorded_date": "2026-12-14",
   "files": {
     "workflows/AGENTS.md": {
       "bytes": 2924,
       "sha256": "90fb4f881c50d4ef9bae3b0e9cac426bb7e1038f59d90c17e121a5494bfc1d54"
     },
     "workflows/README.md": {
-      "bytes": 12807,
-      "sha256": "d6cf191342230d40deaea876212d9061817d307012d98c1c6c00c323427c7863"
+      "bytes": 12965,
+      "sha256": "fd90faf0565ee7a588dd66d7128f76d4e499973af5b9304b76fe71a472c3d1ce"
     },
     "workflows/adapters/dreama.md": {
       "bytes": 29116,
@@ -68,12 +68,20 @@
       "sha256": "f7e3799443d4655a68f95a2fb2ee26819b027b8d473c9f5bf2b9ddb6253fe5b9"
     },
     "workflows/cases/2026-12-10-xiandi-guiwei-production.md": {
-      "bytes": 10460,
-      "sha256": "7c45ca0bf6929a8235c537295405bb290f96fb58ec6030064c8661d4b9a43fd5"
+      "bytes": 10688,
+      "sha256": "e00d15bc2944f8cbaf1c06f951999a3fd8f4963c33d9f9d76bdcdb537672c4f3"
+    },
+    "workflows/cases/2026-12-14-wudao-zhicheng-casebook.md": {
+      "bytes": 13849,
+      "sha256": "66777abcceebfc1f74d54292ba4e7a45f44dc7a6fc8f6b7e6b18d1c77582d39a"
+    },
+    "workflows/cases/2026-12-14-wudao-zhicheng-prompts.md": {
+      "bytes": 109157,
+      "sha256": "56164d8282294f84026de830c2a2e96dd179e3b1ae4684cdfbc808a5c51b4e37"
     },
     "workflows/cases/project-index.md": {
-      "bytes": 7410,
-      "sha256": "6efb1bf2a9d62f15e5cd24f6038a8ab5372a8058d615e03244cfaffed4b0c9c4"
+      "bytes": 7587,
+      "sha256": "626683c9dc33103d26fd7dd8f1a3bc1468567d35d5b60aa19876688c31548d63"
     },
     "workflows/methods/scene-continuity.md": {
       "bytes": 5755,
@@ -101,8 +109,8 @@
     "framework_changes": "explicit_user_request",
     "creative_skill_versions": "recorded_per_project_independently"
   },
-  "latest_case_archive": "WF05-R01",
-  "archive_scope": "WF05 ongoing project record, selected prompt style and shot-specific feedback. Latest production-round score: 75/100. Project review remains open.",
+  "latest_case_archive": "WF05-R02",
+  "archive_scope": "WF05 project-only records: accepted seven-person cover text, user-selected prompt sources, shot-specific feedback and remaining verification boundaries.",
   "adapter_revisions": {
     "dreama": "DREAMA-OPERATIONS-20261201-01"
   },

@@ -35,3 +35,4 @@
 | workflow-yishen-cut-review-20261130 | failure_case；用户四条反馈与六份重排文件的974帧取样、四处局部加密和ASR定位；给出长短镜、近轴大脸及同场任务记录，区分画面切换与断音，未修复或实际听审。 | workflows/cases/2026-11-30-yishen-231-235-cut-review.md |
 | workflow-dreama-operations | user_control_rule；统一已有剧梦操作：项目/集镜ID、正确实帧、去脸验图、上传查回、真实绑定、独立节点并行、选版导出和故障恢复；历史操作与当前帮助验证分开记录。 | workflows/adapters/dreama.md |
 | assets-material-library | user_control_rule；纯文字参考库：用户认可最终词原样收录，保留关键修改反馈与标签；不放图片。反推稿先隔离试作，不自动转正。 | skills/script-visual-assets/references/material-library/README.md |
+| workflow-wudao-zhicheng-wf05-r02 | source_note；本剧当事反馈。按集镜区分认可、判退与待验，链接素材库正式七人封面、提示词及对标。 | workflows/cases/2026-12-14-wudao-zhicheng-casebook.md |

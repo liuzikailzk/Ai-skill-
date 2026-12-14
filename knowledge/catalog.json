@@ -2537,7 +2537,7 @@
         "film",
         "assets"
       ],
-      "sha256": "d6cf191342230d40deaea876212d9061817d307012d98c1c6c00c323427c7863",
+      "sha256": "fd90faf0565ee7a588dd66d7128f76d4e499973af5b9304b76fe71a472c3d1ce",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
@@ -2809,7 +2809,7 @@
         "film",
         "assets"
       ],
-      "sha256": "6efb1bf2a9d62f15e5cd24f6038a8ab5372a8058d615e03244cfaffed4b0c9c4",
+      "sha256": "626683c9dc33103d26fd7dd8f1a3bc1468567d35d5b60aa19876688c31548d63",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only",
@@ -3020,7 +3020,7 @@
         "film",
         "assets"
       ],
-      "sha256": "7c45ca0bf6929a8235c537295405bb290f96fb58ec6030064c8661d4b9a43fd5",
+      "sha256": "e00d15bc2944f8cbaf1c06f951999a3fd8f4963c33d9f9d76bdcdb537672c4f3",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
@@ -3228,6 +3228,41 @@
       "rule_roots": [
         "skills/script-visual-assets/SKILL.md"
       ]
+    },
+    {
+      "id": "workflow-wudao-zhicheng-wf05-r02",
+      "title": "WF05-R02《武道之城仙帝归来》封面定稿与逐集错题本",
+      "path": "workflows/cases/2026-12-14-wudao-zhicheng-casebook.md",
+      "tags": [
+        "武道之城仙帝归来",
+        "仙帝归位她悔断肠",
+        "WF05-R02",
+        "错题本",
+        "七人封面",
+        "帝尊一指",
+        "展叔护人",
+        "拖行",
+        "说话朝向",
+        "灰脸",
+        "移动群战",
+        "贴身受力",
+        "表演反应"
+      ],
+      "summary": "本剧当事反馈。按集镜区分认可、判退与待验，链接素材库正式七人封面、提示词及对标。",
+      "status": "source_note",
+      "kind": "source",
+      "modes": [
+        "lookup",
+        "maintenance"
+      ],
+      "skills": [
+        "film",
+        "assets"
+      ],
+      "sha256": "66777abcceebfc1f74d54292ba4e7a45f44dc7a6fc8f6b7e6b18d1c77582d39a",
+      "rule_roots": [],
+      "owner_scope": "workflow-framework",
+      "update_trigger": "user_usage_evidence_only"
     }
   ],
   "updated_on": "2026-12-14",
