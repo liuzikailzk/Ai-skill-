@@ -34,13 +34,13 @@
     "branch": "backup/pre-v1.1.0-20261023"
   },
   "last_patch": {
-    "date": "2026-12-10",
+    "date": "2026-12-14",
     "versions": {
       "script-video-shot-director": "1.4.21",
-      "script-visual-assets": "1.4.18",
+      "script-visual-assets": "1.4.19",
       "manga-reasoning-storyboard": "1.3.18"
     },
-    "reason": "影视分镜补入听者反应与压场调度方法，归档47-5提示词和本轮制作反馈。"
+    "reason": "资产Skill建立纯提示词优秀素材库；医神七人封面反推稿待用户试作。"
   },
   "last_minor": {
     "version": "1.4.0",
@@ -54,7 +54,7 @@
   },
   "current_versions": {
     "script-video-shot-director": "1.4.21",
-    "script-visual-assets": "1.4.18",
+    "script-visual-assets": "1.4.19",
     "manga-reasoning-storyboard": "1.3.18"
   },
   "previous_revision": "SEMVER-20261023-01",
