@@ -36,3 +36,4 @@
 | workflow-dreama-operations | user_control_rule；统一已有剧梦操作：项目/集镜ID、正确实帧、去脸验图、上传查回、真实绑定、独立节点并行、选版导出和故障恢复；历史操作与当前帮助验证分开记录。 | workflows/adapters/dreama.md |
 | assets-material-library | user_control_rule；用户认可原词原样收录，提示词优先；必要典型设计可登记压缩例图，保留用途、来源和认可。普通项目候选包交指定主脑。反推稿不自动转正。 | skills/script-visual-assets/references/material-library/README.md |
 | workflow-project-closeout | source_note；回顾整段可访问会话；好坏反馈、认可原词及封面/场景/人设/服装进项目包，必要典型例图可附；主脑统一审核入库，普通项目不改共享仓库。 | workflows/templates/project-closeout-prompt.md |
+| workflow-wudao-zhicheng-wf05-r02 | source_note；本剧当事反馈。按集镜区分认可、判退与待验，链接素材库正式七人封面、提示词及对标。 | workflows/cases/2026-12-14-wudao-zhicheng-casebook.md |

@@ -863,8 +863,8 @@
     "script-visual-assets": {
       "path": "skills/script-visual-assets",
       "version": "1.4.20",
-      "file_count": 57,
-      "content_sha256": "828de4da0c9be0c00422c5beef11f34c77ae5f41b8bffbb154f2fe2fbbed8ed1",
+      "file_count": 59,
+      "content_sha256": "351aeb9c9b7535f884e6c2107157fcef691879fb4f14c64608bf9f53283e0eee",
       "files": {
         "agents/openai.yaml": {
           "bytes": 528,
@@ -1087,9 +1087,9 @@
           "git_blob_sha": "98f45a3952c7c24dc608846ed4cc9c245f4c12fd"
         },
         "references/material-library/covers/index.json": {
-          "bytes": 2231,
-          "sha256": "94ad1723e72b8d80bac7cb971751c4cd26a39a8f1198b2dedb393a990349a329",
-          "git_blob_sha": "0f031b4a870372041d9a0e41aeb05e5d1900fc4d"
+          "bytes": 4203,
+          "sha256": "04890687234072ddc93fa3b65d361221d69afb4f1f2a2b4b7a6de37637b24564",
+          "git_blob_sha": "a7b6a331251503da433283fa27e8b669d22d5596"
         },
         "references/material-library/covers/MAT-COVER-000001/prompt-v1.txt": {
           "bytes": 5622,
@@ -1105,6 +1105,16 @@
           "bytes": 229,
           "sha256": "706e404096dad6e6cf6e9b565b8b41919b7084fac86421aa33c01677579447f6",
           "git_blob_sha": "1e92712f2cd4f962378eade473446d54f4a09b97"
+        },
+        "references/material-library/covers/MAT-COVER-000002/prompt-v1.txt": {
+          "bytes": 5073,
+          "sha256": "4e995b8ae27c04792e549801ac698004e4e1f718e6492121532f65eec22f5768",
+          "git_blob_sha": "293d1329ae0213276b43a6a054b59cc6b871e23b"
+        },
+        "references/material-library/covers/MAT-COVER-000002/README.md": {
+          "bytes": 1985,
+          "sha256": "a1773decb9d9987bffd9baeb6f406c5fbee4cb5f9fa283e4ff9235bcc2aba205",
+          "git_blob_sha": "0ae1b104c6f5ad0a0b29b17ce34aba01f73149ec"
         },
         "references/material-library/index.json": {
           "bytes": 982,
@@ -1303,9 +1313,9 @@
       "git_blob_sha": "50d57deb85c2d1169e77d98d396aaa138e95f319"
     },
     "knowledge/catalog.json": {
-      "bytes": 91772,
-      "sha256": "68d3b7858e24c1026a2892093888c2a249259b6fbab98c1951607560cf43a705",
-      "git_blob_sha": "cb4eb265b511fa409db967f34f0db2cc78b347c9"
+      "bytes": 92856,
+      "sha256": "ae52fa61d9b14c1a906819fbabd1d2c1ab26c49328d73a3797883f279fcc56e5",
+      "git_blob_sha": "6c29958d7490eacd086f5c7a2e4420464e7c15ea"
     },
     "knowledge/learning.md": {
       "bytes": 7180,
@@ -1353,14 +1363,14 @@
       "git_blob_sha": "cedd8fc7a00200ccd2501da594cae98bc3394589"
     },
     "knowledge/views/lookup.md": {
-      "bytes": 22274,
-      "sha256": "52b14fc65aa838ac1c615aebfad7bc998b8cf7926e1437d843a022dcac856400",
-      "git_blob_sha": "d8d92414e6592eeaf1e979770ac50f7810c7fbb8"
+      "bytes": 22504,
+      "sha256": "01f9ba1bcb6c16a2d9570c29d5d4ab226e1d821cb2d1f10c717188ea9bf5029b",
+      "git_blob_sha": "9efd7080cf09899276c5e1000612ac3c83940da2"
     },
     "knowledge/views/maintenance.md": {
-      "bytes": 7745,
-      "sha256": "d6687df56aac81c6a7674d8e64b02d16cc83968d831b48a8d50ab5fe418d4e6b",
-      "git_blob_sha": "d3cea2194f113464f585bd7d44371e7f45691fb4"
+      "bytes": 7975,
+      "sha256": "40bcf98f7d1405f484c1bcf9f9da61daf66eefd7a2ea0eb28c3dbe27da523ec6",
+      "git_blob_sha": "ea28b25cd18ca42085af7e424cf8454cefab9618"
     },
     "knowledge/views/production-assets.md": {
       "bytes": 3433,
@@ -1378,9 +1388,9 @@
       "git_blob_sha": "64c7abbc3d92e80035ffe4910d31c88c215f12cd"
     },
     "registry/library-inventory.json": {
-      "bytes": 111264,
-      "sha256": "36b51bc7504541dfdd97e57905f5c38c46b7c8bbd6c59ee6def575360a176cba",
-      "git_blob_sha": "64842aab37924051937b954e8f6d1bc48925fbfb"
+      "bytes": 111781,
+      "sha256": "277b47ada3423f3c941bb02c27157124d41da2e20737572afdeaa3cf659cb555",
+      "git_blob_sha": "ab93e1f3d3d49698dcdbee43f75df82a60acc18c"
     },
     "requirements-dev.txt": {
       "bytes": 14,

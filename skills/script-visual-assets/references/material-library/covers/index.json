@@ -42,6 +42,44 @@
       "derivation": "assistant_reverse_analysis_not_historical_original",
       "source_record_path": "pending-review/2026-12-14/material-library/MAT-COVER-000001.md",
       "image_storage": "none_text_only"
+    },
+    {
+      "id": "MAT-COVER-000002",
+      "title": "《武道之城仙帝归来》七人群像封面",
+      "status": "user_accepted_final_prompt",
+      "category": "covers",
+      "tags": [
+        "武道之城仙帝归来",
+        "仙帝归位她悔断肠",
+        "老婆带小三回家，我仙帝归位她悔断肠",
+        "WF05",
+        "林辰",
+        "七人",
+        "七人群像",
+        "红果",
+        "都市高武",
+        "象牙白西装",
+        "金色书法",
+        "封面",
+        "海报",
+        "9:16"
+      ],
+      "summary": "竖版红果剧情海报。白西装林辰掌心前伸；苏婉清、赵凯、秦晓构成人物关系，赵天雄、韩千山、赵彪补足势力层次；两行八字浓金书法。",
+      "prompt_path": "skills/script-visual-assets/references/material-library/covers/MAT-COVER-000002/prompt-v1.txt",
+      "prompt_sha256": "4e995b8ae27c04792e549801ac698004e4e1f718e6492121532f65eec22f5768",
+      "card_path": "skills/script-visual-assets/references/material-library/covers/MAT-COVER-000002/README.md",
+      "prompt_provenance": "user_confirmed_final",
+      "recognition": {
+        "date": "2026-12-14",
+        "timezone": "Asia/Shanghai",
+        "quote": "可以，就这一版了，更新到Skill中的素材库里面，注意标注好是哪一步剧，然后这个更新完了，回顾一下整体的会话，吧我觉得好的，觉得不好的，我给你发的我觉得不错的提示词，都给我存进错题本中，并且表明好剧的名字，武道之城仙帝归来",
+        "scope": "七人封面的独立完整提示词定稿。另一次“我喜欢这个”指四人样图的视觉方向。"
+      },
+      "drama_title": "武道之城仙帝归来",
+      "original_drama_title": "老婆带小三回家，我仙帝归位她悔断肠",
+      "version": 1,
+      "derivation": "standalone_final_prompt_from_conversation",
+      "image_storage": "none_text_only"
     }
   ],
   "pending_records": [],
