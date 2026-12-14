@@ -4,12 +4,12 @@
   "recorded_date": "2026-12-14",
   "files": {
     "workflows/AGENTS.md": {
-      "bytes": 2924,
-      "sha256": "90fb4f881c50d4ef9bae3b0e9cac426bb7e1038f59d90c17e121a5494bfc1d54"
+      "bytes": 3408,
+      "sha256": "552b0cbadaaebefcee518019b72a535e3d58019c2075afdeecea5eb044a08d6e"
     },
     "workflows/README.md": {
-      "bytes": 12965,
-      "sha256": "fd90faf0565ee7a588dd66d7128f76d4e499973af5b9304b76fe71a472c3d1ce"
+      "bytes": 14151,
+      "sha256": "7f14ebcb37028272ba2700035cb67ecd99f3450d3baf00bc1e8facb9e5afffb0"
     },
     "workflows/adapters/dreama.md": {
       "bytes": 29116,
@@ -95,6 +95,10 @@
       "bytes": 4312,
       "sha256": "e5f9aaec2f0035981029c30b8603103f4600dd5d63d04473bf8582290bf7f891"
     },
+    "workflows/templates/project-closeout-prompt.md": {
+      "bytes": 7465,
+      "sha256": "15717c99ad8aa358ac7808cf30239acf5c1a976cc6048c63ecbdd65cbad89493"
+    },
     "workflows/templates/scene-state.json": {
       "bytes": 3656,
       "sha256": "ace89464fd711b81b726ae295d53b4f6dba92ffc877ba525f4dd0f388dfe9b37"
@@ -115,5 +119,7 @@
     "dreama": "DREAMA-OPERATIONS-20261201-01"
   },
   "latest_manual_revision": "DREAMA-OPERATIONS-20261201-01",
-  "manual_scope": "Explicit user-authorized operating consolidation; creativeSkill direct routing versioned separately; case conclusions and prior paused draft unchanged."
+  "manual_scope": "Explicit user-authorized operating consolidation; creativeSkill direct routing versioned separately; case conclusions and prior paused draft unchanged.",
+  "closeout_revision": "PROJECT-CLOSEOUT-HANDOFF-20261214-01",
+  "closeout_scope": "Explicit user-requested end-of-project conversation review and candidate bundle handoff to designated maintenance project; not a new production claim or automatic job."
 }
