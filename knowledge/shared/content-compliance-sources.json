@@ -209,7 +209,9 @@
       "url": "https://developer.open-douyin.com/forum/bulletin/post/677fda1959af933646146433",
       "published_date": "2025-01-09",
       "updated_date": "2025-01-09",
-      "locators": ["正文：内容问题类型及治理措施"],
+      "locators": [
+        "正文：内容问题类型及治理措施"
+      ],
       "scope": "公告面向抖音短剧小程序开发者，涉及正片、二创及广告素材",
       "summary": "检查低俗、拜金、不良婚恋、不当伦理、极端复仇、暴力血腥和迷信等导向；本公告不是全国法规或全部平台最新内部细则。",
       "verification": "official_full_text_read",
@@ -225,7 +227,9 @@
       "published_date": "2025-01-02",
       "updated_date": "2025-01-06",
       "effective_date": "2025-01-02",
-      "locators": ["正文：片名治理要求、违规案例及处理"],
+      "locators": [
+        "正文：片名治理要求、违规案例及处理"
+      ],
       "scope": "抖音小程序微短剧片名",
       "summary": "片名与内容共同检查低俗、不良导向及伦理问题，案例仅按其条件参考；修改后按平台审核恢复流程处理。",
       "verification": "official_full_text_read",
@@ -244,11 +248,63 @@
       ],
       "summary": "行业自律辅助依据，按语境和表现条件使用，不冒称国家标准或当前所有平台统一条款；后续修订及适用性需查新。",
       "verification": "official_republication_read",
-      "checked_date": "2026-12-07"
+      "checked_date": "2026-12-07",
+      "verified_alternate_urls": [
+        {
+          "url": "https://www.nrta.gov.cn/art/2021/12/15/art_113_58926.html",
+          "checked_date": "2026-12-14",
+          "verification": "official_republication_read"
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "channel": "DOUYIN",
+      "kind": "platform_rule_document",
+      "title": "短视频挂载使用规范",
+      "publisher": "抖音开放平台",
+      "url": "https://developer.open-douyin.com/docs/resource/zh-CN/mini-app/operation/platform-capabilities/video/mount-usage-spec",
+      "published_date": null,
+      "effective_date": null,
+      "locators": [
+        "总则：短视频挂载小程序适用范围",
+        "4.1.3违背公序良俗",
+        "4.2第3项粗俗语言及不文明用语"
+      ],
+      "scope": "短视频挂载小程序的开发者与创作者",
+      "summary": "按挂载场景核不文明用语及粗俗语言；不能扩大为红果全部正片规则，也不证明用户词库为平台官方逐词禁用表。",
+      "verification": "official_relevant_sections_read",
+      "checked_date": "2026-12-14"
+    },
+    {
+      "id": "P4",
+      "channel": "DOUYIN",
+      "kind": "platform_rule_notice",
+      "title": "短剧内容合规专项治理公告",
+      "publisher": "抖音开放平台",
+      "url": "https://developer.open-douyin.com/forum/mini-app/post/637cab2cc76a1029d5d6c542",
+      "published_date": "2022-11-22",
+      "updated_date": "2022-12-07",
+      "effective_date": "2022-11-22",
+      "locators": [
+        "不良价值观",
+        "血腥暴力及低俗内容",
+        "未成年人内容"
+      ],
+      "scope": "抖音小程序中的短剧内容",
+      "summary": "旧公告作为来源线索；核现行适用状态后使用，不包装为2026年新规或跨平台统一规则。",
+      "verification": "official_full_text_read",
+      "checked_date": "2026-12-14"
     }
   ],
   "known_access_limits": [
     "国家法律法规数据库 flk.npc.gov.cn 本次工具无法打开，未计入已核实的三个政府渠道。",
     "动态规则中心的搜索摘要不证明完整现行条款；需要时在官方界面查看或读取同平台公开原文。"
-  ]
+  ],
+  "last_incremental_update": {
+    "date": "2026-12-14",
+    "revision": "COMPLIANCE-LEXICON-20261214-01",
+    "scope": "仅补词库引用的P3、P4及I1替代官网地址，未把所有旧来源重标为当日已核",
+    "lexicon_note": "编辑词库独立登记，不算官方第四种法规；媒体转述留在词库索引"
+  }
 }

@@ -63,6 +63,14 @@
       "group": "runtime"
     },
     {
+      "path": "knowledge/shared/compliance-lexicon-index.json",
+      "group": "runtime"
+    },
+    {
+      "path": "knowledge/shared/compliance-lexicon-v1.3.csv",
+      "group": "runtime"
+    },
+    {
       "path": "knowledge/shared/content-compliance-policy.md",
       "group": "runtime"
     },
@@ -2688,6 +2696,18 @@
     },
     {
       "path": "registry/releases/ASSET-SCOPE-20261029-01-1.4.5.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/COMPLIANCE-LEXICON-20261214-01-manga-reasoning-storyboard.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/COMPLIANCE-LEXICON-20261214-01-script-video-shot-director.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/COMPLIANCE-LEXICON-20261214-01-script-visual-assets.json",
       "group": "registry"
     },
     {

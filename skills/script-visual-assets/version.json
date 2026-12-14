@@ -1,8 +1,8 @@
 {
   "skill": "script-visual-assets",
   "category": "资产",
-  "display_version": "资产-script-visual-assets V1.4.20",
-  "version": "1.4.20",
+  "display_version": "资产-script-visual-assets V1.4.21",
+  "version": "1.4.21",
   "release_status": "published",
   "governance_revision": "AUDIT-GOV-20261013-01",
   "governance_authorization": "User instruction 2026-10-13 14:35 Asia/Shanghai",
@@ -10,17 +10,16 @@
   "distribution_revision": "GITHUB-ONLY-PR-AUTHORIZATION-20261017-02",
   "schedule_revision": "SCHEDULE-20261013-01",
   "cross_skill_revision": "THREE-SKILL-INTEGRATION-20261017-01",
-  "previous_version": "1.4.19",
+  "previous_version": "1.4.20",
   "version_format": "semver",
   "version_authorization": {
     "date": "2026-12-14",
-    "quote": "比如说我觉得有一个非常好看的衣服，不给参考图做不出来，就可以存参考图",
-    "scope": "提示词优先，必要典型案例可存压缩例图；项目结束的反馈与认可素材回传指定主脑统一入库。",
-    "additional_quote": "然后这件事情做完了，我想增加一个要求，如果每次都放图片，放多了肯定会满，但是如果说一些特殊的典型案例，必须要例图，也是可以放图片的，这样就可以减少仓库的压力"
+    "quote": "刚刚更新了一些新的卡审违禁词，更新一下哦",
+    "scope": "将用户提供的v1.3敏感词库及粗口专项接入既有卡审第一步，保留条件、来源与专项分组，按现行维护流程发布。"
   },
-  "version_revision": "MATERIAL-REFERENCE-EXCEPTIONS-20261214-01",
+  "version_revision": "COMPLIANCE-LEXICON-20261214-01",
   "release_date": "2026-12-14",
-  "release_record": "../../registry/releases/MATERIAL-REFERENCE-EXCEPTIONS-20261214-01-script-visual-assets.json",
+  "release_record": "../../registry/releases/COMPLIANCE-LEXICON-20261214-01-script-visual-assets.json",
   "legacy_version_history": {
     "label": "1.01",
     "display_version": "资产-script-visual-assets V1.01",
@@ -46,5 +45,6 @@
   "weekly_maintenance_revision": "WEEKLY-MAINTENANCE-20261117-01",
   "figurative_language_revision": "FIGURATIVE-LANGUAGE-20261118-01",
   "world_style_analysis_revision": "WORLD-STYLE-ANALYSIS-20261207-01",
-  "content_compliance_revision": "CONTENT-COMPLIANCE-FIRST-20261207-01"
+  "content_compliance_revision": "CONTENT-COMPLIANCE-FIRST-20261207-01",
+  "compliance_lexicon_revision": "COMPLIANCE-LEXICON-20261214-01"
 }

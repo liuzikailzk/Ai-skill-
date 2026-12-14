@@ -18,5 +18,6 @@
 | manga-delivery | user_control_rule；用户交付规则：一镜一块完整词、参考绑定、起止状态与时长检查；不代表视频效果已验证。 | skills/manga-reasoning-storyboard/references/creative-delivery-policy.md |
 | script-analysis | user_control_rule；制作向解析第一步先官方查新，再随完整阅读逐集卡审；之后确定时代、世界、对标及风格，按全剧、场景、节拍解析，向资产分镜交接依据与改法。 | knowledge/shared/script-analysis-policy.md |
 | production-routing | user_control_rule；按任务阶段和节拍选择合格方法；保留风格、状态连续性、证据与读取预算。 | knowledge/shared/production-routing-policy.md |
-| content-compliance | user_control_rule；先核三家政府渠道及目标平台，再通读逐集列依据与最小改法；十类培训风险区分法规、监管部署、平台和经验，日期及适用范围查新，后续资产分镜承接。 | knowledge/shared/content-compliance-policy.md |
+| content-compliance | user_control_rule；制作向解析先官方查新再通读逐集预检；使用v1.3条件式词库与粗口专项，保留上下文、来源及音画检查，修改交接资产分镜。 | knowledge/shared/content-compliance-policy.md |
 | compliance-sources | user_control_rule；三家政府官网及目标平台官方渠道、可定位原文、日期、性质与访问边界；记录是历史核验快照，制作时按触发条件查新，不把课堂比例或摘要当法规。 | knowledge/shared/content-compliance-sources.json |
+| compliance-lexicon | user_control_rule；345条条件式编辑检索例；136条粗口专项为子集，保留14组定位和来源性质；字母边界、上下文及原声复核，不等同官方禁词表。 | knowledge/shared/compliance-lexicon-index.json |

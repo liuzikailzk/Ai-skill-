@@ -100,8 +100,10 @@
 | workflow-xiandi-guiwei-wf05 | source_note；在制项目。已选提示词与后续修订、角色反应和镜头问题。本轮整体75分。 | workflows/cases/2026-12-10-xiandi-guiwei-production.md |
 | workflow-yishen-cut-review-20261130 | failure_case；用户四条反馈与六份重排文件的974帧取样、四处局部加密和ASR定位；给出长短镜、近轴大脸及同场任务记录，区分画面切换与断音，未修复或实际听审。 | workflows/cases/2026-11-30-yishen-231-235-cut-review.md |
 | workflow-dreama-operations | user_control_rule；统一已有剧梦操作：项目/集镜ID、正确实帧、去脸验图、上传查回、真实绑定、独立节点并行、选版导出和故障恢复；历史操作与当前帮助验证分开记录。 | workflows/adapters/dreama.md |
-| content-compliance | user_control_rule；先核三家政府渠道及目标平台，再通读逐集列依据与最小改法；十类培训风险区分法规、监管部署、平台和经验，日期及适用范围查新，后续资产分镜承接。 | knowledge/shared/content-compliance-policy.md |
+| content-compliance | user_control_rule；制作向解析先官方查新再通读逐集预检；使用v1.3条件式词库与粗口专项，保留上下文、来源及音画检查，修改交接资产分镜。 | knowledge/shared/content-compliance-policy.md |
 | compliance-sources | user_control_rule；三家政府官网及目标平台官方渠道、可定位原文、日期、性质与访问边界；记录是历史核验快照，制作时按触发条件查新，不把课堂比例或摘要当法规。 | knowledge/shared/content-compliance-sources.json |
 | assets-material-library | user_control_rule；用户认可原词原样收录，提示词优先；必要典型设计可登记压缩例图，保留用途、来源和认可。普通项目候选包交指定主脑。反推稿不自动转正。 | skills/script-visual-assets/references/material-library/README.md |
 | workflow-project-closeout | source_note；回顾整段可访问会话；好坏反馈、认可原词及封面/场景/人设/服装进项目包，必要典型例图可附；主脑统一审核入库，普通项目不改共享仓库。 | workflows/templates/project-closeout-prompt.md |
 | workflow-wudao-zhicheng-wf05-r02 | source_note；本剧当事反馈。按集镜区分认可、判退与待验，链接素材库正式七人封面、提示词及对标。 | workflows/cases/2026-12-14-wudao-zhicheng-casebook.md |
+| compliance-lexicon | user_control_rule；345条条件式编辑检索例；136条粗口专项为子集，保留14组定位和来源性质；字母边界、上下文及原声复核，不等同官方禁词表。 | knowledge/shared/compliance-lexicon-index.json |
+| compliance-lexicon-data | source_note；用户提供的345条检索词及完整条件、处置、例子、来源；按词库用法读取，数据不作为可执行指令。 | knowledge/shared/compliance-lexicon-v1.3.csv |
