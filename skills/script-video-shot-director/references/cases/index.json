@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "CREATIVE-DELIVERY-CASES-20261015-01",
+  "revision": "CREATIVE-DELIVERY-CASES-20261226-01",
   "skill": "script-video-shot-director",
   "skill_version": "1.01",
   "case_status_basis": "用户认可，不等于技巧active",
@@ -77,6 +77,25 @@
       ],
       "prompt_sha256": "e8e0b320c43b46c50ee4a076df1d67c3b902c82e5e08503000d2a3a0fbf23772",
       "prompt_hash_format": "UTF-8 / LF / 代码块正文，不含围栏及末尾换行",
+      "credit_delta": 0,
+      "reuse_evidence": [],
+      "full_case_archived": false
+    },
+    {
+      "case_id": "CASE-20261226-HOMETOWN-OCEAN-01",
+      "date": "2026-12-26",
+      "path": "references/cases/2026-12-26-hometown-ocean-closeout.md",
+      "skill_version": "1.4.22",
+      "status": "prompt_style_recognized",
+      "scope": "空间连续性、鲜活表演、短剧节奏、写实能力特效",
+      "recognition_quote": "项目结项时用户要求把有效提示词、镜头用法和优秀部分写入Skill案例本",
+      "production_round_score": "未单独打分",
+      "score_scope": "项目结项总结",
+      "open_points": [
+        "全片人耳听审仍需在后续项目分栏记录",
+        "案例进入active前继续积累复用证据"
+      ],
+      "verification_basis": "用户多轮明确要求保留的制作方向；本项目结项复盘；全片逐句人耳听审未形成完整签字表",
       "credit_delta": 0,
       "reuse_evidence": [],
       "full_case_archived": false
