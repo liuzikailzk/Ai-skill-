@@ -2,10 +2,14 @@
   "project": "《等到雨停再爱你》",
   "alias": "《重生回偏执死亡夫当穷光蛋那年》",
   "date": "2026-12-26",
-  "status": "candidate_pending_main_brain",
+  "status": "formally_archived",
+  "formal_merge_scope": [
+    "正式错题本",
+    "正式案例本",
+    "影视分镜案例索引"
+  ],
   "source_scope": "本次可访问会话与本地结项包",
-  "remote_base": "main@7ca4d22bf57cf7c2741aa10f4e04e9dd1c155802",
-  "publish_policy": "仅新增候选文件，待主脑审核后再合并",
+  "remote_base": "main",
   "evidence_limits": [
     "未把全部300/361集重新播放作为整片终审",
     "未把平台状态截图当作音画验收",
