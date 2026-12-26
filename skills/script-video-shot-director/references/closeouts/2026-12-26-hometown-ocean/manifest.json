@@ -1,0 +1,75 @@
+{
+  "package": "回乡赶海_结项复盘交接包",
+  "created": "2026-12-26",
+  "project": "回乡赶海，我成了海岛大亨",
+  "original_project": "透视海洋，我的货源是整个大海",
+  "final_episode_count": 262,
+  "files": [
+    {
+      "path": "00_给主脑的说明.md",
+      "sha256": "2a30ae89bf2d964f0fbff9fb7ad23ff3aa7c1c6b591828cae7c6186ccf81765e",
+      "bytes": 1313
+    },
+    {
+      "path": "01_本项目错题本.md",
+      "sha256": "8513f802a8401e62186bed24805ef27796a5f4f3b3c9eb0fa09c5fde7026f9f7",
+      "bytes": 7913
+    },
+    {
+      "path": "02_优秀素材索引.json",
+      "sha256": "84bb4b9194ab2ed6fb09d31b89dcbfb9cb57954781040b94bbfa4023c2608e06",
+      "bytes": 1886
+    },
+    {
+      "path": "04_制作效率与交付复盘.md",
+      "sha256": "6bfb35ab3c5ccead42e0447130b7300c332d23a280fc97b3131db453c90bbed3",
+      "bytes": 1496
+    },
+    {
+      "path": "05_共享规则候选.md",
+      "sha256": "55c725f90bcdb54aa4ddf0cca4f9d5fb83796142a0353d93ac0251dd36e9802c",
+      "bytes": 1280
+    },
+    {
+      "path": "06_反馈与来源.md",
+      "sha256": "8bb22be3f05d2b7c179716eea6dedb8155bc88b68632e95c8fb6ba5a52993510",
+      "bytes": 1125
+    },
+    {
+      "path": "07_未决与缺失清单.md",
+      "sha256": "5c81ed0ad1791a4c9462afdd8062c1124fe1c570a3296f7cca905884e218492e",
+      "bytes": 629
+    },
+    {
+      "path": "03_完整提示词/第1集·从发现海参到集尾·完整提示词.txt",
+      "sha256": "a0e546eb033f0c1b1d79f63833880c7b4212f60a2eb47bde73d1d37f4dd3eab5",
+      "bytes": 8197
+    },
+    {
+      "path": "03_完整提示词/第1集·分镜05至14·快节奏续拍稿.txt",
+      "sha256": "ad49fcaebedee2d10b1807d072804c624193cb0c3d6e252ce9a489177d7566ca",
+      "bytes": 23710
+    },
+    {
+      "path": "03_完整提示词/第1集·礁石初见与第一次透视·试拍节奏修正版.txt",
+      "sha256": "639aef932b87f2ad970b6ea1e7b61392c5e6838441f0313c22c2c2b090b4b137",
+      "bytes": 6631
+    },
+    {
+      "path": "03_完整提示词/第一集·从揉眼到搓手·剧梦完整续拍词.txt",
+      "sha256": "4ca34e5130a5ae9bfc526308132b6fbf7b1cc43314fdfa7ee5e5479af461f16d",
+      "bytes": 9109
+    },
+    {
+      "path": "03_完整提示词/进门-第4镜-完整提示词.txt",
+      "sha256": "fa77575adbc4b6e08fc65ca17967c2451ad3f9f1ad77fd82e98cd479fc6b8e55",
+      "bytes": 6102
+    },
+    {
+      "path": "03_完整提示词/狂奔回家-第4镜-完整提示词.txt",
+      "sha256": "fb64e077c834fa287cb9963c4f75f0f1421b4003d5d655b96690885e8fc77518",
+      "bytes": 10524
+    }
+  ]
+}
+
