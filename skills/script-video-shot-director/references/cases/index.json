@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "CREATIVE-DELIVERY-CASES-20261226-01",
+  "revision": "CREATIVE-DELIVERY-CASES-20261226-02",
   "skill": "script-video-shot-director",
   "skill_version": "1.01",
   "case_status_basis": "用户认可，不等于技巧active",
@@ -99,6 +99,24 @@
       "credit_delta": 0,
       "reuse_evidence": [],
       "full_case_archived": false
+    },
+    {
+      "case_id": "CASE-20261226-RAIN-CLOSEOUT-01",
+      "date": "2026-12-26",
+      "path": "references/cases/2026-12-26-rain-closeout.md",
+      "status": "verified",
+      "scope": [
+        "女主视角情绪递进",
+        "电话双端出镜",
+        "消息戏自然对白化",
+        "镜头编排优先于视觉冲击",
+        "交付状态与集号差集核验"
+      ],
+      "recognition_quote": "现在按照这个感觉，继续往下拍，情绪一定是要递进的",
+      "formal_merge_request": "好的，那就把这次的内容正式合并到错题本和案例本里，别只放候选。",
+      "verification_basis": "本项目结项复盘与用户明确正式合并要求",
+      "full_case_archived": true,
+      "reuse_evidence": []
     }
   ],
   "cross_skill_revision": "THREE-SKILL-INTEGRATION-20261017-01"
