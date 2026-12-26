@@ -2,38 +2,103 @@
   "schema_version": 1,
   "revision": "CREATIVE-DELIVERY-CASES-20261226-02",
   "skill": "script-video-shot-director",
-  "skill_version": "1.4.22",
-  "case_status_basis": "用户明确要求正式合并，不等于技巧active",
+  "skill_version": "1.01",
+  "case_status_basis": "用户认可，不等于技巧active",
   "cases": [
     {
       "case_id": "CASE-20261016-RETURNED-WATCH-01",
       "date": "2026-10-16",
       "path": "references/verified-practices/2026-10-16-returned-watch.md",
-      "status": "verified"
+      "status": "verified",
+      "scope": [
+        "接稳再松手的分阶段动作写法",
+        "本次跨镜一致性基本达标"
+      ],
+      "original_score": "62/100",
+      "source_record": "pending-review/2026-10-17/film-evaluation-2026-10-16.md",
+      "credit_delta": 0,
+      "recognition_scope": "local_two_practices_only",
+      "full_case_archived": false,
+      "archive_scope": "正式局部实践记录；非完整案例及素材归档"
     },
     {
       "case_id": "CASE-20261017-STEPBACK-FINAL-01",
       "date": "2026-10-17",
       "path": "references/cases/2026-10-17-stepback-final.md",
-      "status": "verified"
+      "skill_version": "1.01",
+      "status": "verified",
+      "scope": "本次成片可用、更有感觉；镜头晃动生硬仍open",
+      "recognition_quote": "这次可以，更有感觉，只是镜头的晃动没那么自然，有点太生硬了",
+      "recognized_at": "2026-10-17T21:48:32+08:00",
+      "prompt_sha256": "5aa5f62c7b1def8a99eafeb2e6a908e9419d967705348f19012159a13ecfa435",
+      "output_sha256": "52f74f46f1dc9ed3ae7e8f227552f30a41b81885bbfd2bcd7c7d5c714167c555",
+      "output_reference": "libfile_019c294d3fc081919f68606037c61c7a",
+      "credit_event_id": "CREDIT-CASE-20261017-STEPBACK-FINAL-01-ARCHIVE-01",
+      "credit_delta": 0,
+      "eligible_reuse_date": "2026-11-16",
+      "reuse_evidence": [],
+      "verification_basis": "用户认可；非技巧active；视觉抽样；未监听音轨",
+      "full_case_archived": true
     },
     {
       "case_id": "CASE-20261018-STEPBACK-CONTINUOUS-01",
       "date": "2026-10-18",
       "path": "references/cases/2026-10-18-stepback-continuous.md",
-      "status": "verified"
+      "skill_version": "1.01",
+      "status": "verified",
+      "scope": "用户认可本次成片效果很好；镜头/视角/景别丰富度留待下次具体项目专项调整",
+      "recognized_at": "2026-10-18T00:08:56+08:00",
+      "recognition_quote": "这一次的效果很好，给你+3 分，并且可以更新到Skill中，成为一个案例，但是在还是要搭配不同的镜头和视角景别，这个下次遇到专门的在专项调整，今天辛苦了",
+      "prompt_sha256": "0c8f5a1d49407f1c35e527a509f0bd33e32ccd12a44a71576ae2245c9da220f5",
+      "output_sha256": "2c6a377c66a9684501f4d4b66bab5ac74bc5b1996fc2b9349a789d2ec3c9bcfd",
+      "output_reference": "libfile_c68b2ef7971881918456b04fad323a73",
+      "credit_event_id": "CREDIT-CASE-20261018-STEPBACK-CONTINUOUS-01-ARCHIVE-01",
+      "human_reward_instruction_id": "CREDIT-HUMAN-BONUS-20261018-002",
+      "human_reward_status": "unposted_limit_exceeded",
+      "credit_delta": 0,
+      "eligible_reuse_date": "2026-11-17",
+      "reuse_evidence": [],
+      "verification_basis": "用户认可；本次全片2fps视觉抽样，未连续播放和监听音轨；不等于技巧active",
+      "full_case_archived": true
     },
     {
       "case_id": "CASE-20261210-BAIHU-BANQUET-47-5",
       "date": "2026-12-10",
       "path": "references/cases/2026-12-10-baihu-banquet-pressure.md",
-      "status": "prompt_style_recognized"
+      "skill_version": "1.4.20",
+      "status": "prompt_style_recognized",
+      "recognition_quote": "对了，这个风格的提示词很舒服，我很喜欢，你更新到Skill中，然后还有你做视频的思路，我觉得这次的质量能给75分，主要是有些镜头给的还是不太好，但是可以记一下",
+      "scope": "提示词风格与导演思路",
+      "production_round_score": "75/100",
+      "score_scope": "本轮制作整体评价",
+      "open_points": [
+        "镜头选择和情绪落点",
+        "本版重拍成片和音画验收"
+      ],
+      "prompt_sha256": "e8e0b320c43b46c50ee4a076df1d67c3b902c82e5e08503000d2a3a0fbf23772",
+      "prompt_hash_format": "UTF-8 / LF / 代码块正文，不含围栏及末尾换行",
+      "credit_delta": 0,
+      "reuse_evidence": [],
+      "full_case_archived": false
     },
     {
       "case_id": "CASE-20261226-HOMETOWN-OCEAN-01",
       "date": "2026-12-26",
       "path": "references/cases/2026-12-26-hometown-ocean-closeout.md",
-      "status": "prompt_style_recognized"
+      "skill_version": "1.4.22",
+      "status": "prompt_style_recognized",
+      "scope": "空间连续性、鲜活表演、短剧节奏、写实能力特效",
+      "recognition_quote": "项目结项时用户要求把有效提示词、镜头用法和优秀部分写入Skill案例本",
+      "production_round_score": "未单独打分",
+      "score_scope": "项目结项总结",
+      "open_points": [
+        "全片人耳听审仍需在后续项目分栏记录",
+        "案例进入active前继续积累复用证据"
+      ],
+      "verification_basis": "用户多轮明确要求保留的制作方向；本项目结项复盘；全片逐句人耳听审未形成完整签字表",
+      "credit_delta": 0,
+      "reuse_evidence": [],
+      "full_case_archived": false
     },
     {
       "case_id": "CASE-20261226-RAIN-CLOSEOUT-01",
