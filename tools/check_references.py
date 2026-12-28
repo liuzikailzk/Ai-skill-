@@ -113,7 +113,7 @@ def resolve(root,source,raw,kind,line,in_code):
         if len(matches)>1:
             historical=source.name=='learning-log.md' or '/cases/' in source.as_posix()
             return {'status':'historical_ambiguous' if historical else 'ambiguous','target':None,'candidates':[x.relative_to(root).as_posix() for x in matches],'reason':'Historical basename has multiple possible artifacts; no unverified target chosen' if historical else 'Multiple in-package matches'}
-    if kind=='bare_path' and (source.name=='learning-log.md' or '/cases/' in source.as_posix() or source.name.startswith('test-') or (source.parts[0]=='pending-review' and '/cases/' in path)):
+    if kind=='bare_path' and (source.name=='learning-log.md' or '/cases/' in source.as_posix() or '/references/closeouts/' in source.as_posix() or source.name.startswith('test-') or (source.parts[0]=='pending-review' and '/cases/' in path)):
         return {'status':'historical_artifact_unavailable','target':None,'reason':'Historical provenance mention; resource not present at the repository snapshot. Not an executable load target and not a successful check.','candidates':[v.as_posix() for v,m in candidates]}
     if kind=='bare_path' and (in_code or re.search(r'保存|产出|报告位置|生成|快照|备份|before\.json|manifest\.json',line)):
         return {'status':'unresolved_output_or_example','target':None,'candidates':[v.as_posix() for v,m in candidates]}

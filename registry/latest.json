@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "release_id": "COMPLIANCE-LEXICON-20261214-01",
-  "purpose": "Conditional screening lexicon v1.3 with exact-subset profanity index; governance data update, no new verified creative capability.",
-  "source_commit": "b65bfbc0815f6c8ec7652700a3d4643485dd6afa",
+  "release_id": "PROJECT-GUIDE-20261228-01",
+  "purpose": "Single offline guide for integrated deliveries and asset breakdown 3.3.1 checks",
+  "source_commit": "06519caf40d720dba635e1597ae5a3973ecad06e",
   "skills": {
     "manga-reasoning-storyboard": {
       "path": "skills/manga-reasoning-storyboard",
-      "version": "1.3.19",
+      "version": "1.3.20",
       "file_count": 52,
-      "content_sha256": "f6958d30da24f498666bd66939e2911fcfb4d546f4a11d85c939f5afcf1e2b6f",
+      "content_sha256": "d5c533a09c4bbaf7f652b746204fc107c3ce48243f92b32edd2535aa3e0fdc79",
       "files": {
         "agents/openai.yaml": {
           "bytes": 583,
@@ -141,9 +141,9 @@
           "git_blob_sha": "f65186ec6fd672669575056491ae0ac453b29307"
         },
         "references/audit/registry.json": {
-          "bytes": 904,
-          "sha256": "cb3d81a5638601822e7333986c116378ecdcfb97913581a30a8c52f5852186d6",
-          "git_blob_sha": "79bc04423b3c130fcdd6b0b4acf8a285b044d8b2"
+          "bytes": 899,
+          "sha256": "35a4c5286f14600d110d718b087f5a88ee5ec5ef053ce5e7f5442296b0d82189",
+          "git_blob_sha": "1595d30603e0fb58bd4d5b9cf26cfa7bc5d566e0"
         },
         "references/case-ingestion-policy.md": {
           "bytes": 491,
@@ -206,9 +206,9 @@
           "git_blob_sha": "9fd8677c06d1ba34199ad9ba0d4139e8bf407b38"
         },
         "references/learning-log.md": {
-          "bytes": 36234,
-          "sha256": "96a4adea4cbe77989a9bf5007d6c2081d5cb6deeb16b8d68e13c848e7432de8d",
-          "git_blob_sha": "9d3442cfd299f9cdb58c9fae72d0e176d60b1c10"
+          "bytes": 36522,
+          "sha256": "fa1a91ca99f5abb119c0b9516243d680a1f417edceae90067967399175d8e6cd",
+          "git_blob_sha": "9a4ec57aaa974d0b58be2338214db24287d9cefe"
         },
         "references/learning-policy.md": {
           "bytes": 479,
@@ -261,22 +261,22 @@
           "git_blob_sha": "b782e6a33dc1d0feba21a4907eaa2ad664eab7e2"
         },
         "SKILL.md": {
-          "bytes": 9895,
-          "sha256": "c2f23d7aa6594a5f028138241dab9096426a224fe9e8c4b0a82884224ca404da",
-          "git_blob_sha": "6d0f4b97a6eca8f912c6e7493a1012047bfc277e"
+          "bytes": 10188,
+          "sha256": "bbc8feafbc619fd6f1311086003c0c3bcf711fc0526f44dc0f99ca194622e0e3",
+          "git_blob_sha": "2bac684d524e4ec82beaf34b0a964b32cd52ecb6"
         },
         "version.json": {
-          "bytes": 2536,
-          "sha256": "624f5d60d82313b3b5bd3e3fe59d8b772da8d68ee4faa9ecc7993de0aed400bc",
-          "git_blob_sha": "95f5808b95e48f4817c4a10de3c8cd9af0877e42"
+          "bytes": 2685,
+          "sha256": "f55d591aed6a856e97a88ac0534bc37e4a9c783edf05c8053eb458482e0e95cf",
+          "git_blob_sha": "f3f2a6e146082cdcc1731f8d8cb0880dcf984afa"
         }
       }
     },
     "script-video-shot-director": {
       "path": "skills/script-video-shot-director",
-      "version": "1.4.22",
-      "file_count": 116,
-      "content_sha256": "66a64ac0946dee5098f5ca73105ef6b1dcbc1e2c14c0d9557dea00f0ed007415",
+      "version": "1.4.23",
+      "file_count": 138,
+      "content_sha256": "31ce1ef76cbbad4a3c181c98f81860ef97b3889c1596c6ce2e759920e4013d1c",
       "files": {
         "agents/openai.yaml": {
           "bytes": 508,
@@ -694,9 +694,9 @@
           "git_blob_sha": "d04bba6c6961202903a4bff118a30ee0d05efa4a"
         },
         "references/audit/registry.json": {
-          "bytes": 904,
-          "sha256": "73afcf83014c90a832fb0f9ae43e6e978958319cf3fa9bc15bf1d34f76b94e58",
-          "git_blob_sha": "f08ad3284b7334750c019ab6c458542148e6303b"
+          "bytes": 899,
+          "sha256": "1f3c82771fff6212ab0426d4a4fe82b01622a552d702f2b548cdc39b7e264ec4",
+          "git_blob_sha": "878e02a9eeb05c5cd79aac6a9c4db3948f5f1193"
         },
         "references/case-ingestion-policy.md": {
           "bytes": 491,
@@ -723,10 +723,110 @@
           "sha256": "8afe45c43576dde6762bbd271177a657fdb12458ead0162a91bee19ce350de27",
           "git_blob_sha": "e47f46a46fc10b58256a1718151613c516ddb2ad"
         },
+        "references/cases/2026-12-26-hometown-ocean-closeout.md": {
+          "bytes": 1107,
+          "sha256": "8b48baa810ff304c0d1303d35e930ca7f0c40718bec99cb7dc44f7350802d8d3",
+          "git_blob_sha": "40f56099371bbb5386cc50b72b24c997e55866b0"
+        },
+        "references/cases/2026-12-26-rain-closeout.md": {
+          "bytes": 2155,
+          "sha256": "a608643b2cd08b6b5d8a1bd9815352b066b490e9c9653df6693802fc4ff9feea",
+          "git_blob_sha": "a6be04724d2eef229cd4b07ee8aed81e499f185f"
+        },
+        "references/cases/2026-12-26-rain-phone-call-rules.md": {
+          "bytes": 710,
+          "sha256": "27c6ac40984d6dcfa2f2661661472b85fbd225856aa539d48176442cefc99dd6",
+          "git_blob_sha": "c7bcc380c999f6f8198ce73d248b327a4a30b552"
+        },
+        "references/cases/2026-12-26-rain-shot-organization.md": {
+          "bytes": 661,
+          "sha256": "2f4a5bdc1c31f08c9e6d532772a316645387561c1e7a8660235ec772ddcb5141",
+          "git_blob_sha": "9d06c4129c71539a685a49892cb817eda2cf9873"
+        },
         "references/cases/index.json": {
-          "bytes": 4328,
-          "sha256": "d4a5d9c7c5559a89d51a1df153707c6e7a3fb727396df41646a2070e411b6a96",
-          "git_blob_sha": "5304a7d9f248dfea968332b1d41d312db1beb20b"
+          "bytes": 6039,
+          "sha256": "1d975df8e50d04041f7cc8061a4369640d84d429c4343f57587bcc8ad52a600c",
+          "git_blob_sha": "2eabc688d9bebf6ee50f6f4b1f19356a8bf0af8d"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/00_给主脑的说明.md": {
+          "bytes": 1315,
+          "sha256": "db3aebacd5eeb6eae39a1fadc6028528e4de901e935a40481ce03cc55afea95b",
+          "git_blob_sha": "ee640fc9707a8075d6b427bb612106acdb1e0bcf"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/01_本项目错题本.md": {
+          "bytes": 7915,
+          "sha256": "3d3a6ff9255d0db7de62e6ece00f0fa9d986e6270455b8bd45499e55233837aa",
+          "git_blob_sha": "7c62eed2f352281bb51888687221dbf1efe21de0"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/02_优秀素材索引.json": {
+          "bytes": 1888,
+          "sha256": "5c01dd9e193441e8d718287890e4584ed10301b966c7bdc7f8bc7d0cebce3f3a",
+          "git_blob_sha": "f30cdfb0a106540571f74d7979b2f849c8ea7178"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/03_完整提示词/狂奔回家-第4镜-完整提示词.txt": {
+          "bytes": 10523,
+          "sha256": "484fad6ddd67608bda5fda65ddf61f86f1235ffbdaa6b0e995e0dcfc5b6af2db",
+          "git_blob_sha": "df19628c6ecab55f40821e0c296f68c5dc484d0c"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/03_完整提示词/第1集·从发现海参到集尾·完整提示词.txt": {
+          "bytes": 8196,
+          "sha256": "93296d957467cc7a1f992a71921448ba2bc47f076f6c4e1271103d60b23abead",
+          "git_blob_sha": "898f43d95006bce069133ffa16c7599d6346b615"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/03_完整提示词/第1集·分镜05至14·快节奏续拍稿.txt": {
+          "bytes": 23709,
+          "sha256": "63e471685262db3c277c3d42b390b5a3319ef19595f531b4cc2a1cb25e7708c0",
+          "git_blob_sha": "39442bcf881b98ba6e8d436e173df468df6d6138"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/03_完整提示词/第1集·礁石初见与第一次透视·试拍节奏修正版.txt": {
+          "bytes": 6630,
+          "sha256": "be81fd7ace27962ccde26883b2df480a2120607d4cbcf93d23ed4bc2625c7916",
+          "git_blob_sha": "676af4ce242169c29731a881cf1bdaf2e2c0db55"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/03_完整提示词/第一集·从揉眼到搓手·剧梦完整续拍词.txt": {
+          "bytes": 9108,
+          "sha256": "9ac01027607b28d61813bfbef547bde6ce9f0d9e3b991d21f33b51edfdc795f3",
+          "git_blob_sha": "d7f8e4c0290fcd632f81ae538178dfe0b91b4cf2"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/03_完整提示词/进门-第4镜-完整提示词.txt": {
+          "bytes": 6104,
+          "sha256": "a12dd64223ceaaa5fdf5d867e7505d1e1b08035f4d20e61457af4464c13c4f56",
+          "git_blob_sha": "7acf5e6f408b245320aa6546358c392a3d177efe"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/04_制作效率与交付复盘.md": {
+          "bytes": 1498,
+          "sha256": "c671cb70a638a65eac0355a16eb3c3d6dd14c24919a0d2a5397095565cd2cef4",
+          "git_blob_sha": "999af14684f4f9b6dc749930d02077b436b694af"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/05_共享规则候选.md": {
+          "bytes": 1282,
+          "sha256": "2f8fa73b717148cf42b269ede34e9aa76e3ed6f09e00d2cdff7d046eb5c02a49",
+          "git_blob_sha": "50ec1a96e7feabbb1ff3fcf5013cbcc8538474a9"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/06_反馈与来源.md": {
+          "bytes": 1127,
+          "sha256": "1ea4acf7fb76f5360d2a542a6904387b44e590acac516201d225e034aa0dcf1d",
+          "git_blob_sha": "2c2e552dcf06a5164bb0fd04edd0df1f961a06d7"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/07_未决与缺失清单.md": {
+          "bytes": 631,
+          "sha256": "2039e5bb5e9269195372ce6985853a5870d2800d0a2d2819c02f8a282619eb80",
+          "git_blob_sha": "ea3c32a408afc28d2841260129ffb4da3d0ef2b2"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/manifest.json": {
+          "bytes": 2670,
+          "sha256": "66c8e2254b430648df81714238590278d4f1a0e07bcf988bccb9d658ab780533",
+          "git_blob_sha": "69a626b9c6c48fb3fa54b62c36488a8b16efa8fc"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/README.md": {
+          "bytes": 596,
+          "sha256": "8fd04a5c8fffa31b08f6928f804a1bdb20313501848f66f4bcd8094d622582a4",
+          "git_blob_sha": "5bb1c053dc64705ae08b8f3e0b5a18ac1e83f57f"
+        },
+        "references/closeouts/2026-12-26-hometown-ocean/制作规则与错题本_本地完整版本.md": {
+          "bytes": 16608,
+          "sha256": "212b827d530cfe77582df2a0e8c352eb3154184997b9d64f24011dd89adfd3d1",
+          "git_blob_sha": "35a4472b0000ad8118d0990727d2b6a5d1d82bec"
         },
         "references/creative-delivery-policy.md": {
           "bytes": 3384,
@@ -768,6 +868,11 @@
           "sha256": "8b95035aad0927da2a513b6ad061afc5cab9a87738a1ed81bc42679c9d013f23",
           "git_blob_sha": "ff25a1a01d4853c2ca79a30a5a86b987eccdb62e"
         },
+        "references/failures/2026-12-26-hometown-ocean-failures.md": {
+          "bytes": 1051,
+          "sha256": "89c4701c93b94309a71726d72e7c1200bf0502146ef646d307e0f2610f85b690",
+          "git_blob_sha": "5c36f0a487be8eb48730fcb0c5433b30ee2fa886"
+        },
         "references/improvements/2026-10-16.md": {
           "bytes": 3313,
           "sha256": "9ccb03ce894057fe754a79463ed01b83c63639df2c90cdfa77e29e9e0bef5a55",
@@ -789,9 +894,9 @@
           "git_blob_sha": "f5eab53673db25fb7c578b6dbd8fef985293a63a"
         },
         "references/learning-log.md": {
-          "bytes": 58878,
-          "sha256": "eb4cdb7f0f56dda8666dab1508c6577fa05a0626ec88376d56631d1c480e81dc",
-          "git_blob_sha": "f8354455fce980c3725e7c85dbdd1f11c2896ac0"
+          "bytes": 60001,
+          "sha256": "1e8c29c844508947ff67769d00dfbc9dca7a17c0a744196661b9e82506402e21",
+          "git_blob_sha": "26f738dfcf08400954ea2f6ed36bd9db3deb5adb"
         },
         "references/learning-policy.md": {
           "bytes": 479,
@@ -838,15 +943,20 @@
           "sha256": "9619b8be8cf7e9b0abfd9491c3ebc81ef84f602a0be94d566f3e499049a1fa71",
           "git_blob_sha": "e8921fd261a47780fefcf1a0ae780eb73e11a923"
         },
+        "references/错题本/2026-12-26-rain-project-mistakes.md": {
+          "bytes": 1846,
+          "sha256": "5a289464c6a957ecadc4f198b8a5eb6b0663ae0b62084f0ed1decb4bd96af961",
+          "git_blob_sha": "2294a81765096d2ad23ea6b28886fe84d95a2f49"
+        },
         "scripts/audit_gate.py": {
           "bytes": 6863,
           "sha256": "29393376d0437cb93f941771a472ea9c1c29610185c1fd1f1682a7bc69b6d5f3",
           "git_blob_sha": "e3799491676db75431d0d7c0ce49894cc260a044"
         },
         "SKILL.md": {
-          "bytes": 7265,
-          "sha256": "9f0aceb86100df6d26a76508871c56bf90dc4f73eb9c57a7fede41fd947c52c3",
-          "git_blob_sha": "d28d54694f460533b4633be77c85ee1489165696"
+          "bytes": 7558,
+          "sha256": "e97ab051d7dd99185c49b4b74daf17a9e7d090fd3f82857e2279ccef7232d68d",
+          "git_blob_sha": "4938495e8f15c749d6f17a41f5aee698b393d994"
         },
         "tests/test_audit_gate.py": {
           "bytes": 4284,
@@ -854,17 +964,17 @@
           "git_blob_sha": "6a06042eedade5015cd139dc10b1c0f624a3a38e"
         },
         "version.json": {
-          "bytes": 2691,
-          "sha256": "f9e1a33e401bdcc98eead40396ae8ff5a06e893fae3d86408820bc702cf417ad",
-          "git_blob_sha": "a192fb89a5fcd3b85e0cd53bf9745b6f837dd395"
+          "bytes": 2840,
+          "sha256": "1133966b89e602de6e3b065f516ed927171ef5c964278a0dcbdebdefc9850c40",
+          "git_blob_sha": "2af0c180bda9fee8f637b9dd9e12b6cfe2a6dfd8"
         }
       }
     },
     "script-visual-assets": {
       "path": "skills/script-visual-assets",
-      "version": "1.4.21",
+      "version": "1.4.22",
       "file_count": 59,
-      "content_sha256": "c83f9d3d36b519c4725d85b444f1c18e27c945c0c63f3ac6c775e58858a92e6a",
+      "content_sha256": "6672538ab1a130993d3d97cf3ca1228be53fe13ca30b2c33afd9314dc2751e23",
       "files": {
         "agents/openai.yaml": {
           "bytes": 528,
@@ -997,9 +1107,9 @@
           "git_blob_sha": "91c0fd7e4d78e02ab81eba797f94619487c14457"
         },
         "references/audit/registry.json": {
-          "bytes": 890,
-          "sha256": "fe5d7c1d758a53174ac9c9a84ea09f76f3f7c3ef8bd30eef582fb7a7997fe387",
-          "git_blob_sha": "0a6a47c43f64af4658b3dfa2dd63d8150d44cc2b"
+          "bytes": 885,
+          "sha256": "8987ab9075ff2b9b84c3619bd0d22791bcd145b7a25bafe3fb31220a6a564469",
+          "git_blob_sha": "37b7a80e29bce51c62c8908e724c57cdf6a57e26"
         },
         "references/case-ingestion-policy.md": {
           "bytes": 485,
@@ -1067,9 +1177,9 @@
           "git_blob_sha": "6516906510891c82447194aa6921fe7d1061358f"
         },
         "references/learning-log.md": {
-          "bytes": 33915,
-          "sha256": "ee806e6d3d61b495a560ec79372bba51d8ad82e75f07e9712a0c58c8d2b8a332",
-          "git_blob_sha": "c1eaf129c7ea57d3cc778df080858347f3e5267f"
+          "bytes": 34203,
+          "sha256": "726d2edbef7bc93a9f13d768a5e4695338fbab3bb9c2fc5e0ccf8faf0a1200bb",
+          "git_blob_sha": "ece0303f7da79226e5bdd0fb32453693531cfa94"
         },
         "references/learning-policy.md": {
           "bytes": 473,
@@ -1137,9 +1247,9 @@
           "git_blob_sha": "e07b87f06e5fc7a63bed4b02994f7ec29c019249"
         },
         "references/production-core.md": {
-          "bytes": 15787,
-          "sha256": "34d2b36d82fc8a32d28b45ff8db76cdd885dc3743832a224e7de3a98a3f451d5",
-          "git_blob_sha": "0ab2bf06e45b2e05827eba180ebf15399e328bb1"
+          "bytes": 16108,
+          "sha256": "7fe1511b849278d87d93863cc4456440a945905d99fa78539b15e77b807a0a40",
+          "git_blob_sha": "5aaa97f540ec37bae1ac40f648faac5e2f25b59e"
         },
         "references/release-1.1.0.md": {
           "bytes": 1549,
@@ -1152,14 +1262,14 @@
           "git_blob_sha": "d46435b3bc33a282831e71ae19249ea3ab8ea532"
         },
         "SKILL.md": {
-          "bytes": 11721,
-          "sha256": "d9428ca55bb7460f997bd3a2c1ccc84065b3a00373a717fb2371f081bea6ae5c",
-          "git_blob_sha": "06d1af6583d26a8702e3a93c7461cf081374d722"
+          "bytes": 12014,
+          "sha256": "1c8fe1234d19fa8a7eaa5663e131e1e20c003e1baa686b1dcaec69740184079d",
+          "git_blob_sha": "6e82278787c2e0d90204624554007351add00ece"
         },
         "version.json": {
-          "bytes": 2496,
-          "sha256": "3b2ffaa136ddfa706a5b2371a80e8d6a5035fc08d45a2d3032221baba98915d0",
-          "git_blob_sha": "6921cec39307e36b78cc15aba4a9bac250b921d2"
+          "bytes": 2645,
+          "sha256": "1a49e6568243ed8a59ac6af12c9b03b90f68be73566ec361da8ed4739612a2b6",
+          "git_blob_sha": "36f1b470922de8e24f56365eda2914ca6745d8ed"
         }
       }
     }
@@ -1177,7 +1287,7 @@
     "balance_before": 8,
     "balance_after": 7
   },
-  "previous_release_id": "FIGURATIVE-LANGUAGE-20261118-01",
+  "previous_release_id": "COMPLIANCE-LEXICON-20261214-01",
   "last_audit_ledger_update": "2026-11-12",
   "last_weekly_review_integrity_update": {
     "review_id": "FRIDAY-REVIEW-20261023-01",
@@ -1282,10 +1392,15 @@
       "sha256": "c8272c2697b414a7f3687e021b006f3a92c6a6a93dfd743d7f27e26836361929",
       "git_blob_sha": "1ccd7157ae96ad847b8e7d2ffc56a2fdb960a76f"
     },
+    "knowledge/shared/project-guide.md": {
+      "bytes": 6121,
+      "sha256": "d4025274ff5cc932a62bb77952ac73e42d1093e60145b9080c79c590cc782ddb",
+      "git_blob_sha": "7534bde0f2a6cb5fac66faf3173ad42220a1373b"
+    },
     "knowledge/shared/script-analysis-policy.md": {
-      "bytes": 10817,
-      "sha256": "52197cb00222124c19e7b676af4b757562de086f5314e3ed3505751126329009",
-      "git_blob_sha": "998513f15dd4e3469996177bc8ddba2744aaae64"
+      "bytes": 11081,
+      "sha256": "931ae16081a3997e7629f9404254d1f239f7bf0b0adb0f78d80dbd97f67af178",
+      "git_blob_sha": "4a87322df32e432ffb0579cef684eb78202b8b1a"
     },
     "knowledge/shared/style-preproduction-film-manga.md": {
       "bytes": 11523,
@@ -1313,19 +1428,19 @@
       "git_blob_sha": "cd20bf4b6c944dc1458e6d17572edba07f5edbda"
     },
     "AGENTS.md": {
-      "bytes": 6174,
-      "sha256": "ceaaaa1f2bf26a3991479e64e332fc81ff4718fbead664a34d0fccbc27fc07fd",
-      "git_blob_sha": "9b1c8f3c54fa5a46dd6992d59d3943becdfd1544"
+      "bytes": 6559,
+      "sha256": "554740f0079a6d129f8e1837192850a90add4cadd0244d2555227760b5480bcb",
+      "git_blob_sha": "1fb9931619a5ac7a23acdfcc493ec20be96270ff"
     },
     "README.md": {
-      "bytes": 20939,
-      "sha256": "7f0762074f3940ab4a2a9ba2814291ffa0b9b03fff3c0088d11f090848e76dc0",
-      "git_blob_sha": "5b53489b5189f68943a2a8aa10743b131d910337"
+      "bytes": 21309,
+      "sha256": "7b853629226b061d1c569a79c6d4eb5f170edb66ed3f3009fb19d9f998abecd1",
+      "git_blob_sha": "31db79f1e982dd74b1215cbdbfc8ea361aca0cbe"
     },
     "knowledge/catalog.json": {
-      "bytes": 95005,
-      "sha256": "5350828e6c26804beeca48c4b2f704778799e18085630ba0334d11f3844098a0",
-      "git_blob_sha": "27ef0642f41e0e3e639a1755d09e0e7756186b5a"
+      "bytes": 96125,
+      "sha256": "30a33a9f15983dbf6dedca4e3d3ed044b1011365bdcdd1398227600295b21916",
+      "git_blob_sha": "8d52f021b7d98b5702fc9bafbd5d8ea41093fdea"
     },
     "knowledge/learning.md": {
       "bytes": 7180,
@@ -1353,29 +1468,29 @@
       "git_blob_sha": "f2f78c7bdf8d16760adfc08456347d28d0bee3f5"
     },
     "knowledge/views/analysis-assets.md": {
-      "bytes": 3652,
-      "sha256": "45b36c62c68a72d937fc290aaa2368e9a3d64b03c5ec4db570122a67f9900cb8",
-      "git_blob_sha": "129036066e8b83aade01390af1eefc7c47bf96fe"
+      "bytes": 3830,
+      "sha256": "3905372e2fae312fee8a947c009e5ab025f80e55af1f3e1c8e1dfacb48109b96",
+      "git_blob_sha": "a3fd39fb3a55722a4c05bfc912688728bbce7c1b"
     },
     "knowledge/views/analysis-film.md": {
-      "bytes": 7230,
-      "sha256": "287095ef73af3ac64db703a067d557bbceff5134fc65a8326a72dfc80d604bb3",
-      "git_blob_sha": "6a24abaca778053aa6a6507794db9e515331e2eb"
+      "bytes": 7408,
+      "sha256": "0f891a91ffc4f0734924a41e37fba5a8d071823e5f8f4db3cb5b81f14f2dbd09",
+      "git_blob_sha": "4c2bc4e20e0fe365ce16d7b26172991090be66f6"
     },
     "knowledge/views/analysis-manga.md": {
-      "bytes": 3643,
-      "sha256": "b4d45da365dd930ac0a6f664305072fb7ed9dcffd5c10e32bed3522f3ea6f590",
-      "git_blob_sha": "c4af22c7732f12a20e39defa9bee5cf14b774415"
+      "bytes": 3821,
+      "sha256": "456d508a10963769c4c12309d7a906d06e404231cd0b9c5698efac51b065ebd5",
+      "git_blob_sha": "07b2456360e32351758c1207ed16317bcbfeaca0"
     },
     "knowledge/views/learning.md": {
-      "bytes": 16270,
-      "sha256": "0d881141563f4bc658a615907eae4d3806e0faa14c94c53934bfde01b74c2cd5",
-      "git_blob_sha": "cedd8fc7a00200ccd2501da594cae98bc3394589"
+      "bytes": 16448,
+      "sha256": "becc69559a5108b2dcc53b1b2a333625a664dd899e8d16a0f945807377bba8dd",
+      "git_blob_sha": "57406b6bea8f0ca0163eca0874bc098dfc94bafd"
     },
     "knowledge/views/lookup.md": {
-      "bytes": 22949,
-      "sha256": "d760e5eb6cb992ba725432fef803781cda2dfd5eab65303cfefca4a6627f94b1",
-      "git_blob_sha": "73eea51604b3a64fa70021f2e72d2b61ce45a036"
+      "bytes": 23127,
+      "sha256": "25e05cc082037389cfa62c060a07e436de51d59a5c5f8a1c9ca3ed3cbd8d28a7",
+      "git_blob_sha": "49bcd7a12ccfd2ffd1518c88d4e48acc0e55ee23"
     },
     "knowledge/views/maintenance.md": {
       "bytes": 7975,
@@ -1383,24 +1498,24 @@
       "git_blob_sha": "ea28b25cd18ca42085af7e424cf8454cefab9618"
     },
     "knowledge/views/production-assets.md": {
-      "bytes": 3654,
-      "sha256": "063b6ab6f8170cf3f91015b43ed368dd5b5de23bb9611e989d130578f17e1185",
-      "git_blob_sha": "88b550741aa7f647506d1780539d8eb2d776dc56"
+      "bytes": 3832,
+      "sha256": "326d42498fae986450868d7203b4ece6189b8e0b3ca8018f5cd8d65fa80bf31d",
+      "git_blob_sha": "39cced9192758a4e172d127c546f48c1bc31ffa5"
     },
     "knowledge/views/production-film.md": {
-      "bytes": 7521,
-      "sha256": "b4c70b3d5f954e9825ffd6b7f5f05df8fb844f37600f8e9239cc006682f0bec1",
-      "git_blob_sha": "77743baaee9190530430369f7d62fe7a5cb5b205"
+      "bytes": 7699,
+      "sha256": "c7afd6f7522ce2e89b07942ab280d0bde4c990f862f1dd549a51e926184a274a",
+      "git_blob_sha": "103793b7edfec31076397174beb5b457d2b59bce"
     },
     "knowledge/views/production-manga.md": {
-      "bytes": 3645,
-      "sha256": "86a2ad4bbe8175cde76a5508f587f7a5814b9278fb6a33dd461fb1b92866b483",
-      "git_blob_sha": "4087fd2734be43e0a98b229715c95e068e571f51"
+      "bytes": 3823,
+      "sha256": "9f0ca2ed71ff910ff37452a41434a7c92182346df2092acaa6a9f11b27831f7f",
+      "git_blob_sha": "c048ab110e754af1cfbbf91b8ba67988b7363194"
     },
     "registry/library-inventory.json": {
-      "bytes": 112388,
-      "sha256": "c3a6ea101c13cf37c2f351df4513e706e69abf37ebc1347b99ef9d3a834c7f37",
-      "git_blob_sha": "d824c7594047d563eeab34c3738534326286ed25"
+      "bytes": 114668,
+      "sha256": "6805809d34d7a3d57e797d25de1548df19db771f2c39fffdfc2abb79ff5b1b58",
+      "git_blob_sha": "28676ba7701493e946b96bacda060526ded3f356"
     },
     "requirements-dev.txt": {
       "bytes": 14,
@@ -1413,9 +1528,9 @@
       "git_blob_sha": "5480aea071ade93a6b3b90317e345e3e46a801c7"
     },
     "tools/check_references.py": {
-      "bytes": 14839,
-      "sha256": "045a83861cbcd8dda8e679b66e383c2c61ef2cc11bab9ecdcef2eb5c983d03a1",
-      "git_blob_sha": "69128249fab3122cec4d8de3e3d8a541dface7ad"
+      "bytes": 14888,
+      "sha256": "cbcf3fccf4b9627eb83b165cfa408404e113eebfc8bb88f2e52ef2fc9dfd371c",
+      "git_blob_sha": "b4b3bc8850d372737866a895eff2a542b76f98b3"
     },
     "tools/daily_learning_ledger.py": {
       "bytes": 5384,
@@ -1441,6 +1556,16 @@
       "bytes": 5030,
       "sha256": "ba636fcda3b01980094d52f43631930a3e7d7df58eb8c4f4b50be2f2dbf8b1d3",
       "git_blob_sha": "40d0158960e64147297fbea4b54f8879ad0e7143"
+    },
+    "tools/project_guide.html": {
+      "bytes": 10945,
+      "sha256": "b3f0e7082a22e4d6f58306df239b5c715d263d6b157b46f0e7290d5f259e3a06",
+      "git_blob_sha": "d22789755f3d2ef6239aa54139d5977e083df99e"
+    },
+    "tools/project_guide.py": {
+      "bytes": 9398,
+      "sha256": "ced3e0cc540df72777f0539814becece132a81022d7928db07cee950a4c4a93b",
+      "git_blob_sha": "ff30627fee94452d0e5eaef9d09bdb036b390898"
     },
     "tools/query_knowledge.py": {
       "bytes": 16327,
@@ -1506,6 +1631,11 @@
       "bytes": 6794,
       "sha256": "d81aa34eefcc7e31ac1dfa546c47526d1932f23df5b22afa57f9690eab38c547",
       "git_blob_sha": "fe04992dc2718e17c1fac6e2e00384eddf37b2e3"
+    },
+    "tools/tests/test_project_guide.py": {
+      "bytes": 2946,
+      "sha256": "bd49573bac6b146ef3d58d4b6ff85dacaf827a11ae5872051c92b215c617e72a",
+      "git_blob_sha": "b48a247d1403eb4f64ced08193b2fa7e44621dcf"
     },
     "tools/tests/test_runtime_cleanup.py": {
       "bytes": 6433,

@@ -1,8 +1,8 @@
 {
   "skill": "manga-reasoning-storyboard",
   "category": "漫画分镜",
-  "display_version": "漫画分镜-manga-reasoning-storyboard V1.3.19",
-  "version": "1.3.19",
+  "display_version": "漫画分镜-manga-reasoning-storyboard V1.3.20",
+  "version": "1.3.20",
   "release_status": "published",
   "governance_revision": "AUDIT-GOV-20261013-01",
   "governance_authorization": "User instruction 2026-10-13 14:35 Asia/Shanghai",
@@ -10,16 +10,16 @@
   "distribution_revision": "GITHUB-ONLY-PR-AUTHORIZATION-20261017-02",
   "schedule_revision": "SCHEDULE-20261013-01",
   "cross_skill_revision": "THREE-SKILL-INTEGRATION-20261017-01",
-  "previous_version": "1.3.18",
+  "previous_version": "1.3.19",
   "version_format": "semver",
   "version_authorization": {
-    "date": "2026-12-14",
-    "quote": "刚刚更新了一些新的卡审违禁词，更新一下哦",
-    "scope": "将用户提供的v1.3敏感词库及粗口专项接入既有卡审第一步，保留条件、来源与专项分组，按现行维护流程发布。"
+    "date": "2026-12-28",
+    "quote": "以后所有的整合都按照这个做，最后我要看到的是一个这样的导览页",
+    "scope": "整合项目启动时登记看这个.html，交付前生成并校验离线总览，纳入资产拆解模板 3.3.1 的逐场查漏、光向、状态及改版核对。用户明确要求纳入资产模板并更新 GitHub。"
   },
-  "version_revision": "COMPLIANCE-LEXICON-20261214-01",
-  "release_date": "2026-12-14",
-  "release_record": "../../registry/releases/COMPLIANCE-LEXICON-20261214-01-manga-reasoning-storyboard.json",
+  "version_revision": "PROJECT-GUIDE-20261228-01",
+  "release_date": "2026-12-28",
+  "release_record": "../../registry/releases/PROJECT-GUIDE-20261228-01-manga-reasoning-storyboard.json",
   "legacy_version_history": {
     "label": "1.01",
     "display_version": "漫画分镜-manga-reasoning-storyboard V1.01",
@@ -46,5 +46,6 @@
   "figurative_language_revision": "FIGURATIVE-LANGUAGE-20261118-01",
   "world_style_analysis_revision": "WORLD-STYLE-ANALYSIS-20261207-01",
   "content_compliance_revision": "CONTENT-COMPLIANCE-FIRST-20261207-01",
-  "compliance_lexicon_revision": "COMPLIANCE-LEXICON-20261214-01"
+  "compliance_lexicon_revision": "COMPLIANCE-LEXICON-20261214-01",
+  "project_guide_revision": "PROJECT-GUIDE-20261228-01"
 }

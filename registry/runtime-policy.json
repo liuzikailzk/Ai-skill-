@@ -236,6 +236,56 @@
       "source": "skills/script-video-shot-director/references/test-20261013-01.md",
       "line": 14,
       "raw": "exec-be5e5f43-0bd9-4beb-ae30-603b4d9c484e.png"
+    },
+    {
+      "source": "skills/script-video-shot-director/references/closeouts/2026-12-26-hometown-ocean/06_反馈与来源.md",
+      "line": 15,
+      "raw": "formal-001/进门-第4镜-完整提示词.txt"
+    },
+    {
+      "source": "skills/script-video-shot-director/references/closeouts/2026-12-26-hometown-ocean/06_反馈与来源.md",
+      "line": 16,
+      "raw": "formal-001/狂奔回家-第4镜-完整提示词.txt"
+    },
+    {
+      "source": "skills/script-video-shot-director/references/closeouts/2026-12-26-hometown-ocean/06_反馈与来源.md",
+      "line": 17,
+      "raw": "formal-001/第1集·从发现海参到集尾·完整提示词.txt"
+    },
+    {
+      "source": "skills/script-video-shot-director/references/closeouts/2026-12-26-hometown-ocean/06_反馈与来源.md",
+      "line": 18,
+      "raw": "formal-001/第1集·分镜05至14·快节奏续拍稿.txt"
+    },
+    {
+      "source": "skills/script-video-shot-director/references/closeouts/2026-12-26-hometown-ocean/06_反馈与来源.md",
+      "line": 19,
+      "raw": "formal-051-100/制作规则与错题本.md"
+    },
+    {
+      "source": "skills/script-video-shot-director/references/closeouts/2026-12-26-hometown-ocean/06_反馈与来源.md",
+      "line": 20,
+      "raw": "项目记录.txt"
+    },
+    {
+      "source": "skills/script-video-shot-director/references/closeouts/2026-12-26-hometown-ocean/06_反馈与来源.md",
+      "line": 21,
+      "raw": "ep001-hubiao-20261224/分镜计划_拍前.html"
+    },
+    {
+      "source": "skills/script-video-shot-director/references/closeouts/2026-12-26-hometown-ocean/制作规则与错题本_本地完整版本.md",
+      "line": 56,
+      "raw": "bike87clean.py"
+    },
+    {
+      "source": "skills/script-video-shot-director/references/cases/2026-12-26-hometown-ocean-closeout.md",
+      "line": 21,
+      "raw": "work/ocean-220-20261220/formal-001/进门-第4镜-完整提示词.txt"
+    },
+    {
+      "source": "skills/script-video-shot-director/references/cases/2026-12-26-rain-closeout.md",
+      "line": 27,
+      "raw": "_20261226.zip"
     }
   ],
   "planner": "tools/plan_reference_reads.py",

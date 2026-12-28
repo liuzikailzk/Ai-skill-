@@ -127,6 +127,10 @@
       "group": "runtime"
     },
     {
+      "path": "knowledge/shared/project-guide.md",
+      "group": "runtime"
+    },
+    {
       "path": "knowledge/shared/script-analysis-policy.md",
       "group": "runtime"
     },
@@ -2395,6 +2399,10 @@
       "group": "pending"
     },
     {
+      "path": "pending-review/2026-12-26/metadata.json",
+      "group": "pending"
+    },
+    {
       "path": "pending-review/README.md",
       "group": "pending"
     },
@@ -2840,6 +2848,18 @@
     },
     {
       "path": "registry/releases/PATCH-FIRST-20261025-01-1.4.1.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/PROJECT-GUIDE-20261228-01-manga-reasoning-storyboard.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/PROJECT-GUIDE-20261228-01-script-video-shot-director.json",
+      "group": "registry"
+    },
+    {
+      "path": "registry/releases/PROJECT-GUIDE-20261228-01-script-visual-assets.json",
       "group": "registry"
     },
     {
@@ -3519,7 +3539,31 @@
       "group": "runtime"
     },
     {
+      "path": "skills/script-video-shot-director/references/cases/2026-12-26-hometown-ocean-closeout.md",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-video-shot-director/references/cases/2026-12-26-rain-closeout.md",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-video-shot-director/references/cases/2026-12-26-rain-phone-call-rules.md",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-video-shot-director/references/cases/2026-12-26-rain-shot-organization.md",
+      "group": "runtime"
+    },
+    {
       "path": "skills/script-video-shot-director/references/cases/index.json",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-video-shot-director/references/closeouts/2026-12-26-hometown-ocean/README.md",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-video-shot-director/references/closeouts/2026-12-26-hometown-ocean/manifest.json",
       "group": "runtime"
     },
     {
@@ -3552,6 +3596,10 @@
     },
     {
       "path": "skills/script-video-shot-director/references/failures/2026-10-24-borrowed-light.md",
+      "group": "runtime"
+    },
+    {
+      "path": "skills/script-video-shot-director/references/failures/2026-12-26-hometown-ocean-failures.md",
       "group": "runtime"
     },
     {
@@ -3887,6 +3935,14 @@
       "group": "tools"
     },
     {
+      "path": "tools/project_guide.html",
+      "group": "tools"
+    },
+    {
+      "path": "tools/project_guide.py",
+      "group": "tools"
+    },
+    {
       "path": "tools/query_knowledge.py",
       "group": "tools"
     },
@@ -3939,6 +3995,10 @@
       "group": "tools"
     },
     {
+      "path": "tools/tests/test_project_guide.py",
+      "group": "tools"
+    },
+    {
       "path": "tools/tests/test_runtime_cleanup.py",
       "group": "tools"
     },
@@ -3968,6 +4028,14 @@
     },
     {
       "path": "workflows/README.md",
+      "group": "repository"
+    },
+    {
+      "path": "workflows/adapters/dreama-practical-tutorial.md",
+      "group": "repository"
+    },
+    {
+      "path": "workflows/adapters/dreama-state-reference-first-method.md",
       "group": "repository"
     },
     {
@@ -4039,6 +4107,10 @@
       "group": "repository"
     },
     {
+      "path": "workflows/cases/2026-12-26-rain-voice-and-delivery-followup.md",
+      "group": "repository"
+    },
+    {
       "path": "workflows/cases/project-index.md",
       "group": "repository"
     },
@@ -4052,6 +4124,10 @@
     },
     {
       "path": "workflows/methods/shot-checks.json",
+      "group": "repository"
+    },
+    {
+      "path": "workflows/templates/closeout-review-checklist-20261226.md",
       "group": "repository"
     },
     {

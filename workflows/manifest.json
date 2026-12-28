@@ -1,19 +1,23 @@
 {
   "schema": 1,
   "scope": "workflow-section-files-excluding-this-manifest",
-  "recorded_date": "2026-12-14",
+  "recorded_date": "2026-12-28",
   "files": {
-    "workflows/AGENTS.md": {
-      "bytes": 3408,
-      "sha256": "552b0cbadaaebefcee518019b72a535e3d58019c2075afdeecea5eb044a08d6e"
+    "workflows/adapters/dreama-practical-tutorial.md": {
+      "bytes": 12007,
+      "sha256": "fb3c19ad5834e2799981cf38d3f766c6e6543390a225b6afb555c7ae2272a6fa"
     },
-    "workflows/README.md": {
-      "bytes": 14151,
-      "sha256": "7f14ebcb37028272ba2700035cb67ecd99f3450d3baf00bc1e8facb9e5afffb0"
+    "workflows/adapters/dreama-state-reference-first-method.md": {
+      "bytes": 13350,
+      "sha256": "982cef9ad31c0439dff6e7ca6ae6b00df3cf8ba90370595c475c554ce55dd1da"
     },
     "workflows/adapters/dreama.md": {
-      "bytes": 29116,
-      "sha256": "18c2cd0286fcf982500e2bd84a8479b64642303b237e34b56bf36f3b9048e514"
+      "bytes": 30789,
+      "sha256": "2e06a4e3030ed79293a4211e00f6139022f19b192c930bff8e82b3cc3e9338aa"
+    },
+    "workflows/AGENTS.md": {
+      "bytes": 3754,
+      "sha256": "280c4934cfef1068b5a166c3c2fc639a88116949d1e66d216d78246f207365ec"
     },
     "workflows/cases/2026-11-17-season7-continuity.md": {
       "bytes": 4347,
@@ -79,6 +83,10 @@
       "bytes": 109157,
       "sha256": "56164d8282294f84026de830c2a2e96dd179e3b1ae4684cdfbc808a5c51b4e37"
     },
+    "workflows/cases/2026-12-26-rain-voice-and-delivery-followup.md": {
+      "bytes": 1298,
+      "sha256": "6e5094f100d44e344f49809f209b2efb6a390abd1c20d7d8a9cf8541f282dc01"
+    },
     "workflows/cases/project-index.md": {
       "bytes": 7587,
       "sha256": "626683c9dc33103d26fd7dd8f1a3bc1468567d35d5b60aa19876688c31548d63"
@@ -90,6 +98,14 @@
     "workflows/methods/shot-checks.json": {
       "bytes": 9829,
       "sha256": "3abf63c28684b986d67a525c92e7669ada016c0bd7f7203e956c0a7c565ceb7d"
+    },
+    "workflows/README.md": {
+      "bytes": 14497,
+      "sha256": "0cccdbabd904c53a952bc0a475566586b6d0f734900ce55b6f728424508bfc2a"
+    },
+    "workflows/templates/closeout-review-checklist-20261226.md": {
+      "bytes": 689,
+      "sha256": "0420119b4946e5943cacc02ce38f38d0c6bc4724972cad3e40677eb1234e8909"
     },
     "workflows/templates/dreama-shot-record.json": {
       "bytes": 4312,
@@ -121,5 +137,6 @@
   "latest_manual_revision": "DREAMA-OPERATIONS-20261201-01",
   "manual_scope": "Explicit user-authorized operating consolidation; creativeSkill direct routing versioned separately; case conclusions and prior paused draft unchanged.",
   "closeout_revision": "PROJECT-CLOSEOUT-HANDOFF-20261214-01",
-  "closeout_scope": "Explicit user-requested end-of-project conversation review and candidate bundle handoff to designated maintenance project; not a new production claim or automatic job."
+  "closeout_scope": "Explicit user-requested end-of-project conversation review and candidate bundle handoff to designated maintenance project; not a new production claim or automatic job.",
+  "project_guide_revision": "PROJECT-GUIDE-20261228-01"
 }
