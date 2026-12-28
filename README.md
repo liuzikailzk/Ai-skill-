@@ -4,6 +4,10 @@
 
 维护资产、影视剧本分镜、漫画分镜三套Skill；资产涵盖影视素材、宣传展示（海报/封面等）及包装装饰；GitHub main为唯一可信源，旧云端已停用。
 
+## 项目整合
+
+项目启动、接手整合或补集改版时，先读[统一导览与资产查漏](knowledge/shared/project-guide.md)，登记本批私有交付目录和 `{delivery}/看这个.html`。交付时实际运行 `tools/project_guide.py`、校验和打开测试，首个链接指向本批离线导览。仅交分散表格或旧版网页不算整合完成。
+
 ## 每周自动维护
 
 已配置独立定时任务：北京时间每周日早上08:00左右（弹性窗口约前后一小时），首次2026-11-22。自动清理重复索引与可重建临时内容，整理已保存的学习成果，按影视/漫画/资产及用途多标签归类，更新口语关键词检索，校验后交付周包和中文周报。原始记录、来源、历史和未决问题保留；候选不自动转正。
@@ -69,9 +73,9 @@
 
 | Skill | 当前版本 | 文件 |
 |---|---|---|
-| 影视分镜 | V1.4.22 | [script-video-shot-director](skills/script-video-shot-director/SKILL.md) |
-| 漫画分镜 | V1.3.19 | [manga-reasoning-storyboard](skills/manga-reasoning-storyboard/SKILL.md) |
-| 资产 | V1.4.21 | [script-visual-assets](skills/script-visual-assets/SKILL.md) |
+| 影视分镜 | V1.4.23 | [script-video-shot-director](skills/script-video-shot-director/SKILL.md) |
+| 漫画分镜 | V1.3.20 | [manga-reasoning-storyboard](skills/manga-reasoning-storyboard/SKILL.md) |
+| 资产 | V1.4.22 | [script-visual-assets](skills/script-visual-assets/SKILL.md) |
 
 本次更新与发布后复查：[影视更新日志](skills/script-video-shot-director/references/learning-log.md) · [漫画更新日志](skills/manga-reasoning-storyboard/references/learning-log.md) · [资产更新日志](skills/script-visual-assets/references/learning-log.md) · [发布核验回执](registry/receipts/RETRIEVAL-PRODUCTION-20261111-01.json)。
 

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none'">
+<title>@TITLE@｜项目总览</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fc;color:#182841;font:14px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+.wrap{max-width:1512px;margin:auto;padding:0 30px}header{background:linear-gradient(115deg,#153985,#2561d0 82%,#367be4);color:white;padding:25px 0 32px}
+h1,h2,h3,p{margin:0}h1{font-size:25px;letter-spacing:.4px}header p{color:#dae9ff;margin-top:4px}h2{font-size:17px}h3{font-size:14px}
+.bar,.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.cards,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:14px}.cards{margin:-13px 0 18px}
+.grid{grid-template-columns:1.35fr 1fr;gap:18px}.box,.card{background:white;border:1px solid #dfe6f1;border-radius:13px;padding:18px 20px;box-shadow:0 4px 14px #1e32520b;min-width:0;margin-bottom:16px;overflow-wrap:anywhere}
+.card{margin:0;padding:12px 18px}.value{color:#183f99;font-size:26px;font-weight:700;line-height:1.35;font-variant-numeric:tabular-nums}
+.small,.muted{font-size:12px;color:#63728b}.small{word-break:break-all}main{padding-bottom:35px}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px;position:sticky;top:0;background:#f4f7fc;padding:9px 0;z-index:4}
+button,a,input,select{font:inherit}button,select,input{border:1px solid #cbd7ea;border-radius:8px;background:white;color:#324461;padding:8px 12px}
+button{cursor:pointer;line-height:1.45}button:hover,a:hover{color:#164aa9;border-color:#688fdc;background:#eef5ff}
+button.active{background:#225bd3;border-color:#225bd3;color:white;font-weight:600}button:focus-visible,a:focus-visible{outline:3px solid #8dbaff}
+a,.link{color:#2056bf;text-decoration:none}a:hover{text-decoration:underline}.link{border:0;padding:0;text-align:left}
+.notice{background:#edf4ff;border-left:3px solid #296ae0;padding:11px 14px;border-radius:7px;margin:12px 0;white-space:pre-wrap}
+.warn{background:#fff6e8;border-color:#ce7a12;color:#904410}ul{padding-left:20px;margin:10px 0}li{margin:5px 0}
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.quick button,.file{display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:left;padding:10px 12px;border:1px solid #deE6f2;border-radius:8px}
+.quick b,.badge{font-size:12px;color:#2056bf;background:#ecf3ff;border-radius:5px;font-weight:500;padding:2px 7px;white-space:nowrap}
+.line{margin:13px 0}input{flex:1;min-width:120px;max-width:100%}select{max-width:100%}
+.scroll{overflow:auto;max-height:65vh;border:1px solid #dfe6f1;border-radius:9px;scrollbar-color:#c2cfe3 transparent}
+table{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed}
+th,td{padding:10px;border-bottom:1px solid #e4ebf4;text-align:left;vertical-align:top;overflow-wrap:anywhere;white-space:pre-wrap}
+th{background:#edf3fb;color:#364762;position:sticky;top:0;z-index:1;font-size:13px}td{font-size:13px}tbody tr:nth-child(even){background:#fafcff}tbody tr:hover{background:#edf4ff}
+pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:0}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(350px,100%),1fr));gap:10px;margin-top:14px}
+footer{color:#6b7990;font-size:12px;padding:4px 0 28px}details{margin-top:12px}summary{cursor:pointer}
+@media(max-width:850px){.wrap{padding:0 14px}.grid{display:block}h1{font-size:20px}.cards{grid-template-columns:repeat(3,1fr);gap:7px}.card{padding:10px}.value{font-size:22px}.box{padding:14px}nav{position:static;gap:5px}button,select{font-size:13px;padding:7px 9px}.quick{grid-template-columns:1fr 1fr}.quick button{padding:8px}.bar .tag{display:none}.line{gap:6px}}
+</style></head><body>
+<header><div class="wrap bar"><div><h1 id="title"></h1><p id="sub"></p></div><div class="tag">项目总览　/　离线版</div></div></header>
+<div class="wrap"><div id="metrics" class="cards"></div><nav id="tabs" aria-label="项目分区"></nav>
+<main id="panel"><noscript>请在浏览器中启用 JavaScript 查看本地表格。</noscript></main><footer>本地整合页　·　表格可直接搜索　·　原文件见「文件入口」</footer></div>
+<script id="data" type="application/json">@DATA@</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("data").textContent);
+const $=id=>document.getElementById(id), panel=$("panel"), states=new Map(), buttons=new Map();
+function el(parent,tag,cls="",text=""){
+  const node=document.createElement(tag);if(cls)node.className=cls;node.textContent=text;parent.append(node);return node;
+}
+function link(parent,label,url,cls=""){
+  const a=el(parent,"a",cls,label);a.href=url;a.target="_blank";a.rel="noopener";return a;
+}
+function box(parent,title){const b=el(parent,"section","box");el(b,"h2","",title);return b}
+function list(parent,items){if(items.length){const ul=el(parent,"ul");items.forEach(x=>el(ul,"li","",x))}}
+function fileList(parent,links){
+  const all=el(parent,"div","files");
+  for(const [label,url,type] of links){const a=link(all,label,url,"file");el(a,"span","badge",type)}
+}
+function overview(){
+  const grid=el(panel,"div","grid"), left=box(grid,"项目状态"), right=box(grid,"快速入口");
+  el(left,"div","notice",data.status);list(left,data.notes);
+  for(const w of data.warnings)el(left,"div","notice warn",w);
+  if(data.limits.length){el(left,"h3","","核验范围与待办");list(left,data.limits)}
+  const q=el(right,"div","quick");
+  for(const [name,parts] of Object.entries(data.tabs)){
+    const b=el(q,"button","",name),first=parts.find(x=>x.rows);
+    el(b,"b","",first?first.rows.length+" 条":"查看");b.onclick=()=>go(name);
+  }
+  const docs=data.links.filter(x=>x[2]==="DOCX");
+  if(docs.length)fileList(right,docs);
+  const entries=Object.entries(data.counts);
+  if(entries.length){
+    const summary=box(panel,"交付清单");
+    const files=el(summary,"div","files");
+    for(const [name,parts] of Object.entries(data.tabs))for(const item of parts){
+      const b=el(files,"button","file",item.title);el(b,"span","badge",item.rows?item.rows.length+" 条":"报告");
+      b.onclick=()=>go(name,item.title);
+    }
+  }
+  if(data.revision||data.source_hash){
+    const detail=el(panel,"details","small");el(detail,"summary","","版本与文件校验");
+    if(data.revision)el(detail,"div","","工作流版本　"+data.revision);
+    if(data.source_hash)el(detail,"div","","原稿 SHA256　"+data.source_hash);
+  }
+}
+function columnSize(k){
+  if(/^(集数|场次|段落|序号|类别|优先级|时段|内外|编号|场次数|等级|次数|空间编号|SpaceID|级别)$/.test(k))return 77;
+  if(/提示词|原文|整句|建议|原句|依据|理由|剧情|修改意见|文本|变化|判断|核对内容|描述|核查|设计|要求|条件|说明/.test(k))return 270;
+  return 147;
+}
+function table(b,item){
+  const bar=el(b,"div","line"), input=el(bar,"input");input.type="search";input.placeholder="搜索集场、人物、关键词或原句";input.setAttribute("aria-label","搜索"+item.title);
+  const {cols,rows}=item, state=states.get(item.title)||{q:"",filters:{}};
+  states.set(item.title,state);input.value=state.q;
+  const filters=[];
+  cols.forEach((c,i)=>{
+    if(!/^(集数|等级|优先级|类别|级别|处理状态|核对结果|资产类型|判断类型|时段|处置|出场集数|出现集数|来源类型)$/.test(c))return;
+    const isEp=c.endsWith("集数"), values=new Set();
+    const split=v=>isEp?(v.match(/\d+/g)||[]):[v];
+    rows.forEach(r=>split(r[i]).forEach(v=>{if(v)values.add(v)}));
+    if(values.size<2||(!isEp&&values.size>55))return;
+    const sel=el(bar,"select");sel.setAttribute("aria-label",c);el(sel,"option","","全部"+c).value="";
+    const opts=Array.from(values);if(isEp)opts.sort((a,b)=>Number(a)-Number(b));
+    opts.forEach(v=>el(sel,"option","",isEp?"第 "+v+" 集":v).value=v);
+    sel.value=state.filters[i]||"";filters.push([sel,i,split]);
+  });
+  const reset=el(bar,"button","","重置"), result=el(bar,"span","muted");result.setAttribute("aria-live","polite");
+  const scroll=el(b,"div","scroll"), t=el(scroll,"table"), widths=cols.map(columnSize);
+  t.style.minWidth=widths.reduce((a,b)=>a+b,0)+"px";
+  const tr=el(el(t,"thead"),"tr");cols.forEach((name,i)=>{const h=el(tr,"th","",name);h.style.width=widths[i]+"px"});
+  const body=el(t,"tbody"), index=rows.map(r=>r.join(" ").toLowerCase()), nothing=el(b,"div","notice","没有匹配记录");
+  function render(){
+    state.q=input.value;const q=state.q.trim().toLowerCase();
+    for(const [sel,i] of filters)state.filters[i]=sel.value;
+    const frag=document.createDocumentFragment();let n=0;
+    for(let j=0;j<rows.length;j++){
+      const row=rows[j];if(!index[j].includes(q)||filters.some(([sel,i,split])=>sel.value&&!split(row[i]).includes(sel.value)))continue;
+      const tr=el(frag,"tr");row.forEach(cell=>el(tr,"td","",cell));n++;
+    }
+    body.replaceChildren(frag);result.textContent=n+" / "+rows.length+" 条";nothing.hidden=n>0;scroll.scrollTop=scroll.scrollLeft=0;
+  }
+  input.oninput=render;filters.forEach(([sel])=>sel.onchange=render);
+  reset.onclick=()=>{input.value="";filters.forEach(([s])=>s.value="");render()};render();
+}
+function show(){
+  const [name,focus]=location.hash.slice(1).split("/").map(x=>{try{return decodeURIComponent(x)}catch{return ""}});
+  const active=buttons.has(name)?name:"总览";panel.replaceChildren();
+  for(const [key,b] of buttons){b.classList.toggle("active",key===active);b.setAttribute("aria-pressed",String(key===active))}
+  if(active==="总览")overview();
+  else if(active==="文件入口")fileList(box(panel,"全部交付文件"),data.links);
+  else for(const item of data.tabs[active]){
+    const b=el(panel,"section","box"), top=el(b,"div","bar");b.dataset.name=item.title;
+    el(top,"h2","",item.title);link(top,"打开源文件 ↗",item.href);
+    if(item.rows)table(b,item);else el(b,"pre","",item.text);
+  }
+  const target=focus&&[...panel.children].find(b=>b.dataset.name===focus);
+  window.scrollTo(0,target?target.offsetTop-$("tabs").offsetHeight-8:0);
+}
+function go(name,focus=""){
+  const hash="#"+encodeURIComponent(name)+(focus?"/"+encodeURIComponent(focus):"");
+  if(location.hash===hash)show();else location.hash=hash;
+}
+$("title").textContent=data.title+"｜项目总览";$("sub").textContent=data.subtitle;
+for(const [label,value] of data.metrics){const b=el($("metrics"),"div","card");el(b,"div","value",value);el(b,"div","muted",label)}
+for(const name of ["总览",...Object.keys(data.tabs),"文件入口"]){
+  const button=el($("tabs"),"button","",name);buttons.set(name,button);button.onclick=()=>go(name);
+}
+window.addEventListener("hashchange",show);show();
+</script></body></html>

@@ -189,7 +189,7 @@
       "skills": [
         "assets"
       ],
-      "sha256": "34d2b36d82fc8a32d28b45ff8db76cdd885dc3743832a224e7de3a98a3f451d5",
+      "sha256": "7fe1511b849278d87d93863cc4456440a945905d99fa78539b15e77b807a0a40",
       "kind": "rule",
       "rule_roots": [
         "skills/script-visual-assets/SKILL.md"
@@ -1217,7 +1217,7 @@
         "assets",
         "manga"
       ],
-      "sha256": "7b4a738c524e599871f9e778a85f76c89c368ddf4b402b9a06eb4d610504b1c9",
+      "sha256": "49e43740452f1ef85a38f5a0e2032f8ca7250b789b1364c9c983866f6d355da1",
       "kind": "rule",
       "rule_roots": [
         "knowledge/maintenance.md"
@@ -2335,7 +2335,46 @@
         "官方查新"
       ],
       "summary": "制作向解析第一步先官方查新，再随完整阅读逐集卡审；之后确定时代、世界、对标及风格，按全剧、场景、节拍解析，向资产分镜交接依据与改法。",
-      "sha256": "52197cb00222124c19e7b676af4b757562de086f5314e3ed3505751126329009",
+      "sha256": "931ae16081a3997e7629f9404254d1f239f7bf0b0adb0f78d80dbd97f67af178",
+      "rule_roots": [
+        "skills/manga-reasoning-storyboard/SKILL.md",
+        "skills/script-video-shot-director/SKILL.md",
+        "skills/script-visual-assets/SKILL.md"
+      ]
+    },
+    {
+      "id": "project-guide",
+      "title": "项目启动与整合导览",
+      "path": "knowledge/shared/project-guide.md",
+      "skills": [
+        "film",
+        "assets",
+        "manga"
+      ],
+      "modes": [
+        "production",
+        "analysis",
+        "learning",
+        "lookup"
+      ],
+      "status": "user_control_rule",
+      "kind": "rule",
+      "tags": [
+        "项目启动",
+        "整合",
+        "交付",
+        "看这个.html",
+        "导览页",
+        "项目总览",
+        "逐集索引",
+        "逐场查漏",
+        "资产拆解",
+        "反打光向",
+        "资产状态",
+        "3.3.1"
+      ],
+      "summary": "启动登记离线导览，逐场核对资产及版本，整合后交付可搜索的看这个.html。",
+      "sha256": "d4025274ff5cc932a62bb77952ac73e42d1093e60145b9080c79c590cc782ddb",
       "rule_roots": [
         "skills/manga-reasoning-storyboard/SKILL.md",
         "skills/script-video-shot-director/SKILL.md",
@@ -2537,7 +2576,7 @@
         "film",
         "assets"
       ],
-      "sha256": "7f14ebcb37028272ba2700035cb67ecd99f3450d3baf00bc1e8facb9e5afffb0",
+      "sha256": "f942fbb4b36f9baa5634ac44ad993926db444aae4708889b0cf4d1548e83d596",
       "rule_roots": [],
       "owner_scope": "workflow-framework",
       "update_trigger": "user_usage_evidence_only"
@@ -3115,7 +3154,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "18c2cd0286fcf982500e2bd84a8479b64642303b237e34b56bf36f3b9048e514",
+      "sha256": "2e06a4e3030ed79293a4211e00f6139022f19b192c930bff8e82b3cc3e9338aa",
       "rule_roots": [
         "skills/script-video-shot-director/SKILL.md"
       ],
@@ -3382,7 +3421,7 @@
       ]
     }
   ],
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-28",
   "last_weekly_review": {
     "path": "pending-review/2026-10-30/weekly-review.json",
     "new_candidates": 0,
@@ -3392,5 +3431,6 @@
   "basis_commit": "b221fc91595fff3009b003176dd31ba59f36091c",
   "snapshot_contract": "Validate catalog/source hashes before first use of a changed snapshot; source basis is not the current build commit.",
   "previous_basis_commit": "7e2f90e484b6b2e48d90bfd6a8960ce15efe17f3",
-  "weekly_maintenance_revision": "WEEKLY-MAINTENANCE-20261117-01"
+  "weekly_maintenance_revision": "WEEKLY-MAINTENANCE-20261117-01",
+  "project_guide_revision": "PROJECT-GUIDE-20261228-01"
 }
