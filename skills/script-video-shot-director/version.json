@@ -1,8 +1,8 @@
 {
   "skill": "script-video-shot-director",
   "category": "影视分镜",
-  "display_version": "影视分镜-script-video-shot-director V1.4.23",
-  "version": "1.4.23",
+  "display_version": "影视分镜-script-video-shot-director V1.4.24",
+  "version": "1.4.24",
   "release_status": "published",
   "governance_revision": "AUDIT-GOV-20261013-01",
   "governance_authorization": "User instruction 2026-10-13 14:35 Asia/Shanghai",
@@ -11,19 +11,19 @@
   "schedule_revision": "SCHEDULE-20261013-01",
   "scope_news_revision": "SCOPE-NEWS-20261014-01",
   "report_credit_revision": "REPORT-CREDIT-20261014-01",
-  "creative_delivery_revision": "FILM-PRACTICAL-20261112-01",
+  "creative_delivery_revision": "FILM-PROMPT-FORMAT-20261229-01",
   "quality_cases_revision": "CREATIVE-DELIVERY-CASES-20261015-01",
-  "previous_version": "1.4.22",
+  "previous_version": "1.4.23",
   "version_format": "semver",
-  "version_revision": "PROJECT-GUIDE-20261228-01",
+  "version_revision": "FILM-PROMPT-FORMAT-20261229-01",
   "version_authorization": {
-    "date": "2026-12-28",
-    "quote": "以后所有的整合都按照这个做，最后我要看到的是一个这样的导览页",
-    "scope": "整合项目启动时登记看这个.html，交付前生成并校验离线总览，纳入资产拆解模板 3.3.1 的逐场查漏、光向、状态及改版核对。用户明确要求纳入资产模板并更新 GitHub。"
+    "date": "2026-12-29",
+    "basis": "用户明确要求将认可的分段提示词格式设为今后写作默认值。",
+    "scope": "影视分镜按表演转折分段，写清资产槽、初态、时码、原话、听者反应和镜尾。支持按指定位置续写与逐镜技术时间轴。"
   },
   "cross_skill_revision": "THREE-SKILL-INTEGRATION-20261017-01",
-  "release_date": "2026-12-28",
-  "release_record": "../../registry/releases/PROJECT-GUIDE-20261228-01-script-video-shot-director.json",
+  "release_date": "2026-12-29",
+  "release_record": "../../registry/releases/FILM-PROMPT-FORMAT-20261229-01-script-video-shot-director.json",
   "legacy_version_history": {
     "label": "1.01",
     "display_version": "影视分镜-script-video-shot-director V1.01",
