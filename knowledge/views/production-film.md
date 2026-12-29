@@ -19,7 +19,7 @@
 | case-watch | user_accepted_partial；仅接稳再松手、跨镜一致性局部认可；非整片通过。 | skills/script-video-shot-director/references/verified-practices/2026-10-16-returned-watch.md |
 | failure-light-film | failure_case；光源消失后反光、支撑不足、漏交动态词；仅失败预警，禁止作为正面范例，不重做本片。 | skills/script-video-shot-director/references/failures/2026-10-24-borrowed-light.md |
 | skill-refresh | existing_rule；实际读取固定commit，相关规则更新即重审全部当前交付；旧基线未知也重审；保留项目事实并交完整新版。 | knowledge/skill-refresh.md |
-| film-delivery | user_control_rule；用户交付规则：一镜一块完整词、参考绑定、起止状态与时长检查；不代表视频效果已验证。 | skills/script-video-shot-director/references/creative-delivery-policy.md |
+| film-delivery | user_control_rule；短剧分段提示词与逐镜交付。每段可独立复制，从资产槽和起始站位写到分秒表演、原话、反应切点与镜尾衔接。内有完整短例。 | skills/script-video-shot-director/references/creative-delivery-policy.md |
 | film-relations | existing_baseline；用同框、距离、视线和焦点呈现关系；不擅自确定爱情或改变关系。 | skills/script-video-shot-director/references/production-core.md → 建立人物关系 |
 | film-emotion | existing_baseline；局部情绪与关系表达；仅有恋爱依据时选爱情表达，不默认女频或暧昧。 | skills/script-video-shot-director/references/production-core.md → 情感与爱情戏 |
 | film-comedy | existing_baseline；用铺垫、误判、停顿和反应安排喜剧；不提前泄露结果。 | skills/script-video-shot-director/references/production-core.md → 喜剧 |

@@ -1,0 +1,27 @@
+{
+  "release_id": "FILM-PROMPT-FORMAT-20261229-01",
+  "version_policy_revision": "PATCH-FIRST-20261025-01",
+  "version": "1.4.24",
+  "kind": "patch",
+  "change_category": "prompt_adjustment",
+  "date": "2026-12-29",
+  "skills": [
+    "script-video-shot-director"
+  ],
+  "previous_versions": {
+    "script-video-shot-director": "1.4.23"
+  },
+  "authorization": {
+    "date": "2026-12-29",
+    "basis": "用户明确要求将认可的分段提示词格式设为今后写作默认值。",
+    "scope": "影视分镜按表演转折分段，写清资产槽、初态、时码、原话、听者反应和镜尾。支持按指定位置续写与逐镜技术时间轴。"
+  },
+  "scope": "影视分镜按表演转折分段，写清资产槽、初态、时码、原话、听者反应和镜尾。支持按指定位置续写与逐镜技术时间轴。",
+  "no_new_verified_capability": true,
+  "credit_delta": 0,
+  "validation_scope": "Text format, retrieval, timing and continuity checks only. No generated media.",
+  "rollback": {
+    "commit": "f0f756f668bc8c0cd750e2d25eb793dbdacf7f66",
+    "branch": "backup/pre-film-prompt-format-20261229-f0f756f"
+  }
+}

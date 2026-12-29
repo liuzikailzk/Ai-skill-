@@ -1217,7 +1217,7 @@
         "assets",
         "manga"
       ],
-      "sha256": "49e43740452f1ef85a38f5a0e2032f8ca7250b789b1364c9c983866f6d355da1",
+      "sha256": "607aa52338df02f4ad30b8b6c0d9023aec72cff705a14e639edc955556cd022c",
       "kind": "rule",
       "rule_roots": [
         "knowledge/maintenance.md"
@@ -1742,9 +1742,15 @@
         "交付",
         "镜尾",
         "时长预算",
-        "参考映射"
+        "参考映射",
+        "分段提示词",
+        "分镜提示词",
+        "制作资产槽",
+        "续写下一段",
+        "表演与切镜",
+        "逐镜时间轴"
       ],
-      "summary": "用户交付规则：一镜一块完整词、参考绑定、起止状态与时长检查；不代表视频效果已验证。",
+      "summary": "短剧分段提示词与逐镜交付。每段可独立复制，从资产槽和起始站位写到分秒表演、原话、反应切点与镜尾衔接。内有完整短例。",
       "status": "user_control_rule",
       "modes": [
         "production",
@@ -1755,7 +1761,7 @@
       "skills": [
         "film"
       ],
-      "sha256": "263970638fdf2c7f5bf6c708333f05f48790a2acd868d1bd69bda0585e52a879",
+      "sha256": "0393353b1366a773c034712017219e069e426c9ad5ca756f96cf678cd179a849",
       "kind": "rule",
       "rule_roots": [
         "skills/script-video-shot-director/SKILL.md"

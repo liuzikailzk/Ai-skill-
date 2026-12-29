@@ -58,7 +58,7 @@
 | STYLE-REFERENCE-BOUNDARY-20261027-S | candidate；仅知识备查；研究内部机制不能替代通用提示词，无目标入口实测。 | pending-review/2026-10-27/candidate-STYLE-REFERENCE-BOUNDARY-20261027-S.json |
 | REVEAL-CLUE-20261028-S | candidate；完整文字检查指令与走查；没有成片验证，不自动注入制作。 | pending-review/2026-10-28/candidate-REVEAL-CLUE-20261028-S.json |
 | SUPPORT-RELEASE-20261029-S | candidate；研究与诊断指令；无Seedance实测，不注入制作。 | pending-review/2026-10-29/candidate-SUPPORT-RELEASE-20261029-S.json |
-| film-delivery | user_control_rule；用户交付规则：一镜一块完整词、参考绑定、起止状态与时长检查；不代表视频效果已验证。 | skills/script-video-shot-director/references/creative-delivery-policy.md |
+| film-delivery | user_control_rule；短剧分段提示词与逐镜交付。每段可独立复制，从资产槽和起始站位写到分秒表演、原话、反应切点与镜尾衔接。内有完整短例。 | skills/script-video-shot-director/references/creative-delivery-policy.md |
 | manga-delivery | user_control_rule；用户交付规则：一镜一块完整词、参考绑定、起止状态与时长检查；不代表视频效果已验证。 | skills/manga-reasoning-storyboard/references/creative-delivery-policy.md |
 | assets-design | user_control_rule；用户职责规则：海报/封面/展示图及卡片/装饰的文案、版式、尺寸和素材交付检查；不套影视基础素材限制，效果待实际验证。 | skills/script-visual-assets/references/graphic-design.md |
 | ASSET-REFERENCE-SCOPE-20261031-S | candidate；仅隔离文字试写；官方入口事实已核对，缺独立效果证据与实际图像，不能注入普通制作。 | pending-review/2026-10-31/candidate-ASSET-REFERENCE-SCOPE-20261031-S.json |

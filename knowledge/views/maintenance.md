@@ -16,7 +16,7 @@
 | cleanup | existing_rule；仅处理具备最终决定的过期候选；不按年龄自动拒绝。 | pending-review/cleanup-policy.json |
 | curriculum | existing_rule；原04:00任务与A/B轮换保持；新增方向以观影为主、GitHub低频且优先当前制作问题。每次落到下一次制作的具体选择；区分完整观看/抽帧、辅助测试/业务测试，重复原则只留案例，未完成如实标注。 | knowledge/curriculum.json |
 | skill-refresh | existing_rule；实际读取固定commit，相关规则更新即重审全部当前交付；旧基线未知也重审；保留项目事实并交完整新版。 | knowledge/skill-refresh.md |
-| film-delivery | user_control_rule；用户交付规则：一镜一块完整词、参考绑定、起止状态与时长检查；不代表视频效果已验证。 | skills/script-video-shot-director/references/creative-delivery-policy.md |
+| film-delivery | user_control_rule；短剧分段提示词与逐镜交付。每段可独立复制，从资产槽和起始站位写到分秒表演、原话、反应切点与镜尾衔接。内有完整短例。 | skills/script-video-shot-director/references/creative-delivery-policy.md |
 | manga-delivery | user_control_rule；用户交付规则：一镜一块完整词、参考绑定、起止状态与时长检查；不代表视频效果已验证。 | skills/manga-reasoning-storyboard/references/creative-delivery-policy.md |
 | assets-design | user_control_rule；用户职责规则：海报/封面/展示图及卡片/装饰的文案、版式、尺寸和素材交付检查；不套影视基础素材限制，效果待实际验证。 | skills/script-visual-assets/references/graphic-design.md |
 | learning-reasoning | existing_rule；学习全程必读：定义主张与基线，逐问给判断、证据或缺口、结论影响和动作；保留反例、三票及预算，不扩大普通制作审计。 | knowledge/shared/learning-reasoning-policy.md |
